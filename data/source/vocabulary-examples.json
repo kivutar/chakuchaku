@@ -7070,7 +7070,7 @@
     "vocabularyId": "vocab-075f4c445195",
     "text": "十人以下です。",
     "targetSurface": "以下",
-    "translation": "It is ten people or fewer."
+    "translation": "There are at most ten people."
   },
   {
     "vocabularyId": "vocab-3601c285284c",
@@ -7124,7 +7124,7 @@
     "vocabularyId": "vocab-f3b716eb4792",
     "text": "三分以内です。",
     "targetSurface": "以内",
-    "translation": "It is within three minutes."
+    "translation": "It is no more than three minutes."
   },
   {
     "vocabularyId": "vocab-b7cdb098ad28",
@@ -7820,7 +7820,7 @@
     "vocabularyId": "vocab-b095aafacec8",
     "text": "犬以外はだめ。",
     "targetSurface": "以外",
-    "translation": "Nothing except the dog is okay."
+    "translation": "Only dogs are allowed."
   },
   {
     "vocabularyId": "vocab-e657b2e7330e",
@@ -7952,7 +7952,7 @@
     "vocabularyId": "vocab-7edc058598c9",
     "text": "九人以上います。",
     "targetSurface": "以上",
-    "translation": "There are nine or more people."
+    "translation": "There are at least nine people."
   },
   {
     "vocabularyId": "vocab-08a2cfca3418",

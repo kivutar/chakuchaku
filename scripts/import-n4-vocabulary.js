@@ -111,6 +111,11 @@ const entryOverrides = new Map([
   ["～代", { partOfSpeech: "counter" }],
   ["億", { variants: ["100000000"] }],
   ["中学校", { meaning: "junior high school; middle school" }],
+  // Quantitative limits include the stated number; retain other common senses.
+  ["以上", { meaning: "at least; or more; more than (in degree); this is all" }],
+  ["以下", { meaning: "at most; or less; below (degree or text)" }],
+  ["以内", { meaning: "within; no more than" }],
+  ["以外", { meaning: "other than; except; outside (a scope or range)" }],
   ["見える", { meaning: "to be visible; to be able to see", introducedAt: "n5" }],
   // Useful in beginner comprehension, even when the source deck places them at N4.
   ["聞こえる", { introducedAt: "n5" }],

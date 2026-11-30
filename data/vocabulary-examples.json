@@ -40764,7 +40764,7 @@
     "targetReading": "いか",
     "targetTokenStart": 2,
     "targetTokenEnd": 3,
-    "translation": "It is ten people or fewer.",
+    "translation": "There are at most ten people.",
     "tokens": [
       {
         "surface": "十",
@@ -41073,7 +41073,7 @@
     "targetReading": "いない",
     "targetTokenStart": 2,
     "targetTokenEnd": 3,
-    "translation": "It is within three minutes.",
+    "translation": "It is no more than three minutes.",
     "tokens": [
       {
         "surface": "三",
@@ -45257,7 +45257,7 @@
     "targetReading": "いがい",
     "targetTokenStart": 1,
     "targetTokenEnd": 2,
-    "translation": "Nothing except the dog is okay.",
+    "translation": "Only dogs are allowed.",
     "tokens": [
       {
         "surface": "犬",
@@ -46079,7 +46079,7 @@
     "targetReading": "いじょう",
     "targetTokenStart": 2,
     "targetTokenEnd": 3,
-    "translation": "There are nine or more people.",
+    "translation": "There are at least nine people.",
     "tokens": [
       {
         "surface": "九",

@@ -7140,10 +7140,13 @@
     ]
   },
   "vocab-46d460451e75": {
-    "meaning": "faire l'éloge",
+    "meaning": "complimenter ; féliciter",
     "acceptedAnswers": [
-      "faire l'éloge",
-      "féliciter"
+      "complimenter",
+      "féliciter",
+      "faire des compliments",
+      "faire l'éloge de",
+      "faire l'éloge"
     ]
   },
   "vocab-536e42da8b84": {
@@ -8379,10 +8382,13 @@
     ]
   },
   "vocab-075f4c445195": {
-    "meaning": "en dessous de",
+    "meaning": "au plus (quantité) ; en dessous de (degré) ; ci-dessous (texte)",
     "acceptedAnswers": [
+      "au plus",
+      "au maximum",
+      "ou moins",
       "en dessous de",
-      "moins de"
+      "ci-dessous"
     ]
   },
   "vocab-3601c285284c": {
@@ -8443,10 +8449,13 @@
     ]
   },
   "vocab-f3b716eb4792": {
-    "meaning": "dans",
+    "meaning": "dans la limite de ; dans un délai de ; au maximum",
     "acceptedAnswers": [
-      "dans",
-      "en moins de"
+      "dans la limite de",
+      "dans les limites de",
+      "dans un délai de",
+      "au maximum",
+      "au plus"
     ]
   },
   "vocab-b7cdb098ad28": {
@@ -8915,11 +8924,15 @@
     ]
   },
   "vocab-9fb793c875d7": {
-    "meaning": "entrée",
+    "meaning": "entrée à l'école ou à l'université",
     "acceptedAnswers": [
       "entrée",
       "admission",
-      "inscription"
+      "inscription",
+      "entrée à l'école",
+      "entrée à l'université",
+      "admission à l'école",
+      "admission à l'université"
     ]
   },
   "vocab-eef9d372f5df": {
@@ -9315,10 +9328,14 @@
     ]
   },
   "vocab-b095aafacec8": {
-    "meaning": "sauf, excepté",
+    "meaning": "sauf ; autre que ; en dehors de",
     "acceptedAnswers": [
       "sauf",
-      "excepté"
+      "excepté",
+      "autre que",
+      "en dehors de",
+      "à l'exception de",
+      "hormis"
     ]
   },
   "vocab-e657b2e7330e": {
@@ -9456,8 +9473,10 @@
     ]
   },
   "vocab-7edc058598c9": {
-    "meaning": "plus que, c'est tout",
+    "meaning": "au moins (quantité) ; plus que (degré) ; c'est tout",
     "acceptedAnswers": [
+      "au moins",
+      "ou plus",
       "plus que",
       "c'est tout"
     ]
