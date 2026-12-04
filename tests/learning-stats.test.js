@@ -9,6 +9,7 @@ const {
   recordExerciseGrammarRatings,
   recordKanaEncounter,
   recordKanaAttempt,
+  recordKanaAttemptRatings,
   recordVocabularyEncounter,
   recordVocabularyAttempt,
   recordVocabularyAttemptOutcome,
@@ -17,6 +18,7 @@ const {
   recordKanjiAttemptOutcome,
   recordConjugationEncounter,
   recordConjugationAttempt,
+  recordConjugationAttemptRatings,
   recordHiraganaEncounter,
   recordHiraganaAttempt,
   storageKey
@@ -168,6 +170,81 @@ test("conjugation encounters and deterministic ratings are retained", () => {
       outcome: "again"
     }]
   });
+});
+
+test("kana overrides update only the selected attempt and preserve repeated kana and paired scripts", () => {
+  const storage = new MemoryStorage();
+  const exercise = {
+    id: "coffee-pair",
+    section: "katakana",
+    direction: "hiragana-to-katakana",
+    hiragana: "こーひー",
+    katakana: "コーヒー",
+    romaji: "ko-hi-"
+  };
+  const submittedAt = "2026-12-04T10:00:00.000Z";
+  const laterAt = "2026-12-04T10:02:00.000Z";
+  const updatedAt = "2026-12-04T10:03:00.000Z";
+  const original = [
+    { kana: "コ", outcome: "again" },
+    { kana: "こ", outcome: "again" },
+    { kana: "ー", outcome: "good" },
+    { kana: "ヒ", outcome: "good" },
+    { kana: "ひ", outcome: "good" },
+    { kana: "ー", outcome: "again" }
+  ];
+  recordKanaAttempt(exercise, "wrong", original, { storage, now: submittedAt });
+  recordKanaAttempt(exercise, "another answer", original, { storage, now: laterAt });
+  const corrected = original.map((rating, index) => ({
+    ...rating, outcome: index < 2 ? "good" : rating.outcome
+  }));
+  recordKanaAttemptRatings(exercise.id, submittedAt, corrected, { storage, now: updatedAt });
+  const stats = readLearningStats({ storage });
+  assert.equal(stats.exerciseHistory.length, 2);
+  assert.equal(stats.exerciseHistory[0].answer, "wrong");
+  assert.equal(stats.exerciseHistory[0].submittedAt, submittedAt);
+  assert.deepEqual(stats.exerciseHistory[0].kanaRatings, corrected);
+  assert.deepEqual(stats.exerciseHistory[1].kanaRatings, original);
+  assert.equal(stats.updatedAt, updatedAt);
+
+  recordKanaAttemptRatings(exercise.id, submittedAt, original, { storage, now: updatedAt });
+  assert.deepEqual(readLearningStats({ storage }).exerciseHistory[0].kanaRatings, original,
+    "a correction can be undone without adding an attempt");
+
+  const before = storage.getItem(storageKey);
+  recordKanaAttemptRatings("missing", submittedAt, corrected, { storage });
+  recordKanaAttemptRatings(exercise.id, "missing-time", corrected, { storage });
+  recordKanaAttemptRatings(exercise.id, submittedAt, [{ kana: "こ", outcome: "invalid" }], { storage });
+  recordConjugationAttemptRatings(exercise.id, submittedAt, [
+    { conjugationPointId: "ichidan-te-form", outcome: "good" }
+  ], { storage });
+  assert.equal(storage.getItem(storageKey), before);
+});
+
+test("conjugation overrides replace the grade without changing the submitted answer or recording a retry", () => {
+  const storage = new MemoryStorage();
+  const exercise = {
+    id: "eat-te", section: "conjugation", term: "食べる", solution: "食べて",
+    conjugationPointId: "ichidan-te-form"
+  };
+  const submittedAt = "2026-12-04T10:00:00.000Z";
+  const updatedAt = "2026-12-04T10:01:00.000Z";
+  const rating = (outcome) => [{ conjugationPointId: exercise.conjugationPointId, outcome }];
+  recordConjugationAttempt(exercise, "食べって", rating("again"), { storage, now: submittedAt });
+  for (const outcome of ["good", "again", "good"]) {
+    recordConjugationAttemptRatings(exercise.id, submittedAt, rating(outcome), { storage, now: updatedAt });
+    const stats = readLearningStats({ storage });
+    assert.equal(stats.exerciseHistory.length, 1);
+    assert.equal(stats.exerciseHistory[0].answer, "食べって");
+    assert.equal(stats.exerciseHistory[0].submittedAt, submittedAt);
+    assert.deepEqual(stats.exerciseHistory[0].conjugationRatings, rating(outcome));
+    assert.equal(stats.updatedAt, updatedAt);
+  }
+  const before = storage.getItem(storageKey);
+  recordConjugationAttemptRatings(exercise.id, "wrong-time", rating("again"), { storage });
+  recordConjugationAttemptRatings(exercise.id, submittedAt, [], { storage });
+  recordKanaAttemptRatings(exercise.id, submittedAt, [{ kana: "て", outcome: "again" }], { storage });
+  assert.equal(storage.getItem(storageKey), before);
 });
 
 test("submitted exercise answers are retained in chronological history", () => {

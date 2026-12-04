@@ -568,7 +568,7 @@ test("Conjugation uses reusable deterministic SRS points", async () => {
   assert.match(conjugationCode, /function gradeAnswer\(exercise, answer, converter\)/);
   assert.match(conjugationCode, /conjugationPointIds: \[conjugationPointId\]/);
   assert.match(browserCode, /recordConjugationEncounter\(lesson\)/);
-  assert.match(browserCode, /recordConjugationReviews\(result\.ratings\)/);
+  assert.match(browserCode, /recordConjugationReviews\(conjugationRatings\)/);
   assert.match(browserCode, /recordConjugationAttempt/);
   assert.match(srsCode, /conjugationCards/);
   assert.match(statsCode, /section: "conjugation"/);

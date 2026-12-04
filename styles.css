@@ -3205,13 +3205,33 @@ html[data-visual-effects="true"] .solution.is-visible[data-feedback-outcome="aga
 .solution-kana-item {
   display: grid;
   min-width: 3.5rem;
+  min-height: 2.75rem;
   grid-template-columns: auto 1fr;
   gap: 0 0.3rem;
   align-items: center;
   padding: 0.38rem 0.5rem;
   border: 1px solid;
   border-radius: 4px;
+  font: inherit;
   text-align: left;
+  cursor: pointer;
+}
+
+.solution-kana-item:enabled:hover {
+  filter: brightness(0.96);
+}
+
+.solution-kana-item:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.solution-kana-item:disabled {
+  cursor: default;
+}
+
+.solution-conjugation-list > li {
+  width: min(24rem, 100%);
 }
 
 .solution-kana-item[data-outcome="good"] {
@@ -3227,7 +3247,7 @@ html[data-visual-effects="true"] .solution.is-visible[data-feedback-outcome="aga
 }
 
 .solution-conjugation-item {
-  width: min(24rem, 100%);
+  width: 100%;
   grid-template-columns: auto minmax(0, 1fr);
 }
 

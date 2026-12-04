@@ -794,6 +794,48 @@
     return stats;
   }
 
+  function recordAttemptRatings(
+    exerciseId,
+    submittedAt,
+    ratings,
+    { sections, ratingsKey, storage, now = new Date() }
+  ) {
+    const resolvedStorage = getStorage(storage);
+    const stats = readLearningStats({ storage: resolvedStorage });
+    if (ratings.length === 0) return stats;
+
+    for (let index = stats.exerciseHistory.length - 1; index >= 0; index -= 1) {
+      const attempt = stats.exerciseHistory[index];
+      if (
+        sections.includes(attempt.section) &&
+        attempt.exerciseId === exerciseId &&
+        attempt.submittedAt === submittedAt
+      ) {
+        attempt[ratingsKey] = ratings;
+        stats.updatedAt = new Date(now).toISOString();
+        writeLearningStats(stats, resolvedStorage);
+        break;
+      }
+    }
+    return stats;
+  }
+
+  function recordKanaAttemptRatings(exerciseId, submittedAt, ratings, options = {}) {
+    return recordAttemptRatings(exerciseId, submittedAt, normalizeKanaRatings(ratings), {
+      ...options,
+      sections: ["hiragana", "katakana"],
+      ratingsKey: "kanaRatings"
+    });
+  }
+
+  function recordConjugationAttemptRatings(exerciseId, submittedAt, ratings, options = {}) {
+    return recordAttemptRatings(exerciseId, submittedAt, normalizeConjugationRatings(ratings), {
+      ...options,
+      sections: ["conjugation"],
+      ratingsKey: "conjugationRatings"
+    });
+  }
+
   function recordExerciseGrammarRatings(
     exerciseId,
     submittedAt,
@@ -835,6 +877,7 @@
     recordExerciseGrammarRatings,
     recordKanaEncounter,
     recordKanaAttempt,
+    recordKanaAttemptRatings,
     recordVocabularyEncounter,
     recordVocabularyAttempt,
     recordVocabularyAttemptOutcome,
@@ -843,6 +886,7 @@
     recordKanjiAttemptOutcome,
     recordConjugationEncounter,
     recordConjugationAttempt,
+    recordConjugationAttemptRatings,
     recordHiraganaEncounter: recordKanaEncounter,
     recordHiraganaAttempt: recordKanaAttempt
   });

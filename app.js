@@ -155,6 +155,9 @@ let answerFeedbackShown = false;
 let grammarRatings = new Map();
 let vocabularyRating;
 let kanjiRating;
+let kanaPartResults = [];
+let conjugationRatings = [];
+let resultReviewRecorded = false;
 let selectedKanjiAnswer;
 let currentAttemptSubmittedAt;
 let contextualVocabularyReviewIds = [];
@@ -4418,6 +4421,9 @@ function displayLesson(lesson) {
   grammarRatings = new Map();
   vocabularyRating = undefined;
   kanjiRating = undefined;
+  kanaPartResults = [];
+  conjugationRatings = [];
+  resultReviewRecorded = false;
   selectedKanjiAnswer = undefined;
   currentAttemptSubmittedAt = undefined;
   contextualVocabularyReviewIds = [];
@@ -4970,7 +4976,6 @@ function revealKanaSolution() {
   const kanaSection = document.createElement("section");
   const summary = document.createElement("p");
   const kanaList = document.createElement("ol");
-  const srsKanaRatings = kanaApi.summarizeKanaRatings(result.parts);
   const kanaRatings = kanaApi.createKanaRatings(result.parts);
   const isRomajiToKana = currentLesson.direction ===
     kanaApi.directions.romajiToKana;
@@ -4978,17 +4983,13 @@ function revealKanaSolution() {
     kanaApi.directions.hiraganaToKatakana;
   const expectsKana = isRomajiToKana || isHiraganaToKatakana;
 
-  globalThis.JlptN5Srs.recordKanaReviews(srsKanaRatings);
-  currentReviewOutcomes = srsKanaRatings.map(({ kana, outcome }) => ({
-    kind: "kana",
-    itemId: kana,
-    outcome
-  }));
-  globalThis.JlptN5Stats.recordKanaAttempt(
+  kanaPartResults = result.parts;
+  const stats = globalThis.JlptN5Stats.recordKanaAttempt(
     currentLesson,
     translationInput.value,
     kanaRatings
   );
+  currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
   exerciseSubmitted = true;
   translationInput.disabled = true;
   answerRow.className = "solution-answer-row";
@@ -5002,31 +5003,29 @@ function revealKanaSolution() {
   summary.textContent = result.correct ? t("common.correct") : t("common.checkEachPart");
   kanaList.className = "solution-kana-list";
 
-  for (const part of result.parts) {
+  for (const [index, part] of kanaPartResults.entries()) {
     const item = document.createElement("li");
+    const ratingButton = document.createElement("button");
     const mark = document.createElement("span");
     const kana = document.createElement("strong");
     const romaji = document.createElement("span");
-    const succeeded = part.outcome === "good";
-
-    item.className = "solution-kana-item";
-    item.dataset.outcome = part.outcome;
+    ratingButton.type = "button";
+    ratingButton.className = "solution-kana-item";
+    ratingButton.dataset.resultRating = "kana";
+    ratingButton.dataset.partIndex = String(index);
     const partLabel = part.pairedKana
       ? t("exercise.kanaPair", { from: part.pairedKana, to: part.kana })
       : part.kana;
 
-    item.setAttribute("aria-label", t("exercise.partResult", {
-      part: partLabel,
-      result: t(succeeded ? "common.correct" : "common.incorrect")
-    }));
     mark.className = "solution-kana-mark";
     mark.setAttribute("aria-hidden", "true");
-    mark.textContent = succeeded ? "✓" : "×";
     kana.lang = "ja";
     kana.textContent = part.pairedKana || part.kana;
     romaji.lang = part.pairedKana ? "ja" : "en";
     romaji.textContent = part.pairedKana ? `→ ${part.kana}` : part.romaji;
-    item.append(mark, kana, romaji);
+    ratingButton.append(mark, kana, romaji);
+    updateResultRatingButton(ratingButton, partLabel, part.outcome);
+    item.append(ratingButton);
     kanaList.append(item);
   }
 
@@ -5055,21 +5054,18 @@ function revealConjugationSolution() {
   const summary = document.createElement("p");
   const pointList = document.createElement("ol");
   const item = document.createElement("li");
+  const ratingButton = document.createElement("button");
   const mark = document.createElement("span");
   const pattern = document.createElement("strong");
   const name = document.createElement("span");
 
-  globalThis.JlptN5Srs.recordConjugationReviews(result.ratings);
-  currentReviewOutcomes = result.ratings.map(({ conjugationPointId, outcome }) => ({
-    kind: "conjugation",
-    itemId: conjugationPointId,
-    outcome
-  }));
-  globalThis.JlptN5Stats.recordConjugationAttempt(
+  conjugationRatings = result.ratings;
+  const stats = globalThis.JlptN5Stats.recordConjugationAttempt(
     currentLesson,
     translationInput.value,
-    result.ratings
+    conjugationRatings
   );
+  currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
   exerciseSubmitted = true;
   translationInput.disabled = true;
   answerRow.className = "solution-answer-row";
@@ -5093,20 +5089,22 @@ function revealConjugationSolution() {
   summary.className = "solution-kana-summary";
   summary.dataset.outcome = result.outcome;
   summary.textContent = result.correct ? t("common.correct") : t("common.referenceAnswer");
-  pointList.className = "solution-kana-list";
-  item.className = "solution-kana-item solution-conjugation-item";
-  item.dataset.outcome = result.outcome;
-  item.setAttribute("aria-label", t("exercise.partResult", {
-    part: point?.name || currentLesson.conjugationPointId,
-    result: t(result.correct ? "common.correct" : "common.incorrect")
-  }));
+  pointList.className = "solution-kana-list solution-conjugation-list";
+  ratingButton.type = "button";
+  ratingButton.className = "solution-kana-item solution-conjugation-item";
+  ratingButton.dataset.resultRating = "conjugation";
   mark.className = "solution-kana-mark";
   mark.setAttribute("aria-hidden", "true");
-  mark.textContent = result.correct ? "✓" : "×";
   pattern.lang = "ja";
   pattern.textContent = point?.pattern || currentLesson.conjugationPointId;
   name.textContent = point ? `${point.name} · ${point.meaning}` : "";
-  item.append(mark, pattern, name);
+  ratingButton.append(mark, pattern, name);
+  updateResultRatingButton(
+    ratingButton,
+    point?.name || currentLesson.conjugationPointId,
+    result.outcome
+  );
+  item.append(ratingButton);
   pointList.append(item);
   pointSection.append(summary, pointList);
   solutionElement.replaceChildren(answerRow, pointSection);
@@ -5114,6 +5112,86 @@ function revealConjugationSolution() {
   actionButton.disabled = false;
 
   revealSolutionPanel(result.outcome);
+}
+
+function updateResultRatingButton(button, partLabel, outcome) {
+  const correct = outcome === "good";
+  button.dataset.outcome = outcome;
+  button.dataset.partLabel = partLabel;
+  button.setAttribute("aria-pressed", String(correct));
+  button.title = t(correct ? "exercise.markIncorrect" : "exercise.markCorrect");
+  button.setAttribute("aria-label", `${t("exercise.partResult", {
+    part: partLabel,
+    result: t(correct ? "common.correct" : "common.incorrect")
+  })}. ${button.title}`);
+  button.querySelector(".solution-kana-mark").textContent = correct ? "✓" : "×";
+}
+
+function handleResultRating(event) {
+  const button = event.target.closest("button[data-result-rating]");
+  if (!button || !solutionElement.contains(button) || !exerciseSubmitted || resultReviewRecorded) {
+    return;
+  }
+
+  const outcome = button.dataset.outcome === "good" ? "again" : "good";
+  let allCorrect;
+
+  if (button.dataset.resultRating === "kana" && ["hiragana", "katakana"].includes(currentLesson.section)) {
+    const part = kanaPartResults[Number(button.dataset.partIndex)];
+    if (!part) return;
+    part.outcome = outcome;
+    const kanaApi = currentLesson.section === "katakana"
+      ? globalThis.JlptN5Katakana
+      : globalThis.JlptN5Hiragana;
+    globalThis.JlptN5Stats.recordKanaAttemptRatings(
+      currentLesson.id,
+      currentAttemptSubmittedAt,
+      kanaApi.createKanaRatings(kanaPartResults)
+    );
+    allCorrect = kanaPartResults.every((part) => part.outcome === "good");
+  } else if (button.dataset.resultRating === "conjugation" && currentLesson.section === "conjugation") {
+    if (!conjugationRatings.length) return;
+    conjugationRatings = conjugationRatings.map((rating) => ({ ...rating, outcome }));
+    globalThis.JlptN5Stats.recordConjugationAttemptRatings(
+      currentLesson.id,
+      currentAttemptSubmittedAt,
+      conjugationRatings
+    );
+    allCorrect = outcome === "good";
+  } else {
+    return;
+  }
+
+  updateResultRatingButton(button, button.dataset.partLabel, outcome);
+  showAnswerFeedback(allCorrect ? "good" : "again");
+}
+
+function recordCurrentResultReview() {
+  if (resultReviewRecorded) return;
+
+  if (["hiragana", "katakana"].includes(currentLesson.section)) {
+    const kanaApi = currentLesson.section === "katakana"
+      ? globalThis.JlptN5Katakana
+      : globalThis.JlptN5Hiragana;
+    const reviews = kanaApi.summarizeKanaRatings(kanaPartResults);
+    if (!reviews.length) return;
+    globalThis.JlptN5Srs.recordKanaReviews(reviews);
+    currentReviewOutcomes = reviews.map(({ kana, outcome }) => ({
+      kind: "kana", itemId: kana, outcome
+    }));
+  } else if (currentLesson.section === "conjugation" && conjugationRatings.length) {
+    globalThis.JlptN5Srs.recordConjugationReviews(conjugationRatings);
+    currentReviewOutcomes = conjugationRatings.map(({ conjugationPointId, outcome }) => ({
+      kind: "conjugation", itemId: conjugationPointId, outcome
+    }));
+  } else {
+    return;
+  }
+
+  resultReviewRecorded = true;
+  for (const button of solutionElement.querySelectorAll("button[data-result-rating]")) {
+    button.disabled = true;
+  }
 }
 
 function createVocabularyExampleElement(example) {
@@ -6054,6 +6132,7 @@ function handleAction() {
 
   if (currentLesson.section === "conjugation") {
     if (exerciseSubmitted) {
+      recordCurrentResultReview();
       advanceToNextExercise();
     } else {
       revealConjugationSolution();
@@ -6083,6 +6162,7 @@ function handleAction() {
 
   if (["hiragana", "katakana"].includes(currentLesson.section)) {
     if (exerciseSubmitted) {
+      recordCurrentResultReview();
       advanceToNextExercise();
     } else {
       revealKanaSolution();
@@ -6128,7 +6208,8 @@ function handleResultKeydown(event) {
     settingsDialog.open ||
     activityDialog.open ||
     !profileMenu.hidden ||
-    event.target === actionButton
+    event.target === actionButton ||
+    event.target.closest("button[data-result-rating]")
   ) {
     return;
   }
@@ -6292,6 +6373,7 @@ window.visualViewport?.addEventListener("scroll", repositionVisibleTokenGlosses)
 solutionElement.addEventListener("click", handleGrammarRating);
 solutionElement.addEventListener("click", handleVocabularyRating);
 solutionElement.addEventListener("click", handleKanjiRating);
+solutionElement.addEventListener("click", handleResultRating);
 speakButton.addEventListener("click", () => {
   void speakSentence(speakButton);
 });
