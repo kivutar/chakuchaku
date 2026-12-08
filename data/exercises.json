@@ -185774,9 +185774,33 @@
     "readingSentenceId": "reading-evening-curry-18",
     "promptVocabularyHints": [
       {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "brought",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
         "word": "cake",
         "vocabularyIds": [
           "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "baked",
+        "vocabularyIds": [
+          "vocab-13b0a5df30f4"
+        ]
+      },
+      {
+        "word": "themselves",
+        "vocabularyIds": [
+          "vocab-7cc10603c197"
         ]
       }
     ],

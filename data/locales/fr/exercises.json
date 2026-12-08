@@ -15196,9 +15196,33 @@
     "translation": "Mon ami avait aussi apporté un gâteau qu’il avait lui-même fait cuire.",
     "promptVocabularyHints": [
       {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "apporté",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
         "word": "gâteau",
         "vocabularyIds": [
           "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "fait cuire",
+        "vocabularyIds": [
+          "vocab-13b0a5df30f4"
+        ]
+      },
+      {
+        "word": "lui-même",
+        "vocabularyIds": [
+          "vocab-7cc10603c197"
         ]
       }
     ]
