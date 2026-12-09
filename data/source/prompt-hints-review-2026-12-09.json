@@ -1,0 +1,9622 @@
+{
+  "reviewedAt": "2026-12-09",
+  "baselineRevision": "aa7c718ef9fec5bf4ac41d85710009ac02d4eefc",
+  "scope": "Audit all production prompts in English and French; complete missing content-word hints, preserve the grammar to be produced, and check hint reachability.",
+  "method": [
+    "Compare all prepared vocabulary IDs against prompt hint IDs, then review lexical candidates in their Japanese, English and French contexts. Grammar-highlight overlap is only a screening signal, not a reason to discard a candidate.",
+    "Read all 220 story production prompts and the standalone candidates; expand the review to light verbs and lexical uses of otherwise grammatical words. Use dictionary forms and group words when a translation expresses a Japanese phrase.",
+    "Run the actual app sentence splitter for every prompt in both languages and verify exact text reconstruction, reachable hints, known vocabulary IDs and matching English/French hint links.",
+    "Compare baseline and final data to verify that Japanese answers, English/French translations, grammar IDs, highlighted grammar text, levels and audio paths are unchanged."
+  ],
+  "summary": {
+    "productionExercisesAudited": 789,
+    "englishFrenchPromptsChecked": 1578,
+    "storyExercisesReviewed": 220,
+    "exercisesChanged": 307,
+    "storyExercisesChanged": 213,
+    "standaloneExercisesChanged": 94,
+    "hintPairsBefore": 2166,
+    "hintPairsAfter": 2919,
+    "hintPairsAdded": 753,
+    "renderIssues": 0,
+    "alignmentIssues": 0,
+    "remainingLexicalScreeningCases": 23,
+    "unresolvedLexicalScreeningCases": 0
+  },
+  "policy": [
+    "Give content nouns, verbs, adjectives and adverbs. Dictionary forms are hints; conjugation and full grammatical patterns remain the learner’s task.",
+    "Do not systematically add personal/demonstrative pronouns, ordinary numbers and counters, grammatical affixes, existential/copular helpers, or words that themselves constitute the assessed construction.",
+    "A raw unhinted token is not automatically a missing hint: a compound may already be covered by its dictionary root, or the translation may leave a word implicit. The remaining lexical screening exceptions are documented below."
+  ],
+  "relatedFixes": [
+    "Use distinct French spans du café and un café so coffee and cafe both have accessible hints.",
+    "Use the complete 朝御飯 entry for breakfast rather than separate 朝 and 御飯 hints.",
+    "Tokenize 映画館 as one dictionary word so revealing cinema does not award separate credit for the already revealed 映画 fragment. Two exercise token streams and one vocabulary example are regenerated; their Japanese text, readings and audio are unchanged.",
+    "Hint 使う instead of the full 使い方 when the exercise tests ～方; hint いい rather than the frequency adverb よく for getting better."
+  ],
+  "checks": {
+    "testFilesPassed": 36,
+    "staticBuild": "passed",
+    "sourceChangesOutsideHints": 0,
+    "translationChanges": 0,
+    "japaneseAnswerChanges": 0,
+    "grammarAssessmentChanges": 0,
+    "audioPathChanges": 0,
+    "browser": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "locales": [
+        {
+          "locale": "en",
+          "prompts": 789,
+          "hintsChecked": 2939
+        },
+        {
+          "locale": "fr",
+          "prompts": 789,
+          "hintsChecked": 2933
+        }
+      ],
+      "hintOpeningsChecked": 5872,
+      "renderOrOverflowIssues": 0,
+      "pageErrors": 0,
+      "representativeScreenshotsReviewed": [
+        "French curry sentence with the much/beaucoup hint open",
+        "French cafe sentence with the cafe/place hint open"
+      ]
+    },
+    "preparedJapaneseReadingsChanged": 0
+  },
+  "remainingLexicalScreeningCases": [
+    {
+      "id": "production-sometimes-read-in-park",
+      "term": "時々",
+      "reason": "The frequency adverb itself is the assessed grammar target."
+    },
+    {
+      "id": "production-n4-just-finished-homework",
+      "term": "今",
+      "reason": "The reference makes current time explicit; the prompts express it through just/venir de, the ongoing action, or still/rester. There is no separate, equivalent lexical span in both prompts."
+    },
+    {
+      "id": "production-n4-just-bought-book",
+      "term": "今",
+      "reason": "The reference makes current time explicit; the prompts express it through just/venir de, the ongoing action, or still/rester. There is no separate, equivalent lexical span in both prompts."
+    },
+    {
+      "id": "production-n4-medicine-enough-better",
+      "term": "よく",
+      "reason": "The better/aller mieux hint supplies いい and なる. Here よく is the adjective form in よくなる, not the dictionary adverb often."
+    },
+    {
+      "id": "production-numbers-lined-up",
+      "term": "四つ",
+      "reason": "Quantity/counter expression left to the learner; content nouns and verbs are hinted."
+    },
+    {
+      "id": "production-n4-grilling-fish-stay-out-of-kitchen",
+      "term": "今",
+      "reason": "The reference makes current time explicit; the prompts express it through just/venir de, the ongoing action, or still/rester. There is no separate, equivalent lexical span in both prompts."
+    },
+    {
+      "id": "production-n4-humbly-hand-documents-before-teacher-leaves",
+      "term": "帰り",
+      "reason": "The leave/départ hint already supplies the dictionary verb 帰る; the reference token is the nominal stem in お帰りになる."
+    },
+    {
+      "id": "production-story-birthday-cake-smaller-cake-suggestion",
+      "term": "言う",
+      "reason": "The verb is part of the assessed quotation construction と言う."
+    },
+    {
+      "id": "production-story-birthday-cake-three-eggs-only",
+      "term": "三つ",
+      "reason": "Quantity/counter expression left to the learner; content nouns and verbs are hinted."
+    },
+    {
+      "id": "production-story-birthday-cake-wait-to-taste",
+      "term": "言う",
+      "reason": "The verb is part of the assessed quotation construction と言う."
+    },
+    {
+      "id": "production-story-classroom-visitor-sometimes-through-window",
+      "term": "時々",
+      "reason": "The frequency adverb itself is the assessed grammar target."
+    },
+    {
+      "id": "production-story-wrong-train-beautiful-sea-gift",
+      "term": "あげる",
+      "reason": "The giving verb itself is the assessed grammar target."
+    },
+    {
+      "id": "production-story-hungry-student-food-more-important",
+      "term": "言う",
+      "reason": "The verb is part of the assessed quotation construction と言う."
+    },
+    {
+      "id": "production-story-hungry-student-silent-snack",
+      "term": "一つ",
+      "reason": "Quantity/counter expression left to the learner; content nouns and verbs are hinted."
+    },
+    {
+      "id": "production-story-dark-souls-first-impression",
+      "term": "好き",
+      "reason": "好き is part of the assessed preference construction."
+    },
+    {
+      "id": "production-story-dark-souls-favourite-part",
+      "term": "好き",
+      "reason": "好き is part of the assessed preference construction."
+    },
+    {
+      "id": "production-story-dark-souls-unknown-paths",
+      "term": "好き",
+      "reason": "好き is part of the assessed preference construction."
+    },
+    {
+      "id": "production-story-dark-souls-music",
+      "term": "好き",
+      "reason": "好き is part of the assessed preference construction."
+    },
+    {
+      "id": "production-story-dark-souls-original-favourite",
+      "term": "今",
+      "reason": "The reference makes current time explicit; the prompts express it through just/venir de, the ongoing action, or still/rester. There is no separate, equivalent lexical span in both prompts."
+    },
+    {
+      "id": "production-story-kyoto-trip-three-temples-planned",
+      "term": "三つ",
+      "reason": "Quantity/counter expression left to the learner; content nouns and verbs are hinted."
+    },
+    {
+      "id": "production-story-kyoto-trip-riverside-path",
+      "term": "そば",
+      "reason": "The positional noun itself is the assessed grammar target."
+    },
+    {
+      "id": "production-story-evening-curry-extra-rice",
+      "term": "食べる",
+      "reason": "Eating is implicit in rice being enough for everyone; neither prompt has a separate eating phrase to attach a hint to."
+    },
+    {
+      "id": "production-n5-vocab-country-highest-mountain",
+      "term": "一番",
+      "reason": "一番 is the assessed superlative construction."
+    }
+  ],
+  "reviewedUnchangedExerciseIds": [
+    "production-story-classroom-visitor-nobody-there",
+    "production-story-hungry-student-empty-hand",
+    "production-story-dark-souls-first-impression",
+    "production-story-dark-souls-favourite-part",
+    "production-story-dark-souls-other-games",
+    "production-story-dark-souls-original-favourite",
+    "production-story-evening-curry-homemade-cake",
+    "production-sometimes-read-in-park",
+    "production-n4-just-finished-homework",
+    "production-n4-just-bought-book",
+    "production-n4-grilling-fish-stay-out-of-kitchen",
+    "production-n4-humbly-hand-documents-before-teacher-leaves",
+    "production-n5-vocab-country-highest-mountain"
+  ],
+  "entries": [
+    {
+      "id": "production-quiet-library",
+      "changes": [
+        {
+          "before": {
+            "en": "read",
+            "fr": "lire",
+            "terms": [
+              "読む"
+            ]
+          },
+          "after": {
+            "en": "read",
+            "fr": "lire",
+            "terms": [
+              "読む",
+              "本"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-borrow-library-books-twice-weekly",
+      "changes": [
+        {
+          "added": {
+            "en": "go",
+            "fr": "vais",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-order-hot-tea",
+      "changes": [
+        {
+          "added": {
+            "en": "Excuse me",
+            "fr": "Excusez-moi",
+            "terms": [
+              "すみません"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-plan-party-numbers",
+      "changes": [
+        {
+          "added": {
+            "en": "coming",
+            "fr": "viennent",
+            "terms": [
+              "来る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-sleep-before-early-morning",
+      "changes": [
+        {
+          "added": {
+            "en": "getting up",
+            "fr": "me lève",
+            "terms": [
+              "起きる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-sometimes-dinner-after-work",
+      "changes": [
+        {
+          "before": {
+            "en": "dinner",
+            "fr": "dîne",
+            "terms": [
+              "晩御飯"
+            ]
+          },
+          "after": {
+            "en": "eat dinner",
+            "fr": "dîne",
+            "terms": [
+              "晩御飯",
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-sunday-chores",
+      "changes": [
+        {
+          "before": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "家",
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "家",
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-ask-japanese-test-date",
+      "changes": [
+        {
+          "before": {
+            "en": "test",
+            "fr": "test",
+            "terms": [
+              "テスト"
+            ]
+          },
+          "after": {
+            "en": "test",
+            "fr": "test",
+            "terms": [
+              "テスト",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-sunday-laundry-and-cleaning",
+      "changes": [
+        {
+          "before": {
+            "en": "laundry",
+            "fr": "lessive",
+            "terms": [
+              "洗濯"
+            ]
+          },
+          "after": {
+            "en": "laundry",
+            "fr": "lessive",
+            "terms": [
+              "洗濯",
+              "する"
+            ]
+          }
+        },
+        {
+          "before": {
+            "en": "cleaning",
+            "fr": "nettoie",
+            "terms": [
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "cleaning",
+            "fr": "nettoie",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-siblings-study-english",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudient",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudient",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-study-one-hour-nightly",
+      "changes": [
+        {
+          "before": {
+            "en": "study",
+            "fr": "étudie",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "study",
+            "fr": "étudie",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-library-without-borrowing",
+      "changes": [
+        {
+          "added": {
+            "en": "go",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-want-lighter-shoes",
+      "changes": [
+        {
+          "before": {
+            "en": "lighter",
+            "fr": "légères",
+            "terms": [
+              "軽い"
+            ]
+          },
+          "after": {
+            "en": "lighter",
+            "fr": "plus légères",
+            "terms": [
+              "軽い",
+              "もっと"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-morning-newspaper-breakfast-work",
+      "changes": [
+        {
+          "before": {
+            "en": "breakfast",
+            "fr": "petit-déjeuner",
+            "terms": [
+              "朝",
+              "御飯",
+              "食べる"
+            ]
+          },
+          "after": {
+            "en": "breakfast",
+            "fr": "petit-déjeuner",
+            "terms": [
+              "朝御飯",
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-cafe-then-cinema",
+      "changes": [
+        {
+          "before": {
+            "en": "coffee",
+            "fr": "café",
+            "terms": [
+              "コーヒー",
+              "飲む"
+            ]
+          },
+          "after": {
+            "en": "coffee",
+            "fr": "du café",
+            "terms": [
+              "コーヒー",
+              "飲む"
+            ]
+          }
+        },
+        {
+          "before": {
+            "en": "cafe",
+            "fr": "café",
+            "terms": [
+              "喫茶店"
+            ]
+          },
+          "after": {
+            "en": "cafe",
+            "fr": "un café",
+            "terms": [
+              "喫茶店"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-plan-to-buy-bicycle",
+      "changes": [
+        {
+          "added": {
+            "en": "new",
+            "fr": "nouveau",
+            "terms": [
+              "新しい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-sunday-rest-advice",
+      "changes": [
+        {
+          "added": {
+            "en": "plenty",
+            "fr": "bien",
+            "terms": [
+              "よく"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-nearby-old-school",
+      "changes": [
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-keep-studying-japanese",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-studied-during-summer-vacation",
+      "changes": [
+        {
+          "before": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-clean-while-child-sleeps",
+      "changes": [
+        {
+          "before": {
+            "en": "cleaned",
+            "fr": "nettoyé",
+            "terms": [
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "cleaned",
+            "fr": "nettoyé",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-book-good-if-studying-japanese",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudiez",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudiez",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-father-makes-brother-clean-room",
+      "changes": [
+        {
+          "before": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-need-do-homework-today",
+      "changes": [
+        {
+          "before": {
+            "en": "homework",
+            "fr": "devoirs",
+            "terms": [
+              "宿題"
+            ]
+          },
+          "after": {
+            "en": "homework",
+            "fr": "devoirs",
+            "terms": [
+              "宿題",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-continue-studying-japanese",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-glad-studied-japanese",
+      "changes": [
+        {
+          "before": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-about-to-call-mother",
+      "changes": [
+        {
+          "before": {
+            "en": "call",
+            "fr": "appeler",
+            "terms": [
+              "電話"
+            ]
+          },
+          "after": {
+            "en": "call",
+            "fr": "appeler",
+            "terms": [
+              "電話",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-brother-currently-studying-japanese",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-call-mother-every-three-days",
+      "changes": [
+        {
+          "before": {
+            "en": "call",
+            "fr": "appelle",
+            "terms": [
+              "電話"
+            ]
+          },
+          "after": {
+            "en": "call",
+            "fr": "appelle",
+            "terms": [
+              "電話",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-tired-but-will-study",
+      "changes": [
+        {
+          "before": {
+            "en": "study",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "study",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-went-library-to-study",
+      "changes": [
+        {
+          "before": {
+            "en": "study",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "study",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-late-school-because-overslept",
+      "changes": [
+        {
+          "before": {
+            "en": "overslept",
+            "fr": "trop dormi",
+            "terms": [
+              "寝坊"
+            ]
+          },
+          "after": {
+            "en": "overslept",
+            "fr": "trop dormi",
+            "terms": [
+              "寝坊",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-studied-about-three-hours",
+      "changes": [
+        {
+          "before": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-photo-enough-happy",
+      "changes": [
+        {
+          "added": {
+            "en": "makes me",
+            "fr": "me rend",
+            "terms": [
+              "なる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-medicine-enough-better",
+      "changes": [
+        {
+          "added": {
+            "en": "make you better",
+            "fr": "aller mieux",
+            "terms": [
+              "いい",
+              "なる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-sunday-reading-movies-examples",
+      "changes": [
+        {
+          "added": {
+            "en": "do",
+            "fr": "fais",
+            "terms": [
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "things",
+            "fr": "choses",
+            "terms": [
+              "こと"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-soup-strange-taste",
+      "changes": [
+        {
+          "added": {
+            "en": "tastes",
+            "fr": "goût",
+            "terms": [
+              "味"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-worried-mother-did-not-come-negative-connective",
+      "changes": [
+        {
+          "before": {
+            "en": "worried",
+            "fr": "inquiété",
+            "terms": [
+              "心配"
+            ]
+          },
+          "after": {
+            "en": "worried",
+            "fr": "inquiété",
+            "terms": [
+              "心配",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-station-visible-here",
+      "changes": [
+        {
+          "added": {
+            "en": "here",
+            "fr": "ici",
+            "terms": [
+              "ここ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-birds-audible-outside",
+      "changes": [
+        {
+          "before": {
+            "en": "birds",
+            "fr": "oiseaux",
+            "terms": [
+              "鳥"
+            ]
+          },
+          "after": {
+            "en": "birds",
+            "fr": "oiseaux",
+            "terms": [
+              "鳥",
+              "声"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "outside",
+            "fr": "dehors",
+            "terms": [
+              "外"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-teacher-kindly-explained-word",
+      "changes": [
+        {
+          "before": {
+            "en": "explained",
+            "fr": "expliquer",
+            "terms": [
+              "説明"
+            ]
+          },
+          "after": {
+            "en": "explained",
+            "fr": "expliquer",
+            "terms": [
+              "説明",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-doctor-kindly-explained-medicine",
+      "changes": [
+        {
+          "before": {
+            "en": "explained",
+            "fr": "expliquer",
+            "terms": [
+              "説明"
+            ]
+          },
+          "after": {
+            "en": "explained",
+            "fr": "expliquer",
+            "terms": [
+              "説明",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-formally-todays-dish",
+      "changes": [
+        {
+          "added": {
+            "en": "This",
+            "fr": "Voici",
+            "terms": [
+              "こちら"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-hour-clean-room-purpose",
+      "changes": [
+        {
+          "before": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-intersection-turn-left",
+      "changes": [
+        {
+          "added": {
+            "en": "turn",
+            "fr": "tournerai",
+            "terms": [
+              "曲る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "left",
+            "fr": "gauche",
+            "terms": [
+              "左"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-shop-corner-turn-right",
+      "changes": [
+        {
+          "added": {
+            "en": "turn",
+            "fr": "Tournez",
+            "terms": [
+              "曲る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "right",
+            "fr": "droite",
+            "terms": [
+              "右"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "in front",
+            "fr": "devant",
+            "terms": [
+              "前"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-anytime-come-home",
+      "changes": [
+        {
+          "added": {
+            "en": "come",
+            "fr": "Venez",
+            "terms": [
+              "来る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-anywhere-buy-water",
+      "changes": [
+        {
+          "added": {
+            "en": "bought",
+            "fr": "acheter",
+            "terms": [
+              "買う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-river-enter-then-swim",
+      "changes": [
+        {
+          "added": {
+            "en": "went into",
+            "fr": "entré",
+            "terms": [
+              "入る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "swam",
+            "fr": "nagé",
+            "terms": [
+              "泳ぐ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-window-bird-visible",
+      "changes": [
+        {
+          "added": {
+            "en": "bird",
+            "fr": "oiseau",
+            "terms": [
+              "鳥"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-mountain-visible-not-sea",
+      "changes": [
+        {
+          "added": {
+            "en": "sea",
+            "fr": "mer",
+            "terms": [
+              "海"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-return-after-class-end",
+      "changes": [
+        {
+          "added": {
+            "en": "come back",
+            "fr": "Revenez",
+            "terms": [
+              "戻る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "finishes",
+            "fr": "fin",
+            "terms": [
+              "終る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "here",
+            "fr": "ici",
+            "terms": [
+              "ここ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-morning-soon-finish",
+      "changes": [
+        {
+          "added": {
+            "en": "morning",
+            "fr": "matin",
+            "terms": [
+              "午前中"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "soon",
+            "fr": "bientôt",
+            "terms": [
+              "もうすぐ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "finish",
+            "fr": "terminer",
+            "terms": [
+              "終る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-numbers-lined-up",
+      "changes": [
+        {
+          "added": {
+            "en": "lined up",
+            "fr": "alignés",
+            "terms": [
+              "並ぶ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "identical",
+            "fr": "identiques",
+            "terms": [
+              "同じ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-snow-falling-now",
+      "changes": [
+        {
+          "before": {
+            "en": "snowing",
+            "fr": "neige",
+            "terms": [
+              "降る"
+            ]
+          },
+          "after": {
+            "en": "snowing",
+            "fr": "neige",
+            "terms": [
+              "雪",
+              "降る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "now",
+            "fr": "en ce moment",
+            "terms": [
+              "今"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-language-study-location",
+      "changes": [
+        {
+          "added": {
+            "en": "library",
+            "fr": "bibliothèque",
+            "terms": [
+              "図書館"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "studying",
+            "fr": "étudie",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-books-noun-omission",
+      "changes": [
+        {
+          "added": {
+            "en": "Japanese",
+            "fr": "japonais",
+            "terms": [
+              "日本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "foreign",
+            "fr": "étrangers",
+            "terms": [
+              "外国"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "here",
+            "fr": "ici",
+            "terms": [
+              "ここ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-plan-work-after-graduation",
+      "changes": [
+        {
+          "before": {
+            "en": "graduating",
+            "fr": "diplôme",
+            "terms": [
+              "卒業"
+            ]
+          },
+          "after": {
+            "en": "graduating",
+            "fr": "diplôme",
+            "terms": [
+              "卒業",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-no-talking-while-teacher-explains",
+      "changes": [
+        {
+          "before": {
+            "en": "explaining",
+            "fr": "explique",
+            "terms": [
+              "説明"
+            ]
+          },
+          "after": {
+            "en": "explaining",
+            "fr": "explique",
+            "terms": [
+              "説明",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-walked-to-station-confirmation",
+      "changes": [
+        {
+          "added": {
+            "en": "station",
+            "fr": "gare",
+            "terms": [
+              "駅"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "take",
+            "fr": "pris",
+            "terms": [
+              "かかる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-how-to-make-sturdy-desk",
+      "changes": [
+        {
+          "added": {
+            "en": "desk",
+            "fr": "bureau",
+            "terms": [
+              "机"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "teach",
+            "fr": "Expliquez",
+            "terms": [
+              "教える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "make",
+            "fr": "fabriquer",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-grandmother-visit-photos-and-cooking",
+      "changes": [
+        {
+          "added": {
+            "en": "meeting",
+            "fr": "vu",
+            "terms": [
+              "会う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "photos",
+            "fr": "photos",
+            "terms": [
+              "写真"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "showed",
+            "fr": "montré",
+            "terms": [
+              "見せる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "together",
+            "fr": "ensemble",
+            "terms": [
+              "一緒"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cooked",
+            "fr": "cuisiné",
+            "terms": [
+              "料理",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-friend-taught-kanji-memory-method",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "kanji",
+            "fr": "kanjis",
+            "terms": [
+              "漢字"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "taught",
+            "fr": "appris",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-envelopes-and-stamps-order",
+      "changes": [
+        {
+          "added": {
+            "en": "stamps",
+            "fr": "timbres",
+            "terms": [
+              "切手"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-open-door-someone-probably-inside",
+      "changes": [
+        {
+          "added": {
+            "en": "open",
+            "fr": "ouverte",
+            "terms": [
+              "開く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "still",
+            "fr": "encore",
+            "terms": [
+              "まだ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "someone",
+            "fr": "quelqu’un",
+            "terms": [
+              "誰か"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-fragile-box-no-heavy-objects",
+      "changes": [
+        {
+          "added": {
+            "en": "sturdy",
+            "fr": "solide",
+            "terms": [
+              "丈夫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "heavy",
+            "fr": "lourds",
+            "terms": [
+              "重い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put",
+            "fr": "mettez",
+            "terms": [
+              "入れる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "things",
+            "fr": "objets",
+            "terms": [
+              "物"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-lost-traveler-given-map",
+      "changes": [
+        {
+          "added": {
+            "en": "way",
+            "fr": "chemin",
+            "terms": [
+              "道"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "know",
+            "fr": "connaissais",
+            "terms": [
+              "分かる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "nearby",
+            "fr": "près",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "someone",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-dog-cannot-grow-big-overnight",
+      "changes": [
+        {
+          "added": {
+            "en": "that",
+            "fr": "aussi",
+            "terms": [
+              "そんなに"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "overnight",
+            "fr": "nuit",
+            "terms": [
+              "晩"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-train-trip-buy-ticket-in-advance",
+      "changes": [
+        {
+          "added": {
+            "en": "in advance",
+            "fr": "à l’avance",
+            "terms": [
+              "先"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-apology-left-without-notifying",
+      "changes": [
+        {
+          "before": {
+            "en": "letting you know",
+            "fr": "prévenu",
+            "terms": [
+              "連絡"
+            ]
+          },
+          "after": {
+            "en": "letting you know",
+            "fr": "prévenu",
+            "terms": [
+              "連絡",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-forgot-wallet-could-not-buy-wanted-things",
+      "changes": [
+        {
+          "added": {
+            "en": "things",
+            "fr": "ce que",
+            "terms": [
+              "物"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-rule-call-if-train-delayed",
+      "changes": [
+        {
+          "before": {
+            "en": "notify",
+            "fr": "prévenir",
+            "terms": [
+              "連絡"
+            ]
+          },
+          "after": {
+            "en": "notify",
+            "fr": "prévenir",
+            "terms": [
+              "連絡",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-sunday-party-plan-clean-room-ahead",
+      "changes": [
+        {
+          "before": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除"
+            ]
+          },
+          "after": {
+            "en": "clean",
+            "fr": "nettoyer",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-personal-rule-try-again-after-failure",
+      "changes": [
+        {
+          "before": {
+            "en": "fail",
+            "fr": "échoue",
+            "terms": [
+              "失敗"
+            ]
+          },
+          "after": {
+            "en": "fail",
+            "fr": "échoue",
+            "terms": [
+              "失敗",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "try the same thing again",
+            "fr": "réessayer la même chose",
+            "terms": [
+              "やる",
+              "また"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-good-weather",
+      "changes": [
+        {
+          "added": {
+            "en": "Sunday",
+            "fr": "dimanche",
+            "terms": [
+              "日曜日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "weather was nice",
+            "fr": "faisait beau",
+            "terms": [
+              "いい",
+              "天気"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-sister-wants-rice-balls",
+      "changes": [
+        {
+          "added": {
+            "en": "younger sister",
+            "fr": "petite sœur",
+            "terms": [
+              "妹"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "rice balls",
+            "fr": "onigiri",
+            "terms": [
+              "おにぎり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "manger",
+            "terms": [
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-mother-made-rice-balls",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "rice balls",
+            "fr": "onigiri",
+            "terms": [
+              "おにぎり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "made",
+            "fr": "préparé",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-packed-water-and-tea",
+      "changes": [
+        {
+          "added": {
+            "en": "water",
+            "fr": "eau",
+            "terms": [
+              "水"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "tea",
+            "fr": "thé",
+            "terms": [
+              "お茶"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put",
+            "fr": "mis",
+            "terms": [
+              "入れる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-left-home-at-nine",
+      "changes": [
+        {
+          "added": {
+            "en": "younger sister",
+            "fr": "petite sœur",
+            "terms": [
+              "妹"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "left",
+            "fr": "quitté",
+            "terms": [
+              "出る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-twenty-minutes-by-bus",
+      "changes": [
+        {
+          "added": {
+            "en": "park",
+            "fr": "parc",
+            "terms": [
+              "公園"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "takes",
+            "fr": "faut",
+            "terms": [
+              "かかる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-next-bus-in-thirty-minutes",
+      "changes": [
+        {
+          "added": {
+            "en": "next",
+            "fr": "prochain",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "arrive",
+            "fr": "arrive",
+            "terms": [
+              "来る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-sister-does-not-want-to-wait",
+      "changes": [
+        {
+          "before": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "妹"
+            ]
+          },
+          "after": {
+            "en": "younger sister",
+            "fr": "petite sœur",
+            "terms": [
+              "妹"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "wait",
+            "fr": "attendre",
+            "terms": [
+              "待つ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-walked-because-park-nearby",
+      "changes": [
+        {
+          "added": {
+            "en": "far away",
+            "fr": "loin",
+            "terms": [
+              "遠い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "walked",
+            "fr": "allés à pied",
+            "terms": [
+              "歩く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-met-friend-on-street",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "met",
+            "fr": "rencontré",
+            "terms": [
+              "会う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-friend-came-along",
+      "changes": [
+        {
+          "added": {
+            "en": "park",
+            "fr": "parc",
+            "terms": [
+              "公園"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "with us",
+            "fr": "avec nous",
+            "terms": [
+              "一緒"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-large-pond-in-park",
+      "changes": [
+        {
+          "added": {
+            "en": "park",
+            "fr": "parc",
+            "terms": [
+              "公園"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "large",
+            "fr": "grand",
+            "terms": [
+              "大きな"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-sat-near-pond",
+      "changes": [
+        {
+          "added": {
+            "en": "sat down",
+            "fr": "assis",
+            "terms": [
+              "座る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-ate-and-talked-about-school",
+      "changes": [
+        {
+          "added": {
+            "en": "rice balls",
+            "fr": "onigiri",
+            "terms": [
+              "おにぎり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ate",
+            "fr": "mangé",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "talked",
+            "fr": "parlé",
+            "terms": [
+              "話",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-sister-drank-water",
+      "changes": [
+        {
+          "added": {
+            "en": "younger sister",
+            "fr": "petite sœur",
+            "terms": [
+              "妹"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "drank",
+            "fr": "bu",
+            "terms": [
+              "飲む"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-photos-to-show-family",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "photos",
+            "fr": "photos",
+            "terms": [
+              "写真"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "show",
+            "fr": "montrera",
+            "terms": [
+              "見せる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "took",
+            "fr": "pris",
+            "terms": [
+              "撮る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-sky-grew-dark",
+      "changes": [
+        {
+          "added": {
+            "en": "afternoon",
+            "fr": "après-midi",
+            "terms": [
+              "午後"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "dark",
+            "fr": "assombri",
+            "terms": [
+              "暗い"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-rain-so-returned-early",
+      "changes": [
+        {
+          "added": {
+            "en": "rained",
+            "fr": "plu",
+            "terms": [
+              "雨",
+              "降る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went home",
+            "fr": "rentrés",
+            "terms": [
+              "帰る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-three-people-returned-by-bus",
+      "changes": [
+        {
+          "added": {
+            "en": "got on",
+            "fr": "montés",
+            "terms": [
+              "乗る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went home",
+            "fr": "rentrés",
+            "terms": [
+              "帰る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-sunday-park-showed-mother-park-photos",
+      "changes": [
+        {
+          "added": {
+            "en": "home",
+            "fr": "maison",
+            "terms": [
+              "家"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "park",
+            "fr": "parc",
+            "terms": [
+              "公園"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "showed",
+            "fr": "montré",
+            "terms": [
+              "見せる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-first-library-visit",
+      "changes": [
+        {
+          "added": {
+            "en": "Last week",
+            "fr": "semaine dernière",
+            "terms": [
+              "先週"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "new",
+            "fr": "nouvelle",
+            "terms": [
+              "新しい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "first time",
+            "fr": "première fois",
+            "terms": [
+              "初めて"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-white-building-by-station",
+      "changes": [
+        {
+          "added": {
+            "en": "station",
+            "fr": "gare",
+            "terms": [
+              "駅"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "white",
+            "fr": "blanc",
+            "terms": [
+              "白い"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-library-on-second-level",
+      "changes": [
+        {
+          "added": {
+            "en": "library",
+            "fr": "bibliothèque",
+            "terms": [
+              "図書館"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-students-reading-quietly",
+      "changes": [
+        {
+          "added": {
+            "en": "Inside",
+            "fr": "intérieur",
+            "terms": [
+              "中"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "quietly",
+            "fr": "en silence",
+            "terms": [
+              "静か"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "books",
+            "fr": "livres",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "reading",
+            "fr": "lisaient",
+            "terms": [
+              "読む"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-asking-to-borrow-book",
+      "changes": [
+        {
+          "added": {
+            "en": "staff member",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "borrow",
+            "fr": "emprunter",
+            "terms": [
+              "借りる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-write-name-and-address",
+      "changes": [
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "paper",
+            "fr": "feuille",
+            "terms": [
+              "紙"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "name",
+            "fr": "nom",
+            "terms": [
+              "名前"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "write",
+            "fr": "Écrivez",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-pen-out-of-bag",
+      "changes": [
+        {
+          "added": {
+            "en": "bag",
+            "fr": "sac",
+            "terms": [
+              "かばん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "took",
+            "fr": "sorti",
+            "terms": [
+              "出す"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-handing-in-paper-after-writing",
+      "changes": [
+        {
+          "added": {
+            "en": "name",
+            "fr": "nom",
+            "terms": [
+              "名前"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "address",
+            "fr": "adresse",
+            "terms": [
+              "住所"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "writing",
+            "fr": "écrit",
+            "terms": [
+              "書く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "library",
+            "fr": "bibliothèque",
+            "terms": [
+              "図書館"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "staff member",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "handed",
+            "fr": "remis",
+            "terms": [
+              "渡す"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-receiving-small-card",
+      "changes": [
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "small",
+            "fr": "petite",
+            "terms": [
+              "小さな"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-must-show-card-when-borrowing",
+      "changes": [
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "borrow",
+            "fr": "empruntez",
+            "terms": [
+              "借りる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "show",
+            "fr": "montrer",
+            "terms": [
+              "見せる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-no-need-to-pay",
+      "changes": [
+        {
+          "before": {
+            "en": "pay",
+            "fr": "payer",
+            "terms": [
+              "払う"
+            ]
+          },
+          "after": {
+            "en": "pay",
+            "fr": "payer",
+            "terms": [
+              "払う",
+              "お金"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-return-book-next-tuesday",
+      "changes": [
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "next",
+            "fr": "prochain",
+            "terms": [
+              "来週"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "return",
+            "fr": "rendre",
+            "terms": [
+              "返す"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-received-card-went-to-look-at-books",
+      "changes": [
+        {
+          "added": {
+            "en": "books",
+            "fr": "livres",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "look",
+            "fr": "regarder",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-photos-in-cat-book",
+      "changes": [
+        {
+          "added": {
+            "en": "cats",
+            "fr": "chats",
+            "terms": [
+              "猫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "lots",
+            "fr": "beaucoup",
+            "terms": [
+              "沢山"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-asking-permission-to-read-here",
+      "changes": [
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "here",
+            "fr": "ici",
+            "terms": [
+              "ここ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-must-not-speak-loudly",
+      "changes": [
+        {
+          "added": {
+            "en": "loudly",
+            "fr": "fort",
+            "terms": [
+              "大きな",
+              "声"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Yes",
+            "fr": "Oui",
+            "terms": [
+              "はい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-reading-and-looking-at-photos",
+      "changes": [
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "reading",
+            "fr": "lu",
+            "terms": [
+              "読む"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "photographs",
+            "fr": "photos",
+            "terms": [
+              "写真"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looking",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-borrow-book-to-read-at-home",
+      "changes": [
+        {
+          "added": {
+            "en": "read",
+            "fr": "lire",
+            "terms": [
+              "読む"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "borrowed",
+            "fr": "emprunté",
+            "terms": [
+              "借りる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-pack-card-before-going-home",
+      "changes": [
+        {
+          "added": {
+            "en": "going home",
+            "fr": "rentrer",
+            "terms": [
+              "帰る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "card",
+            "fr": "carte",
+            "terms": [
+              "カード"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put",
+            "fr": "mis",
+            "terms": [
+              "入れる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-library-card-study-japanese-on-next-visit",
+      "changes": [
+        {
+          "added": {
+            "en": "study",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "another visit",
+            "fr": "prochaine fois",
+            "terms": [
+              "また"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "here",
+            "fr": "ici",
+            "terms": [
+              "ここ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-birthday",
+      "changes": [
+        {
+          "added": {
+            "en": "Yesterday",
+            "fr": "Hier",
+            "terms": [
+              "昨日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-cooking-confidence",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sweet",
+            "fr": "sucrées",
+            "terms": [
+              "甘い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "things",
+            "fr": "choses",
+            "terms": [
+              "物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "good",
+            "fr": "doué",
+            "terms": [
+              "上手"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-usual-shop-cake",
+      "changes": [
+        {
+          "added": {
+            "en": "cake",
+            "fr": "gâteau",
+            "terms": [
+              "ケーキ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "buy",
+            "fr": "achetons",
+            "terms": [
+              "買う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-homemade-this-year",
+      "changes": [
+        {
+          "added": {
+            "en": "this year",
+            "fr": "cette année",
+            "terms": [
+              "今年"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "made",
+            "fr": "fait",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-fathers-cake-photo",
+      "changes": [
+        {
+          "added": {
+            "en": "father",
+            "fr": "père",
+            "terms": [
+              "父"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "made",
+            "fr": "fait",
+            "terms": [
+              "作る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cake",
+            "fr": "gâteau",
+            "terms": [
+              "ケーキ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-smaller-cake-suggestion",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "smaller",
+            "fr": "petit",
+            "terms": [
+              "小さい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "make",
+            "fr": "Faisons",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-three-eggs-only",
+      "changes": [
+        {
+          "added": {
+            "en": "kitchen",
+            "fr": "cuisine",
+            "terms": [
+              "台所"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-permission-to-use-eggs",
+      "changes": [
+        {
+          "added": {
+            "en": "all",
+            "fr": "tous",
+            "terms": [
+              "全部"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "use",
+            "fr": "utiliser",
+            "terms": [
+              "使う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "father",
+            "fr": "père",
+            "terms": [
+              "父"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-just-a-little-sugar",
+      "changes": [
+        {
+          "added": {
+            "en": "father",
+            "fr": "père",
+            "terms": [
+              "父"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "add",
+            "fr": "mets",
+            "terms": [
+              "入れる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Yes, you may",
+            "fr": "Oui, tu peux",
+            "terms": [
+              "いい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "But",
+            "fr": "Mais",
+            "terms": [
+              "でも"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-first-time-takes-time",
+      "changes": [
+        {
+          "added": {
+            "en": "cake",
+            "fr": "gâteau",
+            "terms": [
+              "ケーキ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "making",
+            "fr": "faisais",
+            "terms": [
+              "作る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "first time",
+            "fr": "première fois",
+            "terms": [
+              "初めて"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "took",
+            "fr": "pris",
+            "terms": [
+              "かかる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-brother-better-at-cooking",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "better",
+            "fr": "mieux",
+            "terms": [
+              "上手"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-brother-teaches",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "showed",
+            "fr": "montré",
+            "terms": [
+              "教える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "small",
+            "fr": "petit",
+            "terms": [
+              "小さな"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "made",
+            "fr": "fait",
+            "terms": [
+              "できる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-not-a-pretty-cake",
+      "changes": [
+        {
+          "added": {
+            "en": "small",
+            "fr": "petit",
+            "terms": [
+              "小さい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "pretty",
+            "fr": "joli",
+            "terms": [
+              "綺麗"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-mother-not-home-yet",
+      "changes": [
+        {
+          "added": {
+            "en": "come home",
+            "fr": "rentrée",
+            "terms": [
+              "帰る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-wait-to-taste",
+      "changes": [
+        {
+          "before": {
+            "en": "brother",
+            "fr": "frère",
+            "terms": [
+              "兄"
+            ]
+          },
+          "after": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "mange",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "yet",
+            "fr": "encore",
+            "terms": [
+              "まだ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-set-out-cake",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "came home",
+            "fr": "retour",
+            "terms": [
+              "帰る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cake",
+            "fr": "gâteau",
+            "terms": [
+              "ケーキ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put",
+            "fr": "posé",
+            "terms": [
+              "置く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-mother-likes-cake",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ate",
+            "fr": "mangé",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shop",
+            "fr": "magasin",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "tastier",
+            "fr": "meilleur",
+            "terms": [
+              "美味しい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-not-too-sweet",
+      "changes": [
+        {
+          "added": {
+            "en": "cake",
+            "fr": "gâteau",
+            "terms": [
+              "ケーキ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "delicious",
+            "fr": "délicieux",
+            "terms": [
+              "美味しい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-bigger-one-next-year",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bigger",
+            "fr": "plus grand",
+            "terms": [
+              "もっと",
+              "大きい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "make",
+            "fr": "faire",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-birthday-cake-bake-for-mother-again",
+      "changes": [
+        {
+          "added": {
+            "en": "next year",
+            "fr": "année prochaine",
+            "terms": [
+              "来年"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "make",
+            "fr": "faire",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-back-to-classroom",
+      "changes": [
+        {
+          "added": {
+            "en": "Yesterday",
+            "fr": "Hier",
+            "terms": [
+              "昨日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "afternoon",
+            "fr": "après-midi",
+            "terms": [
+              "午後"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "school",
+            "fr": "école",
+            "terms": [
+              "学校"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "returned",
+            "fr": "retourné",
+            "terms": [
+              "戻る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-forgotten-book",
+      "changes": [
+        {
+          "added": {
+            "en": "forgotten",
+            "fr": "oublié",
+            "terms": [
+              "忘れる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "get",
+            "fr": "chercher",
+            "terms": [
+              "取る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-window-already-open",
+      "changes": [
+        {
+          "added": {
+            "en": "open",
+            "fr": "ouverte",
+            "terms": [
+              "開く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-quiet-cry",
+      "changes": [
+        {
+          "added": {
+            "en": "book",
+            "fr": "livre",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "putting",
+            "fr": "mettais",
+            "terms": [
+              "入れる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "quiet",
+            "fr": "petit",
+            "terms": [
+              "小さな"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cry",
+            "fr": "cri",
+            "terms": [
+              "声"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-anyone-there",
+      "changes": [
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-look-under-furniture",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "desks",
+            "fr": "bureaux",
+            "terms": [
+              "机"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-hear-it-again",
+      "changes": [
+        {
+          "added": {
+            "en": "quiet",
+            "fr": "petit",
+            "terms": [
+              "小さな"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "again",
+            "fr": "de nouveau",
+            "terms": [
+              "また"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-near-teachers-desk",
+      "changes": [
+        {
+          "added": {
+            "en": "cry",
+            "fr": "cri",
+            "terms": [
+              "声"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "teacher",
+            "fr": "professeur",
+            "terms": [
+              "先生"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-box-behind-desk",
+      "changes": [
+        {
+          "added": {
+            "en": "desk",
+            "fr": "bureau",
+            "terms": [
+              "机"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "large",
+            "fr": "grande",
+            "terms": [
+              "大きな"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-one-black-cat",
+      "changes": [
+        {
+          "added": {
+            "en": "box",
+            "fr": "boîte",
+            "terms": [
+              "箱"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "black",
+            "fr": "noir",
+            "terms": [
+              "黒い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "inside",
+            "fr": "dans",
+            "terms": [
+              "中"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-meowing-without-leaving",
+      "changes": [
+        {
+          "added": {
+            "en": "box",
+            "fr": "boîte",
+            "terms": [
+              "箱"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "coming out",
+            "fr": "sortir",
+            "terms": [
+              "出る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "quietly",
+            "fr": "doucement",
+            "terms": [
+              "小さな",
+              "声"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "meowing",
+            "fr": "miaulait",
+            "terms": [
+              "鳴く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-whose-cat",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-get-the-teacher",
+      "changes": [
+        {
+          "added": {
+            "en": "get",
+            "fr": "chercher",
+            "terms": [
+              "呼ぶ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allés",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-cat-from-nearby-home",
+      "changes": [
+        {
+          "added": {
+            "en": "teacher",
+            "fr": "professeur",
+            "terms": [
+              "先生"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "nearby",
+            "fr": "tout près",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "household",
+            "fr": "famille",
+            "terms": [
+              "家"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-sometimes-through-window",
+      "changes": [
+        {
+          "added": {
+            "en": "comes in",
+            "fr": "entre",
+            "terms": [
+              "入る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-leave-through-door",
+      "changes": [
+        {
+          "added": {
+            "en": "teacher",
+            "fr": "professeur",
+            "terms": [
+              "先生"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "opened",
+            "fr": "ouvert",
+            "terms": [
+              "開ける"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cat",
+            "fr": "chat",
+            "terms": [
+              "猫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "classroom",
+            "fr": "classe",
+            "terms": [
+              "教室"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "left",
+            "fr": "sorti",
+            "terms": [
+              "出る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-will-cat-return",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cat",
+            "fr": "chat",
+            "terms": [
+              "猫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "come",
+            "fr": "reviendra",
+            "terms": [
+              "来る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-cat-likes-school",
+      "changes": [
+        {
+          "added": {
+            "en": "cat",
+            "fr": "chat",
+            "terms": [
+              "猫"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-classroom-visitor-home-with-book",
+      "changes": [
+        {
+          "added": {
+            "en": "taking",
+            "fr": "emportant",
+            "terms": [
+              "持つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "home",
+            "fr": "maison",
+            "terms": [
+              "家"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "rentré",
+            "terms": [
+              "帰る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-visit-on-saturday",
+      "changes": [
+        {
+          "added": {
+            "en": "Saturday",
+            "fr": "Samedi",
+            "terms": [
+              "土曜日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "house",
+            "fr": "chez",
+            "terms": [
+              "家"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-letters-to-brother",
+      "changes": [
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "writes",
+            "fr": "écrit",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-too-far-to-meet",
+      "changes": [
+        {
+          "before": {
+            "en": "brother",
+            "fr": "frère",
+            "terms": [
+              "兄"
+            ]
+          },
+          "after": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "far away",
+            "fr": "lointaine",
+            "terms": [
+              "遠い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "town",
+            "fr": "ville",
+            "terms": [
+              "町"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "lives",
+            "fr": "habite",
+            "terms": [
+              "住む"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "see",
+            "fr": "voir",
+            "terms": [
+              "会う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-wants-to-send-email",
+      "changes": [
+        {
+          "added": {
+            "en": "day",
+            "fr": "jour",
+            "terms": [
+              "日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "email",
+            "fr": "mail",
+            "terms": [
+              "メール"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "send",
+            "fr": "envoyer",
+            "terms": [
+              "送る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-try-after-lunch",
+      "changes": [
+        {
+          "added": {
+            "en": "lunch",
+            "fr": "déjeuner",
+            "terms": [
+              "昼御飯"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "doing",
+            "fr": "faire",
+            "terms": [
+              "やる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-does-not-know-how",
+      "changes": [
+        {
+          "before": {
+            "en": "use",
+            "fr": "utiliser",
+            "terms": [
+              "使い方"
+            ]
+          },
+          "after": {
+            "en": "use",
+            "fr": "utiliser",
+            "terms": [
+              "使う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "know",
+            "fr": "sais",
+            "terms": [
+              "分かる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "replied",
+            "fr": "répondu",
+            "terms": [
+              "答える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "good",
+            "fr": "Bonne",
+            "terms": [
+              "いい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-explain-slowly",
+      "changes": [
+        {
+          "added": {
+            "en": "sat",
+            "fr": "assis",
+            "terms": [
+              "座る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "explained",
+            "fr": "expliqué",
+            "terms": [
+              "説明",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-characters-too-small",
+      "changes": [
+        {
+          "added": {
+            "en": "small",
+            "fr": "petits",
+            "terms": [
+              "小さい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bigger",
+            "fr": "Agrandissez",
+            "terms": [
+              "大きい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-can-see-now",
+      "changes": [
+        {
+          "added": {
+            "en": "kanji",
+            "fr": "kanjis",
+            "terms": [
+              "漢字"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bigger",
+            "fr": "agrandi",
+            "terms": [
+              "大きい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "clearly",
+            "fr": "clairement",
+            "terms": [
+              "よく"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-what-shall-i-write",
+      "changes": [
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-advice-about-flowers",
+      "changes": [
+        {
+          "added": {
+            "en": "garden",
+            "fr": "jardin",
+            "terms": [
+              "庭"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "write",
+            "fr": "écrire",
+            "terms": [
+              "書く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "replied",
+            "fr": "répondu",
+            "terms": [
+              "答える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-listen-and-write",
+      "changes": [
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "listening",
+            "fr": "écoutant",
+            "terms": [
+              "聞く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "email",
+            "fr": "mail",
+            "terms": [
+              "メール"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "wrote",
+            "fr": "écrit",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-message-about-garden",
+      "changes": [
+        {
+          "added": {
+            "en": "flowers",
+            "fr": "fleurs",
+            "terms": [
+              "花"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "beautiful",
+            "fr": "belles",
+            "terms": [
+              "綺麗"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "wrote",
+            "fr": "écrit",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-accidentally-delete",
+      "changes": [
+        {
+          "added": {
+            "en": "pressed",
+            "fr": "appuyé",
+            "terms": [
+              "押す"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "written",
+            "fr": "écrits",
+            "terms": [
+              "書く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "words",
+            "fr": "mots",
+            "terms": [
+              "言葉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "deleted",
+            "fr": "effacé",
+            "terms": [
+              "消す"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "But",
+            "fr": "Mais",
+            "terms": [
+              "でも"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-try-writing-again",
+      "changes": [
+        {
+          "added": {
+            "en": "all right",
+            "fr": "pas grave",
+            "terms": [
+              "大丈夫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "again",
+            "fr": "à nouveau",
+            "terms": [
+              "また"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-rewrite-on-his-own",
+      "changes": [
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "slowly",
+            "fr": "lentement",
+            "terms": [
+              "ゆっくり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "wrote",
+            "fr": "réécrit",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-tea-after-sending",
+      "changes": [
+        {
+          "added": {
+            "en": "email",
+            "fr": "mail",
+            "terms": [
+              "メール"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sending",
+            "fr": "envoyé",
+            "terms": [
+              "送る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "drank",
+            "fr": "bu",
+            "terms": [
+              "飲む"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-thanks-by-phone",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "email",
+            "fr": "mail",
+            "terms": [
+              "メール"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Thank you",
+            "fr": "Merci",
+            "terms": [
+              "ありがとう"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-now-i-can",
+      "changes": [
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "on my own",
+            "fr": "tout seul",
+            "terms": [
+              "一人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "write",
+            "fr": "écrire",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-grandpa-email-tomorrows-teacher",
+      "changes": [
+        {
+          "added": {
+            "en": "leaving",
+            "fr": "partir",
+            "terms": [
+              "帰る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "grandfather",
+            "fr": "grand-père",
+            "terms": [
+              "おじいさん"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Tomorrow",
+            "fr": "Demain",
+            "terms": [
+              "明日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "teach",
+            "fr": "apprendrai",
+            "terms": [
+              "教える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-visit-near-mountains",
+      "changes": [
+        {
+          "added": {
+            "en": "Saturday",
+            "fr": "Samedi",
+            "terms": [
+              "土曜日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "mountains",
+            "fr": "montagne",
+            "terms": [
+              "山"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "near",
+            "fr": "près",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "lives",
+            "fr": "habite",
+            "terms": [
+              "住む"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "visit",
+            "fr": "rendre visite",
+            "terms": [
+              "会う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-planned-noon-arrival",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "house",
+            "fr": "chez",
+            "terms": [
+              "家"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-two-stopped-trains",
+      "changes": [
+        {
+          "added": {
+            "en": "station",
+            "fr": "gare",
+            "terms": [
+              "駅"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "standing",
+            "fr": "à l’arrêt",
+            "terms": [
+              "止まる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-right-or-left",
+      "changes": [
+        {
+          "added": {
+            "en": "mountains",
+            "fr": "montagne",
+            "terms": [
+              "山"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "goes",
+            "fr": "va",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "left",
+            "fr": "gauche",
+            "terms": [
+              "左"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "nearby",
+            "fr": "près",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-helpful-directions",
+      "changes": [
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "told",
+            "fr": "indiqué",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-board-without-listening",
+      "changes": [
+        {
+          "added": {
+            "en": "listening",
+            "fr": "écouter",
+            "terms": [
+              "話",
+              "聞く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "carefully",
+            "fr": "bien",
+            "terms": [
+              "よく"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "boarded",
+            "fr": "monté",
+            "terms": [
+              "乗る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-assume-the-destination",
+      "changes": [
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "go",
+            "fr": "irait",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-look-outside",
+      "changes": [
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "outside",
+            "fr": "dehors",
+            "terms": [
+              "外"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looking",
+            "fr": "regardais",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-sea-not-mountains",
+      "changes": [
+        {
+          "added": {
+            "en": "mountains",
+            "fr": "montagne",
+            "terms": [
+              "山"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "see",
+            "fr": "voyais",
+            "terms": [
+              "見える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "clearly",
+            "fr": "très bien",
+            "terms": [
+              "よく"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-ask-the-neighbour",
+      "changes": [
+        {
+          "added": {
+            "en": "mountains",
+            "fr": "montagne",
+            "terms": [
+              "山"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "go",
+            "fr": "va",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "next to",
+            "fr": "à côté",
+            "terms": [
+              "隣"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-actual-destination",
+      "changes": [
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "goes",
+            "fr": "va",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "replied",
+            "fr": "répondu",
+            "terms": [
+              "答える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "No",
+            "fr": "Non",
+            "terms": [
+              "いいえ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-phone-at-next-station",
+      "changes": [
+        {
+          "added": {
+            "en": "next",
+            "fr": "suivante",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "got off",
+            "fr": "descendu",
+            "terms": [
+              "降りる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "phoned",
+            "fr": "téléphoné",
+            "terms": [
+              "電話",
+              "かける"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-late-phone-call",
+      "changes": [
+        {
+          "added": {
+            "en": "sea",
+            "fr": "mer",
+            "terms": [
+              "海"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "near",
+            "fr": "près",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-lunch-not-ready",
+      "changes": [
+        {
+          "added": {
+            "en": "all right",
+            "fr": "Pas de problème",
+            "terms": [
+              "大丈夫"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "lunch",
+            "fr": "déjeuner",
+            "terms": [
+              "昼御飯"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "made",
+            "fr": "préparé",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-postcards-while-waiting",
+      "changes": [
+        {
+          "added": {
+            "en": "next",
+            "fr": "prochain",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "time",
+            "fr": "temps",
+            "terms": [
+              "時間"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "station",
+            "fr": "gare",
+            "terms": [
+              "駅"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bought",
+            "fr": "acheté",
+            "terms": [
+              "買う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-beautiful-sea-gift",
+      "changes": [
+        {
+          "added": {
+            "en": "sea",
+            "fr": "mer",
+            "terms": [
+              "海"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "beautiful",
+            "fr": "belle",
+            "terms": [
+              "綺麗"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-check-before-boarding",
+      "changes": [
+        {
+          "added": {
+            "en": "next",
+            "fr": "suivant",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "train",
+            "fr": "train",
+            "terms": [
+              "電車"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "boarding",
+            "fr": "monter",
+            "terms": [
+              "乗る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allait",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-actual-one-arrival",
+      "changes": [
+        {
+          "added": {
+            "en": "afternoon",
+            "fr": "après-midi",
+            "terms": [
+              "午後"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "house",
+            "fr": "chez",
+            "terms": [
+              "家"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-friend-wants-the-sea",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sea",
+            "fr": "mer",
+            "terms": [
+              "海"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "go",
+            "fr": "aller",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-wrong-train-next-trip-together",
+      "changes": [
+        {
+          "added": {
+            "en": "Next time",
+            "fr": "prochaine fois",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sea",
+            "fr": "mer",
+            "terms": [
+              "海"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "go",
+            "fr": "allons",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "replied",
+            "fr": "répondu",
+            "terms": [
+              "答える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-likes-studying",
+      "changes": [
+        {
+          "added": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-study-snacks",
+      "changes": [
+        {
+          "added": {
+            "en": "study",
+            "fr": "étudie",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "always",
+            "fr": "toujours",
+            "terms": [
+              "いつも"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "mange",
+            "terms": [
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-already-knows-sit",
+      "changes": [
+        {
+          "added": {
+            "en": "Sit",
+            "fr": "Assis",
+            "terms": [
+              "座る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sits down",
+            "fr": "s’assoit",
+            "terms": [
+              "座る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "say",
+            "fr": "dis",
+            "terms": [
+              "言う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "straight away",
+            "fr": "tout de suite",
+            "terms": [
+              "すぐに"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "our",
+            "fr": "notre",
+            "terms": [
+              "うち"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-wait-not-yet",
+      "changes": [
+        {
+          "added": {
+            "en": "understand",
+            "fr": "comprend",
+            "terms": [
+              "分かる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-teaching-plan",
+      "changes": [
+        {
+          "added": {
+            "en": "Today",
+            "fr": "Aujourd’hui",
+            "terms": [
+              "今日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "teach",
+            "fr": "apprendre",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-ask-for-method",
+      "changes": [
+        {
+          "added": {
+            "en": "teach",
+            "fr": "apprendre",
+            "terms": [
+              "教える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-mothers-advice",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "show",
+            "fr": "Montre",
+            "terms": [
+              "見せる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "teach",
+            "fr": "apprends",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-food-location",
+      "changes": [
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "kitchen",
+            "fr": "cuisine",
+            "terms": [
+              "台所"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "box",
+            "fr": "boîte",
+            "terms": [
+              "箱"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-food-in-hand",
+      "changes": [
+        {
+          "added": {
+            "en": "food",
+            "fr": "nourriture",
+            "terms": [
+              "食べ物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "held",
+            "fr": "tenant",
+            "terms": [
+              "持つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "stood",
+            "fr": "placé",
+            "terms": [
+              "立つ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-looks-happy",
+      "changes": [
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "very",
+            "fr": "très",
+            "terms": [
+              "とても"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "happy",
+            "fr": "content",
+            "terms": [
+              "楽しい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-brief-wait",
+      "changes": [
+        {
+          "added": {
+            "en": "waited",
+            "fr": "attendu",
+            "terms": [
+              "待つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little while",
+            "fr": "petit moment",
+            "terms": [
+              "少し"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-give-reward",
+      "changes": [
+        {
+          "added": {
+            "en": "food",
+            "fr": "nourriture",
+            "terms": [
+              "食べ物"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-repeat-without-food",
+      "changes": [
+        {
+          "added": {
+            "en": "Next",
+            "fr": "Ensuite",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "food",
+            "fr": "nourriture",
+            "terms": [
+              "食べ物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "holding",
+            "fr": "tenir",
+            "terms": [
+              "持つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "word",
+            "fr": "mot",
+            "terms": [
+              "言葉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-straight-to-kitchen",
+      "changes": [
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "waiting",
+            "fr": "attendre",
+            "terms": [
+              "待つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "straight",
+            "fr": "directement",
+            "terms": [
+              "すぐに"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-food-more-important",
+      "changes": [
+        {
+          "added": {
+            "en": "Japanese",
+            "fr": "japonais",
+            "terms": [
+              "日本語"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Food",
+            "fr": "nourriture",
+            "terms": [
+              "食べ物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-possible-preference",
+      "changes": [
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "studying",
+            "fr": "étudier",
+            "terms": [
+              "勉強"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-question-for-dog",
+      "changes": [
+        {
+          "added": {
+            "en": "study",
+            "fr": "étudies",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "dog",
+            "fr": "chien",
+            "terms": [
+              "犬"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-same-as-narrator",
+      "changes": [
+        {
+          "added": {
+            "en": "mother",
+            "fr": "mère",
+            "terms": [
+              "母"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-hungry-student-silent-snack",
+      "changes": [
+        {
+          "added": {
+            "en": "saying",
+            "fr": "dire",
+            "terms": [
+              "言う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ate",
+            "fr": "mangé",
+            "terms": [
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-recent-move",
+      "changes": [
+        {
+          "added": {
+            "en": "Saturday",
+            "fr": "Samedi",
+            "terms": [
+              "土曜日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "older sister",
+            "fr": "sœur aînée",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "help",
+            "fr": "aider",
+            "terms": [
+              "手伝う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "new",
+            "fr": "nouvelle",
+            "terms": [
+              "新しい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "house",
+            "fr": "maison",
+            "terms": [
+              "家"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-afternoon-deadline",
+      "changes": [
+        {
+          "added": {
+            "en": "room",
+            "fr": "pièce",
+            "terms": [
+              "部屋"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "all",
+            "fr": "toutes",
+            "terms": [
+              "全部"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put away",
+            "fr": "ranger",
+            "terms": [
+              "片付ける"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "three in the afternoon",
+            "fr": "quinze heures",
+            "terms": [
+              "午後",
+              "三",
+              "～時"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-books-while-cleaning",
+      "changes": [
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "kitchen",
+            "fr": "cuisine",
+            "terms": [
+              "台所"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cleaning",
+            "fr": "nettoyait",
+            "terms": [
+              "掃除",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "boxes",
+            "fr": "cartons",
+            "terms": [
+              "箱"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "books",
+            "fr": "livres",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "took",
+            "fr": "sorti",
+            "terms": [
+              "出す"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "arranged",
+            "fr": "rangés",
+            "terms": [
+              "並べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-collection-since-childhood",
+      "changes": [
+        {
+          "added": {
+            "en": "childhood",
+            "fr": "enfance",
+            "terms": [
+              "子供",
+              "とき"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "collecting",
+            "fr": "collectionne",
+            "terms": [
+              "集める"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "books",
+            "fr": "livres",
+            "terms": [
+              "本"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-surprisingly-light-box",
+      "changes": [
+        {
+          "added": {
+            "en": "books",
+            "fr": "livres",
+            "terms": [
+              "本"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "boxes",
+            "fr": "cartons",
+            "terms": [
+              "箱"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "box",
+            "fr": "carton",
+            "terms": [
+              "箱"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "heavy",
+            "fr": "lourds",
+            "terms": [
+              "重い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "red",
+            "fr": "rouge",
+            "terms": [
+              "赤い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "very",
+            "fr": "très",
+            "terms": [
+              "とても"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-old-papers",
+      "changes": [
+        {
+          "added": {
+            "en": "opening",
+            "fr": "ouvert",
+            "terms": [
+              "開ける"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "old",
+            "fr": "vieux",
+            "terms": [
+              "古い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "lots",
+            "fr": "beaucoup",
+            "terms": [
+              "沢山"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "inside",
+            "fr": "à l’intérieur",
+            "terms": [
+              "入る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-stopped-before-discarding",
+      "changes": [
+        {
+          "added": {
+            "en": "throw",
+            "fr": "jeter",
+            "terms": [
+              "捨てる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "moment",
+            "fr": "peu",
+            "terms": [
+              "ちょっと"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Wait",
+            "fr": "Attends",
+            "terms": [
+              "待つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "told",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-check-again",
+      "changes": [
+        {
+          "added": {
+            "en": "inside",
+            "fr": "intérieur",
+            "terms": [
+              "中"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "carefully",
+            "fr": "bien",
+            "terms": [
+              "よく"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "look",
+            "fr": "regarder",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "again",
+            "fr": "encore une fois",
+            "terms": [
+              "また"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-childs-drawing",
+      "changes": [
+        {
+          "before": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          },
+          "after": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵",
+              "描く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sheets",
+            "fr": "feuilles",
+            "terms": [
+              "紙"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "closely",
+            "fr": "de près",
+            "terms": [
+              "よく"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardant",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "child",
+            "fr": "enfant",
+            "terms": [
+              "子供"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "house",
+            "fr": "maison",
+            "terms": [
+              "家"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-thank-you-written",
+      "changes": [
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Under",
+            "fr": "Sous",
+            "terms": [
+              "下"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Thank you",
+            "fr": "Merci",
+            "terms": [
+              "ありがとう"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-why-keep-this",
+      "changes": [
+        {
+          "before": {
+            "en": "treasure",
+            "fr": "tiens",
+            "terms": [
+              "大事"
+            ]
+          },
+          "after": {
+            "en": "treasure",
+            "fr": "tiens",
+            "terms": [
+              "大事",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "badly drawn",
+            "fr": "mal fait",
+            "terms": [
+              "下手"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "picture",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Why",
+            "fr": "Pourquoi",
+            "terms": [
+              "どうして"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-unexpected-artist",
+      "changes": [
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "smiled",
+            "fr": "souri",
+            "terms": [
+              "笑う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-childhood-present",
+      "changes": [
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "given",
+            "fr": "offert",
+            "terms": [
+              "あげる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-different-memories",
+      "changes": [
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "clearly",
+            "fr": "très bien",
+            "terms": [
+              "はっきり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "much",
+            "fr": "beaucoup",
+            "terms": [
+              "余り"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "remembered",
+            "fr": "souvenait",
+            "terms": [
+              "覚える"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "time",
+            "fr": "époque",
+            "terms": [
+              "とき"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-keep-on-every-move",
+      "changes": [
+        {
+          "added": {
+            "en": "moves",
+            "fr": "déménage",
+            "terms": [
+              "引っ越す"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "taking",
+            "fr": "emporter",
+            "terms": [
+              "持つ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "She",
+            "fr": "Elle",
+            "terms": [
+              "姉"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-lost-for-words",
+      "changes": [
+        {
+          "added": {
+            "en": "say",
+            "fr": "dire",
+            "terms": [
+              "言う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-glad-not-discarded",
+      "changes": [
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "thrown away",
+            "fr": "jeté",
+            "terms": [
+              "捨てる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-next-drawing-request",
+      "changes": [
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Next time",
+            "fr": "prochaine fois",
+            "terms": [
+              "今度"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "even",
+            "fr": "encore",
+            "terms": [
+              "もっと"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "better",
+            "fr": "mieux",
+            "terms": [
+              "上手"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "頼む"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-drawing-on-desk",
+      "changes": [
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "put",
+            "fr": "posé",
+            "terms": [
+              "置く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-red-box-missed-deadline-happy-sister",
+      "changes": [
+        {
+          "added": {
+            "en": "finished",
+            "fr": "terminé",
+            "terms": [
+              "終る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sister",
+            "fr": "sœur",
+            "terms": [
+              "姉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "drawing",
+            "fr": "dessin",
+            "terms": [
+              "絵"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looking",
+            "fr": "regardait",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-not-at-first",
+      "changes": [
+        {
+          "added": {
+            "en": "like",
+            "fr": "aimais",
+            "terms": [
+              "好き"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "No",
+            "fr": "Non",
+            "terms": [
+              "いいえ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-dark-and-scary",
+      "changes": [
+        {
+          "added": {
+            "en": "dark",
+            "fr": "sombre",
+            "terms": [
+              "暗い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "scary",
+            "fr": "effrayant",
+            "terms": [
+              "怖い"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-same-bridge",
+      "changes": [
+        {
+          "added": {
+            "en": "died",
+            "fr": "mourais",
+            "terms": [
+              "死ぬ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-why-return",
+      "changes": [
+        {
+          "before": {
+            "en": "again",
+            "fr": "rejoué",
+            "terms": [
+              "また"
+            ]
+          },
+          "after": {
+            "en": "play it again",
+            "fr": "rejoué",
+            "terms": [
+              "遊ぶ",
+              "また"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-brothers-help",
+      "changes": [
+        {
+          "before": {
+            "en": "brother",
+            "fr": "frère",
+            "terms": [
+              "兄"
+            ]
+          },
+          "after": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "taught",
+            "fr": "appris",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-watch-first",
+      "changes": [
+        {
+          "added": {
+            "en": "older brother",
+            "fr": "grand frère",
+            "terms": [
+              "兄"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "carefully",
+            "fr": "bien",
+            "terms": [
+              "よく"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "look",
+            "fr": "Regarde",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-crossing-bridge",
+      "changes": [
+        {
+          "added": {
+            "en": "walked",
+            "fr": "marché",
+            "terms": [
+              "歩く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bridge",
+            "fr": "pont",
+            "terms": [
+              "橋"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cross",
+            "fr": "traverser",
+            "terms": [
+              "渡る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-unknown-paths",
+      "changes": [
+        {
+          "added": {
+            "en": "unfamiliar",
+            "fr": "ne connais pas",
+            "terms": [
+              "知る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "walking",
+            "fr": "marcher",
+            "terms": [
+              "歩く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-music",
+      "changes": [
+        {
+          "added": {
+            "en": "listening",
+            "fr": "écouter",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-getting-better",
+      "changes": [
+        {
+          "added": {
+            "en": "before",
+            "fr": "avant",
+            "terms": [
+              "前"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "better",
+            "fr": "meilleur",
+            "terms": [
+              "上手"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-played-both",
+      "changes": [
+        {
+          "added": {
+            "en": "played",
+            "fr": "joué",
+            "terms": [
+              "遊ぶ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Yes",
+            "fr": "Oui",
+            "terms": [
+              "はい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-hard-but-fun",
+      "changes": [
+        {
+          "added": {
+            "en": "game",
+            "fr": "jeux",
+            "terms": [
+              "ゲーム"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "fun",
+            "fr": "amusants",
+            "terms": [
+              "面白い"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-advice",
+      "changes": [
+        {
+          "added": {
+            "en": "first time",
+            "fr": "première fois",
+            "terms": [
+              "初めて"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "playing",
+            "fr": "jouent",
+            "terms": [
+              "遊ぶ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "say",
+            "fr": "dire",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-take-a-break",
+      "changes": [
+        {
+          "added": {
+            "en": "scared",
+            "fr": "peur",
+            "terms": [
+              "怖い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "short",
+            "fr": "petite",
+            "terms": [
+              "少し"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-beginner-too",
+      "changes": [
+        {
+          "added": {
+            "en": "good",
+            "fr": "doué",
+            "terms": [
+              "上手"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-dark-souls-try-again",
+      "changes": [
+        {
+          "added": {
+            "en": "another",
+            "fr": "encore",
+            "terms": [
+              "また"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "give it",
+            "fr": "essayez",
+            "terms": [
+              "やる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-spring-trip",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Kyoto",
+            "fr": "Kyoto",
+            "terms": [
+              "京都"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "trip",
+            "fr": "voyage",
+            "terms": [
+              "旅行"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "parti",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-three-temples-planned",
+      "changes": [
+        {
+          "added": {
+            "en": "visit",
+            "fr": "visiter",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-morning-train",
+      "changes": [
+        {
+          "added": {
+            "en": "morning",
+            "fr": "matin",
+            "terms": [
+              "朝"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "early",
+            "fr": "tôt",
+            "terms": [
+              "早い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "took",
+            "fr": "pris",
+            "terms": [
+              "乗る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Kyoto",
+            "fr": "Kyoto",
+            "terms": [
+              "京都"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Station",
+            "fr": "gare",
+            "terms": [
+              "駅"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "got off",
+            "fr": "descendus",
+            "terms": [
+              "降りる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-many-places-on-map",
+      "changes": [
+        {
+          "added": {
+            "en": "visit",
+            "fr": "visiter",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "places",
+            "fr": "endroits",
+            "terms": [
+              "所"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "many",
+            "fr": "beaucoup",
+            "terms": [
+              "沢山"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-temple-by-bus",
+      "changes": [
+        {
+          "added": {
+            "en": "morning",
+            "fr": "matin",
+            "terms": [
+              "朝"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "old",
+            "fr": "vieux",
+            "terms": [
+              "古い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "temple",
+            "fr": "temple",
+            "terms": [
+              "お寺"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allés",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-cherry-blossoms",
+      "changes": [
+        {
+          "added": {
+            "en": "temple",
+            "fr": "temple",
+            "terms": [
+              "お寺"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cherry blossoms",
+            "fr": "fleurs de cerisier",
+            "terms": [
+              "桜",
+              "花"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "saw",
+            "fr": "vu",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-map-again",
+      "changes": [
+        {
+          "added": {
+            "en": "soon",
+            "fr": "vite",
+            "terms": [
+              "すぐに"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "again",
+            "fr": "à nouveau",
+            "terms": [
+              "また"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looked",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-next-temple",
+      "changes": [
+        {
+          "added": {
+            "en": "temple",
+            "fr": "temple",
+            "terms": [
+              "お寺"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "go",
+            "fr": "aller",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-friends-break",
+      "changes": [
+        {
+          "added": {
+            "en": "short",
+            "fr": "petite",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "break",
+            "fr": "pause",
+            "terms": [
+              "休む"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-matcha-and-sweets",
+      "changes": [
+        {
+          "added": {
+            "en": "temple",
+            "fr": "temple",
+            "terms": [
+              "お寺"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sweets",
+            "fr": "pâtisseries",
+            "terms": [
+              "お菓子"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ordered",
+            "fr": "commandé",
+            "terms": [
+              "頼む"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-telling-plans",
+      "changes": [
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "someone",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "day",
+            "fr": "journée",
+            "terms": [
+              "今日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "told",
+            "fr": "parlé",
+            "terms": [
+              "話す"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-all-today",
+      "changes": [
+        {
+          "added": {
+            "en": "showed",
+            "fr": "montré",
+            "terms": [
+              "見せる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "All",
+            "fr": "Tout",
+            "terms": [
+              "全部"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "today",
+            "fr": "aujourd’hui",
+            "terms": [
+              "今日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "asked",
+            "fr": "demandé",
+            "terms": [
+              "聞く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-riverside-path",
+      "changes": [
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "person",
+            "fr": "personne",
+            "terms": [
+              "人"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "path",
+            "fr": "chemin",
+            "terms": [
+              "道"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "told",
+            "fr": "indiqué",
+            "terms": [
+              "教える"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-take-your-time",
+      "changes": [
+        {
+          "added": {
+            "en": "over there",
+            "fr": "là-bas",
+            "terms": [
+              "あそこ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "walk",
+            "fr": "se promener",
+            "terms": [
+              "歩く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "nice",
+            "fr": "agréable",
+            "terms": [
+              "いい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-walking-to-river",
+      "changes": [
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "leaving",
+            "fr": "quitté",
+            "terms": [
+              "出る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "walked",
+            "fr": "marché",
+            "terms": [
+              "歩く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-flowers-and-photos",
+      "changes": [
+        {
+          "added": {
+            "en": "river",
+            "fr": "rivière",
+            "terms": [
+              "川"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "By",
+            "fr": "Au bord",
+            "terms": [
+              "そば"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "flowers",
+            "fr": "fleurs",
+            "terms": [
+              "花"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "looking",
+            "fr": "regardé",
+            "terms": [
+              "見る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "taking",
+            "fr": "pris",
+            "terms": [
+              "撮る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-only-one-temple",
+      "changes": [
+        {
+          "added": {
+            "en": "day",
+            "fr": "jour",
+            "terms": [
+              "日"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "visited",
+            "fr": "visité",
+            "terms": [
+              "見る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-loving-kyoto",
+      "changes": [
+        {
+          "added": {
+            "en": "slowly",
+            "fr": "prenant le temps",
+            "terms": [
+              "ゆっくり"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "walking",
+            "fr": "marcher",
+            "terms": [
+              "歩く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "Kyoto",
+            "fr": "Kyoto",
+            "terms": [
+              "京都"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "love",
+            "fr": "aimer",
+            "terms": [
+              "好き"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-return-invitation",
+      "changes": [
+        {
+          "added": {
+            "en": "come to Kyoto again",
+            "fr": "Revenons à Kyoto",
+            "terms": [
+              "来る",
+              "京都",
+              "また"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-kyoto-trip-sweets-for-mum",
+      "changes": [
+        {
+          "added": {
+            "en": "Next time",
+            "fr": "prochaine fois",
+            "terms": [
+              "次"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shop",
+            "fr": "boutique",
+            "terms": [
+              "店"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "sweets",
+            "fr": "pâtisseries",
+            "terms": [
+              "お菓子"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "buy",
+            "fr": "acheter",
+            "terms": [
+              "買う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "take home",
+            "fr": "rapporter",
+            "terms": [
+              "帰る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-tonights-party",
+      "changes": [
+        {
+          "added": {
+            "en": "friends",
+            "fr": "amis",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "party",
+            "fr": "fête",
+            "terms": [
+              "パーティー"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "have",
+            "fr": "faire",
+            "terms": [
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "my place",
+            "fr": "chez moi",
+            "terms": [
+              "うち"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-chicken-curry-plan",
+      "changes": [
+        {
+          "added": {
+            "en": "everyone",
+            "fr": "tout le monde",
+            "terms": [
+              "みんな"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "try",
+            "fr": "goûter",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "curry",
+            "fr": "curry",
+            "terms": [
+              "カレー"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "make",
+            "fr": "préparer",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-not-too-spicy",
+      "changes": [
+        {
+          "added": {
+            "en": "food",
+            "fr": "choses",
+            "terms": [
+              "物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "manger",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friends",
+            "fr": "amis",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "as mild as possible",
+            "fr": "le moins épicé possible",
+            "terms": [
+              "なるべく",
+              "辛い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "much",
+            "fr": "beaucoup",
+            "terms": [
+              "余り"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-shopping-list",
+      "changes": [
+        {
+          "added": {
+            "en": "going",
+            "fr": "aller",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "needed",
+            "fr": "besoin",
+            "terms": [
+              "必要"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "things",
+            "fr": "ce dont",
+            "terms": [
+              "物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "paper",
+            "fr": "feuille",
+            "terms": [
+              "紙"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "wrote down",
+            "fr": "noté",
+            "terms": [
+              "書く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-supermarket-after-lunch",
+      "changes": [
+        {
+          "added": {
+            "en": "lunch",
+            "fr": "déjeuner",
+            "terms": [
+              "昼御飯"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "nearby",
+            "fr": "du quartier",
+            "terms": [
+              "近く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shopping",
+            "fr": "courses",
+            "terms": [
+              "買い物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-choosing-ingredients",
+      "changes": [
+        {
+          "added": {
+            "en": "vegetables",
+            "fr": "légumes",
+            "terms": [
+              "野菜"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "chicken",
+            "fr": "poulet",
+            "terms": [
+              "鶏肉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "milk",
+            "fr": "lait",
+            "terms": [
+              "牛乳"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "choosing",
+            "fr": "choisi",
+            "terms": [
+              "選ぶ"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "section",
+            "fr": "rayon",
+            "terms": [
+              "売り場"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "went",
+            "fr": "allé",
+            "terms": [
+              "行く"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-extra-rice",
+      "changes": [
+        {
+          "added": {
+            "en": "home",
+            "fr": "maison",
+            "terms": [
+              "家"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "rice",
+            "fr": "riz",
+            "terms": [
+              "米"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "still be",
+            "fr": "rester",
+            "terms": [
+              "残る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "everyone",
+            "fr": "tout le monde",
+            "terms": [
+              "みんな"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-heavy-shopping",
+      "changes": [
+        {
+          "added": {
+            "en": "rice",
+            "fr": "riz",
+            "terms": [
+              "米"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "bought",
+            "fr": "acheté",
+            "terms": [
+              "買う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "shopping",
+            "fr": "courses",
+            "terms": [
+              "荷物"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "expected",
+            "fr": "prévu",
+            "terms": [
+              "思う"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ended up",
+            "fr": "se sont retrouvées",
+            "terms": [
+              "なる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-offer-of-help",
+      "changes": [
+        {
+          "added": {
+            "en": "got home",
+            "fr": "rentré",
+            "terms": [
+              "家",
+              "帰る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "early",
+            "fr": "tôt",
+            "terms": [
+              "早い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "come",
+            "fr": "viens",
+            "terms": [
+              "行く"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "called",
+            "fr": "téléphoné",
+            "terms": [
+              "電話"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-cutting-ahead",
+      "changes": [
+        {
+          "added": {
+            "en": "cook",
+            "fr": "cuisiner",
+            "terms": [
+              "料理"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "starting",
+            "fr": "commencer",
+            "terms": [
+              "始める"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "meat",
+            "fr": "viande",
+            "terms": [
+              "肉"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "small",
+            "fr": "petits",
+            "terms": [
+              "小さい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "cut",
+            "fr": "découpé",
+            "terms": [
+              "切る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-cooking-when-friend-arrives",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "arrived",
+            "fr": "arrivé",
+            "terms": [
+              "来る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "making",
+            "fr": "préparer",
+            "terms": [
+              "作る"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-taste-while-setting-table",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "setting out",
+            "fr": "disposait",
+            "terms": [
+              "並べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "curry",
+            "fr": "curry",
+            "terms": [
+              "カレー"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "tasted",
+            "fr": "goûté",
+            "terms": [
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-unexpected-spice",
+      "changes": [
+        {
+          "added": {
+            "en": "spicy",
+            "fr": "relever",
+            "terms": [
+              "辛い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "spicier",
+            "fr": "épicé",
+            "terms": [
+              "辛い"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "expected",
+            "fr": "prévu",
+            "terms": [
+              "思う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-milk-suggestion",
+      "changes": [
+        {
+          "added": {
+            "en": "at a loss",
+            "fr": "ne savais pas quoi faire",
+            "terms": [
+              "困る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "adding",
+            "fr": "ajouter",
+            "terms": [
+              "足す"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "said",
+            "fr": "dit",
+            "terms": [
+              "言う"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-easier-to-eat",
+      "changes": [
+        {
+          "added": {
+            "en": "milk",
+            "fr": "lait",
+            "terms": [
+              "牛乳"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "manger",
+            "terms": [
+              "食べる"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-glad-for-help",
+      "changes": [
+        {
+          "added": {
+            "en": "friend",
+            "fr": "ami",
+            "terms": [
+              "友達"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-ready-at-six-thirty",
+      "changes": [
+        {
+          "added": {
+            "en": "food",
+            "fr": "repas",
+            "terms": [
+              "料理"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "ready",
+            "fr": "prêt",
+            "terms": [
+              "終る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "set",
+            "fr": "mise",
+            "terms": [
+              "準備"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-smell-makes-hungry",
+      "changes": [
+        {
+          "added": {
+            "en": "good",
+            "fr": "bon",
+            "terms": [
+              "いい"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "little",
+            "fr": "peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "eat",
+            "fr": "manger",
+            "terms": [
+              "食べる"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "more",
+            "fr": "plus",
+            "terms": [
+              "また"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-story-evening-curry-hardest-part-waiting",
+      "changes": [
+        {
+          "added": {
+            "en": "cooking",
+            "fr": "cuisiner",
+            "terms": [
+              "料理"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "everyone",
+            "fr": "tout le monde",
+            "terms": [
+              "みんな"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "arrives",
+            "fr": "arrive",
+            "terms": [
+              "来る"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "harder",
+            "fr": "difficile",
+            "terms": [
+              "難しい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-leave-early-for-transfer",
+      "changes": [
+        {
+          "added": {
+            "en": "little",
+            "fr": "un peu",
+            "terms": [
+              "少し"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-book-inn-in-advance",
+      "changes": [
+        {
+          "before": {
+            "en": "reservation",
+            "fr": "réserver",
+            "terms": [
+              "予約"
+            ]
+          },
+          "after": {
+            "en": "reservation",
+            "fr": "réserver",
+            "terms": [
+              "予約",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-medicine-just-taken",
+      "changes": [
+        {
+          "added": {
+            "en": "still",
+            "fr": "encore",
+            "terms": [
+              "まだ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-check-before-departure",
+      "changes": [
+        {
+          "before": {
+            "en": "leave",
+            "fr": "départ",
+            "terms": [
+              "出発"
+            ]
+          },
+          "after": {
+            "en": "leave",
+            "fr": "départ",
+            "terms": [
+              "出発",
+              "する"
+            ]
+          }
+        },
+        {
+          "before": {
+            "en": "check",
+            "fr": "vérifierai",
+            "terms": [
+              "確認"
+            ]
+          },
+          "after": {
+            "en": "check",
+            "fr": "vérifierai",
+            "terms": [
+              "確認",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-button-with-gloves",
+      "changes": [
+        {
+          "before": {
+            "en": "gloves",
+            "fr": "gants",
+            "terms": [
+              "手袋"
+            ]
+          },
+          "after": {
+            "en": "gloves",
+            "fr": "gants",
+            "terms": [
+              "手袋",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-study-trade-for-future",
+      "changes": [
+        {
+          "before": {
+            "en": "studying",
+            "fr": "étudie",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studying",
+            "fr": "étudie",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "now",
+            "fr": "actuellement",
+            "terms": [
+              "今"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-diary-builds-confidence",
+      "changes": [
+        {
+          "added": {
+            "en": "before",
+            "fr": "avant",
+            "terms": [
+              "前"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-regret-after-match",
+      "changes": [
+        {
+          "before": {
+            "en": "practiced",
+            "fr": "entraîner",
+            "terms": [
+              "練習"
+            ]
+          },
+          "after": {
+            "en": "practiced",
+            "fr": "entraîner",
+            "terms": [
+              "練習",
+              "する"
+            ]
+          }
+        },
+        {
+          "added": {
+            "en": "more",
+            "fr": "davantage",
+            "terms": [
+              "もっと"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-kind-clerk-praised",
+      "changes": [
+        {
+          "added": {
+            "en": "always",
+            "fr": "toujours",
+            "terms": [
+              "いつも"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n4-polite-home-visit",
+      "changes": [
+        {
+          "before": {
+            "en": "convenient",
+            "fr": "convient",
+            "terms": [
+              "都合"
+            ]
+          },
+          "after": {
+            "en": "convenient",
+            "fr": "convient",
+            "terms": [
+              "都合",
+              "よろしい"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-chair-too-low",
+      "changes": [
+        {
+          "before": {
+            "en": "higher",
+            "fr": "haute",
+            "terms": [
+              "高い"
+            ]
+          },
+          "after": {
+            "en": "higher",
+            "fr": "plus haute",
+            "terms": [
+              "高い",
+              "もっと"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-hot-spring-too-hot",
+      "changes": [
+        {
+          "added": {
+            "en": "yet",
+            "fr": "encore",
+            "terms": [
+              "まだ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-brother-marriage-new-house",
+      "changes": [
+        {
+          "before": {
+            "en": "getting married",
+            "fr": "se marie",
+            "terms": [
+              "結婚"
+            ]
+          },
+          "after": {
+            "en": "getting married",
+            "fr": "se marie",
+            "terms": [
+              "結婚",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-lunch-out-cook-at-night",
+      "changes": [
+        {
+          "before": {
+            "en": "cook",
+            "fr": "cuisine",
+            "terms": [
+              "料理"
+            ]
+          },
+          "after": {
+            "en": "cook",
+            "fr": "cuisine",
+            "terms": [
+              "料理",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-soccer-and-running-yesterday",
+      "changes": [
+        {
+          "before": {
+            "en": "soccer",
+            "fr": "football",
+            "terms": [
+              "サッカー"
+            ]
+          },
+          "after": {
+            "en": "soccer",
+            "fr": "football",
+            "terms": [
+              "サッカー",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-fashion-magazine-talking-about-clothes",
+      "changes": [
+        {
+          "before": {
+            "en": "talking",
+            "fr": "parle",
+            "terms": [
+              "話"
+            ]
+          },
+          "after": {
+            "en": "talking",
+            "fr": "parle",
+            "terms": [
+              "話",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-absent-from-school-friend-explains-homework",
+      "changes": [
+        {
+          "before": {
+            "en": "absent",
+            "fr": "absent",
+            "terms": [
+              "欠席"
+            ]
+          },
+          "after": {
+            "en": "absent",
+            "fr": "absent",
+            "terms": [
+              "欠席",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-three-hours-study-rest-today",
+      "changes": [
+        {
+          "before": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強"
+            ]
+          },
+          "after": {
+            "en": "studied",
+            "fr": "étudié",
+            "terms": [
+              "勉強",
+              "する"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-movie-twice-want-again",
+      "changes": [
+        {
+          "added": {
+            "en": "more",
+            "fr": "encore",
+            "terms": [
+              "もう"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "production-n5-vocab-eleventh-free-go-walking",
+      "changes": [
+        {
+          "before": {
+            "en": "go for a walk",
+            "fr": "promène",
+            "terms": [
+              "散歩"
+            ]
+          },
+          "after": {
+            "en": "go for a walk",
+            "fr": "promène",
+            "terms": [
+              "散歩",
+              "する"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "reviewedFileSha256": {
+    "data/source/exercises.json": "d7950eec6ff7dc7b17b49091c4c156108ae1dc968d1d974bdfd257170412e019",
+    "data/source/locales/fr/exercises.json": "d9e23a71d90aaad630ba09b80ca5bad845559dee2b0f468160dae5e2620e4349",
+    "data/exercises.json": "9e4fe4821d7323585e39a3329736506aaab6190d1da7f4eb065807991cf0a9f6",
+    "data/locales/fr/exercises.json": "4f78d99a7990ea438e718460594b204e083c5bd81ab3460af2a76a5bd735c41c",
+    "data/jlpt-n5-vocabulary.json": "4f03d697924ab95fd956a462d09bb20f45f6a322b9575f15519ce14688f46a80",
+    "data/vocabulary-examples.json": "3a2dd5bf6f0d332978e1c8d987ec495f92e2e92d6ff8bbf61bd3f852908747e3"
+  }
+}

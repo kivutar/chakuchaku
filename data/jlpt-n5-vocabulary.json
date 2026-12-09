@@ -1091,6 +1091,7 @@
     "introducedAt": "n5",
     "source": "open-anki-jlpt-decks",
     "partOfSpeech": "noun",
+    "tokenizeAsWord": true,
     "inflections": [
       {
         "surface": "館",

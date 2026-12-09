@@ -6274,15 +6274,22 @@
     "promptVocabularyHints": [
       {
         "word": "read",
-        "vocabularyIds": ["vocab-24f188a06d2c"]
+        "vocabularyIds": [
+          "vocab-24f188a06d2c",
+          "vocab-0ac038632611"
+        ]
       },
       {
         "word": "quietly",
-        "vocabularyIds": ["vocab-61b57e2d4702"]
+        "vocabularyIds": [
+          "vocab-61b57e2d4702"
+        ]
       },
       {
         "word": "library",
-        "vocabularyIds": ["vocab-ca8d0efe19a3"]
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -6441,23 +6448,40 @@
     "promptVocabularyHints": [
       {
         "word": "library",
-        "vocabularyIds": ["vocab-ca8d0efe19a3"]
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
       },
       {
         "word": "borrow",
-        "vocabularyIds": ["vocab-fcc4b149bcdb"]
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
+        ]
       },
       {
         "word": "books",
-        "vocabularyIds": ["vocab-0ac038632611"]
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
       },
       {
         "word": "twice",
-        "vocabularyIds": ["vocab-7fc81b0ddd17", "vocab-c5f621b979db"]
+        "vocabularyIds": [
+          "vocab-7fc81b0ddd17",
+          "vocab-c5f621b979db"
+        ]
       },
       {
         "word": "week",
-        "vocabularyIds": ["vocab-fd63d3fc7c86"]
+        "vocabularyIds": [
+          "vocab-fd63d3fc7c86"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -6477,15 +6501,27 @@
     "promptVocabularyHints": [
       {
         "word": "tea",
-        "vocabularyIds": ["vocab-d18ca13aa386"]
+        "vocabularyIds": [
+          "vocab-d18ca13aa386"
+        ]
       },
       {
         "word": "hot",
-        "vocabularyIds": ["vocab-dec4a6497500"]
+        "vocabularyIds": [
+          "vocab-dec4a6497500"
+        ]
       },
       {
         "word": "one",
-        "vocabularyIds": ["vocab-277587e6fa07"]
+        "vocabularyIds": [
+          "vocab-277587e6fa07"
+        ]
+      },
+      {
+        "word": "Excuse me",
+        "vocabularyIds": [
+          "vocab-20c644122287"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -6533,23 +6569,39 @@
     "promptVocabularyHints": [
       {
         "word": "people",
-        "vocabularyIds": ["vocab-f3b7e57e86cd"]
+        "vocabularyIds": [
+          "vocab-f3b7e57e86cd"
+        ]
       },
       {
         "word": "party",
-        "vocabularyIds": ["vocab-37388d6a51a3"]
+        "vocabularyIds": [
+          "vocab-37388d6a51a3"
+        ]
       },
       {
         "word": "cakes",
-        "vocabularyIds": ["vocab-da08a01c25e4"]
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
       },
       {
         "word": "many",
-        "vocabularyIds": ["vocab-c148271b701d"]
+        "vocabularyIds": [
+          "vocab-c148271b701d"
+        ]
       },
       {
         "word": "buy",
-        "vocabularyIds": ["vocab-1b65a0cb82d2"]
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "coming",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -7120,19 +7172,33 @@
     "promptVocabularyHints": [
       {
         "word": "bed",
-        "vocabularyIds": ["vocab-50eb0e80c367"]
+        "vocabularyIds": [
+          "vocab-50eb0e80c367"
+        ]
       },
       {
         "word": "now",
-        "vocabularyIds": ["vocab-0960d185c7f1"]
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
       },
       {
         "word": "early",
-        "vocabularyIds": ["vocab-72460e05df01"]
+        "vocabularyIds": [
+          "vocab-72460e05df01"
+        ]
       },
       {
         "word": "tomorrow",
-        "vocabularyIds": ["vocab-bec9ce9d08c8"]
+        "vocabularyIds": [
+          "vocab-bec9ce9d08c8"
+        ]
+      },
+      {
+        "word": "getting up",
+        "vocabularyIds": [
+          "vocab-72c5b362c4f2"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -7150,20 +7216,29 @@
     "type": "production",
     "promptVocabularyHints": [
       {
-        "word": "dinner",
-        "vocabularyIds": ["vocab-696613003517"]
+        "word": "eat dinner",
+        "vocabularyIds": [
+          "vocab-696613003517",
+          "vocab-ec4fa4315542"
+        ]
       },
       {
         "word": "restaurant",
-        "vocabularyIds": ["vocab-61c233ab6a5e"]
+        "vocabularyIds": [
+          "vocab-61c233ab6a5e"
+        ]
       },
       {
         "word": "work",
-        "vocabularyIds": ["vocab-cdf28ddaf837"]
+        "vocabularyIds": [
+          "vocab-cdf28ddaf837"
+        ]
       },
       {
         "word": "after",
-        "vocabularyIds": ["vocab-415439a1dbb6"]
+        "vocabularyIds": [
+          "vocab-415439a1dbb6"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -7556,15 +7631,24 @@
     "promptVocabularyHints": [
       {
         "word": "Sundays",
-        "vocabularyIds": ["vocab-b7519a0f57a7"]
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
       },
       {
         "word": "clean",
-        "vocabularyIds": ["vocab-8af58778f14e", "vocab-21537eeda1e7"]
+        "vocabularyIds": [
+          "vocab-8af58778f14e",
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "cook",
-        "vocabularyIds": ["vocab-6ab8f730431c", "vocab-a4ccf0b7bace"]
+        "vocabularyIds": [
+          "vocab-6ab8f730431c",
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -7955,15 +8039,22 @@
     "promptVocabularyHints": [
       {
         "word": "When",
-        "vocabularyIds": ["vocab-c9d354f557b3"]
+        "vocabularyIds": [
+          "vocab-c9d354f557b3"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       },
       {
         "word": "test",
-        "vocabularyIds": ["vocab-bffa6c2157d5"]
+        "vocabularyIds": [
+          "vocab-bffa6c2157d5",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -8219,19 +8310,29 @@
     "promptVocabularyHints": [
       {
         "word": "Sundays",
-        "vocabularyIds": ["vocab-b7519a0f57a7"]
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
       },
       {
         "word": "laundry",
-        "vocabularyIds": ["vocab-30e81148f7ab"]
+        "vocabularyIds": [
+          "vocab-30e81148f7ab",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "room",
-        "vocabularyIds": ["vocab-23523bbf8d9c"]
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
       },
       {
         "word": "cleaning",
-        "vocabularyIds": ["vocab-21537eeda1e7"]
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -8435,19 +8536,28 @@
     "promptVocabularyHints": [
       {
         "word": "brother",
-        "vocabularyIds": ["vocab-cda9169e9fa2"]
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
       },
       {
         "word": "sister",
-        "vocabularyIds": ["vocab-735d35e5b1be"]
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
       },
       {
         "word": "English",
-        "vocabularyIds": ["vocab-0f7ce836ef7a"]
+        "vocabularyIds": [
+          "vocab-0f7ce836ef7a"
+        ]
       },
       {
         "word": "studying",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -8763,19 +8873,28 @@
     "promptVocabularyHints": [
       {
         "word": "study",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       },
       {
         "word": "hour",
-        "vocabularyIds": ["vocab-4616bda99d66"]
+        "vocabularyIds": [
+          "vocab-4616bda99d66"
+        ]
       },
       {
         "word": "evening",
-        "vocabularyIds": ["vocab-2eff08417f34"]
+        "vocabularyIds": [
+          "vocab-2eff08417f34"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -8792,15 +8911,28 @@
     "promptVocabularyHints": [
       {
         "word": "library",
-        "vocabularyIds": ["vocab-ca8d0efe19a3"]
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
       },
       {
         "word": "yesterday",
-        "vocabularyIds": ["vocab-eb208b6436bb"]
+        "vocabularyIds": [
+          "vocab-eb208b6436bb"
+        ]
       },
       {
         "word": "borrow",
-        "vocabularyIds": ["vocab-0ac038632611", "vocab-fcc4b149bcdb"]
+        "vocabularyIds": [
+          "vocab-0ac038632611",
+          "vocab-fcc4b149bcdb"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -8819,19 +8951,28 @@
     "promptVocabularyHints": [
       {
         "word": "shoes",
-        "vocabularyIds": ["vocab-d2110e85159b"]
+        "vocabularyIds": [
+          "vocab-d2110e85159b"
+        ]
       },
       {
         "word": "heavy",
-        "vocabularyIds": ["vocab-beff4a4d6b56"]
+        "vocabularyIds": [
+          "vocab-beff4a4d6b56"
+        ]
       },
       {
         "word": "lighter",
-        "vocabularyIds": ["vocab-463ea6ce108e"]
+        "vocabularyIds": [
+          "vocab-463ea6ce108e",
+          "vocab-b87d435fd7f9"
+        ]
       },
       {
         "word": "want",
-        "vocabularyIds": ["vocab-c7c31671d53c"]
+        "vocabularyIds": [
+          "vocab-c7c31671d53c"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -9181,19 +9322,30 @@
     "promptVocabularyHints": [
       {
         "word": "morning",
-        "vocabularyIds": ["vocab-ecd92861d4d7"]
+        "vocabularyIds": [
+          "vocab-ecd92861d4d7"
+        ]
       },
       {
         "word": "newspaper",
-        "vocabularyIds": ["vocab-f906b238c9c2", "vocab-24f188a06d2c"]
+        "vocabularyIds": [
+          "vocab-f906b238c9c2",
+          "vocab-24f188a06d2c"
+        ]
       },
       {
         "word": "breakfast",
-        "vocabularyIds": ["vocab-40ae6dddb10a", "vocab-2bf5dccca2b0", "vocab-ec4fa4315542"]
+        "vocabularyIds": [
+          "vocab-818846d31820",
+          "vocab-ec4fa4315542"
+        ]
       },
       {
         "word": "work",
-        "vocabularyIds": ["vocab-cdf28ddaf837", "vocab-dfb6d8ba613b"]
+        "vocabularyIds": [
+          "vocab-cdf28ddaf837",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -9499,23 +9651,39 @@
     "promptVocabularyHints": [
       {
         "word": "buy",
-        "vocabularyIds": ["vocab-1b65a0cb82d2"]
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
       },
       {
         "word": "bicycle",
-        "vocabularyIds": ["vocab-457ac376d17f"]
+        "vocabularyIds": [
+          "vocab-457ac376d17f"
+        ]
       },
       {
         "word": "month",
-        "vocabularyIds": ["vocab-55fef51b0694"]
+        "vocabularyIds": [
+          "vocab-55fef51b0694"
+        ]
       },
       {
         "word": "convenient",
-        "vocabularyIds": ["vocab-7eeea113076f"]
+        "vocabularyIds": [
+          "vocab-7eeea113076f"
+        ]
       },
       {
         "word": "think",
-        "vocabularyIds": ["vocab-c64ca071011e"]
+        "vocabularyIds": [
+          "vocab-c64ca071011e"
+        ]
+      },
+      {
+        "word": "new",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -9633,23 +9801,39 @@
     "promptVocabularyHints": [
       {
         "word": "Tomorrow",
-        "vocabularyIds": ["vocab-bec9ce9d08c8"]
+        "vocabularyIds": [
+          "vocab-bec9ce9d08c8"
+        ]
       },
       {
         "word": "Sunday",
-        "vocabularyIds": ["vocab-b7519a0f57a7"]
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
       },
       {
         "word": "school",
-        "vocabularyIds": ["vocab-42edc1b83779"]
+        "vocabularyIds": [
+          "vocab-42edc1b83779"
+        ]
       },
       {
         "word": "go",
-        "vocabularyIds": ["vocab-ec22142c23d3"]
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       },
       {
         "word": "rest",
-        "vocabularyIds": ["vocab-acc3dd26ba1e"]
+        "vocabularyIds": [
+          "vocab-acc3dd26ba1e"
+        ]
+      },
+      {
+        "word": "plenty",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -10216,19 +10400,33 @@
     "promptVocabularyHints": [
       {
         "word": "school",
-        "vocabularyIds": ["vocab-42edc1b83779"]
+        "vocabularyIds": [
+          "vocab-42edc1b83779"
+        ]
       },
       {
         "word": "home",
-        "vocabularyIds": ["vocab-8af58778f14e"]
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
       },
       {
         "word": "close",
-        "vocabularyIds": ["vocab-d72e08381953"]
+        "vocabularyIds": [
+          "vocab-d72e08381953"
+        ]
       },
       {
         "word": "old",
-        "vocabularyIds": ["vocab-e5fd15d61360"]
+        "vocabularyIds": [
+          "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11080,15 +11278,22 @@
     "promptVocabularyHints": [
       {
         "word": "studying",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       },
       {
         "word": "every day",
-        "vocabularyIds": ["vocab-1b6483e173f3"]
+        "vocabularyIds": [
+          "vocab-1b6483e173f3"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11146,11 +11351,16 @@
     "promptVocabularyHints": [
       {
         "word": "studied",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "summer vacation",
-        "vocabularyIds": ["vocab-bd3e79e89fe2"]
+        "vocabularyIds": [
+          "vocab-bd3e79e89fe2"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11184,19 +11394,28 @@
     "promptVocabularyHints": [
       {
         "word": "cleaned",
-        "vocabularyIds": ["vocab-21537eeda1e7"]
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "room",
-        "vocabularyIds": ["vocab-23523bbf8d9c"]
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
       },
       {
         "word": "child",
-        "vocabularyIds": ["vocab-5fd1d3759699"]
+        "vocabularyIds": [
+          "vocab-5fd1d3759699"
+        ]
       },
       {
         "word": "sleeping",
-        "vocabularyIds": ["vocab-50eb0e80c367"]
+        "vocabularyIds": [
+          "vocab-50eb0e80c367"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11220,19 +11439,28 @@
     "promptVocabularyHints": [
       {
         "word": "studying",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       },
       {
         "word": "book",
-        "vocabularyIds": ["vocab-0ac038632611"]
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
       },
       {
         "word": "good",
-        "vocabularyIds": ["vocab-ef4cce00951f"]
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11285,19 +11513,28 @@
     "promptVocabularyHints": [
       {
         "word": "father",
-        "vocabularyIds": ["vocab-d15ca6ea1179"]
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
       },
       {
         "word": "younger brother",
-        "vocabularyIds": ["vocab-7e8dc4d63e82"]
+        "vocabularyIds": [
+          "vocab-7e8dc4d63e82"
+        ]
       },
       {
         "word": "clean",
-        "vocabularyIds": ["vocab-21537eeda1e7"]
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "room",
-        "vocabularyIds": ["vocab-23523bbf8d9c"]
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -11772,11 +12009,16 @@
     "promptVocabularyHints": [
       {
         "word": "homework",
-        "vocabularyIds": ["vocab-f26f501fa1c2"]
+        "vocabularyIds": [
+          "vocab-f26f501fa1c2",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "today",
-        "vocabularyIds": ["vocab-6b9362de88a7"]
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -12274,11 +12516,16 @@
     "promptVocabularyHints": [
       {
         "word": "studying",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -12877,11 +13124,16 @@
     "promptVocabularyHints": [
       {
         "word": "studied",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -13040,11 +13292,16 @@
     "promptVocabularyHints": [
       {
         "word": "call",
-        "vocabularyIds": ["vocab-24df87472770"]
+        "vocabularyIds": [
+          "vocab-24df87472770",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "mother",
-        "vocabularyIds": ["vocab-7fa86c660a00"]
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -13142,15 +13399,22 @@
     "promptVocabularyHints": [
       {
         "word": "younger brother",
-        "vocabularyIds": ["vocab-7e8dc4d63e82"]
+        "vocabularyIds": [
+          "vocab-7e8dc4d63e82"
+        ]
       },
       {
         "word": "studying",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "Japanese",
-        "vocabularyIds": ["vocab-e6870aa0d14e"]
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -13440,11 +13704,16 @@
     "promptVocabularyHints": [
       {
         "word": "call",
-        "vocabularyIds": ["vocab-24df87472770"]
+        "vocabularyIds": [
+          "vocab-24df87472770",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "mother",
-        "vocabularyIds": ["vocab-7fa86c660a00"]
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -13813,11 +14082,16 @@
     "promptVocabularyHints": [
       {
         "word": "tired",
-        "vocabularyIds": ["vocab-65f5cb2d1bd4"]
+        "vocabularyIds": [
+          "vocab-65f5cb2d1bd4"
+        ]
       },
       {
         "word": "study",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -13961,15 +14235,22 @@
     "promptVocabularyHints": [
       {
         "word": "went",
-        "vocabularyIds": ["vocab-ec22142c23d3"]
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       },
       {
         "word": "library",
-        "vocabularyIds": ["vocab-ca8d0efe19a3"]
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
       },
       {
         "word": "study",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14046,15 +14327,22 @@
     "promptVocabularyHints": [
       {
         "word": "overslept",
-        "vocabularyIds": ["vocab-dedac553ff95"]
+        "vocabularyIds": [
+          "vocab-dedac553ff95",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "late",
-        "vocabularyIds": ["vocab-6762b46e5f55"]
+        "vocabularyIds": [
+          "vocab-6762b46e5f55"
+        ]
       },
       {
         "word": "school",
-        "vocabularyIds": ["vocab-42edc1b83779"]
+        "vocabularyIds": [
+          "vocab-42edc1b83779"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14511,15 +14799,22 @@
     "promptVocabularyHints": [
       {
         "word": "studied",
-        "vocabularyIds": ["vocab-15863d9e899d"]
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "three",
-        "vocabularyIds": ["vocab-1bedf722c04a"]
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
       },
       {
         "word": "hours",
-        "vocabularyIds": ["vocab-f6a8c4a23b51"]
+        "vocabularyIds": [
+          "vocab-f6a8c4a23b51"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14612,15 +14907,27 @@
     "promptVocabularyHints": [
       {
         "word": "looking",
-        "vocabularyIds": ["vocab-385cc0d9ee98"]
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       },
       {
         "word": "photo",
-        "vocabularyIds": ["vocab-d5901ecbf5fb"]
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
       },
       {
         "word": "happy",
-        "vocabularyIds": ["vocab-58974357459a"]
+        "vocabularyIds": [
+          "vocab-58974357459a"
+        ]
+      },
+      {
+        "word": "makes me",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14635,11 +14942,22 @@
     "promptVocabularyHints": [
       {
         "word": "taking",
-        "vocabularyIds": ["vocab-dcd3acd6b659"]
+        "vocabularyIds": [
+          "vocab-dcd3acd6b659"
+        ]
       },
       {
         "word": "medicine",
-        "vocabularyIds": ["vocab-87bbe3de9902"]
+        "vocabularyIds": [
+          "vocab-87bbe3de9902"
+        ]
+      },
+      {
+        "word": "make you better",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f",
+          "vocab-3653e718a1a5"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14695,27 +15013,51 @@
     "promptVocabularyHints": [
       {
         "word": "Sundays",
-        "vocabularyIds": ["vocab-b7519a0f57a7"]
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
       },
       {
         "word": "like",
-        "vocabularyIds": ["vocab-32a5e8698306"]
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
       },
       {
         "word": "reading",
-        "vocabularyIds": ["vocab-24f188a06d2c"]
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
       },
       {
         "word": "books",
-        "vocabularyIds": ["vocab-0ac038632611"]
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
       },
       {
         "word": "watching",
-        "vocabularyIds": ["vocab-385cc0d9ee98"]
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       },
       {
         "word": "movies",
-        "vocabularyIds": ["vocab-7b9d866e6dc2"]
+        "vocabularyIds": [
+          "vocab-7b9d866e6dc2"
+        ]
+      },
+      {
+        "word": "do",
+        "vocabularyIds": [
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "things",
+        "vocabularyIds": [
+          "vocab-2ab01f1ec07e"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -14763,11 +15105,21 @@
     "promptVocabularyHints": [
       {
         "word": "medicine",
-        "vocabularyIds": ["vocab-87bbe3de9902"]
+        "vocabularyIds": [
+          "vocab-87bbe3de9902"
+        ]
       },
       {
         "word": "bitter",
-        "vocabularyIds": ["vocab-b264619d7291"]
+        "vocabularyIds": [
+          "vocab-b264619d7291"
+        ]
+      },
+      {
+        "word": "tastes",
+        "vocabularyIds": [
+          "vocab-40977d83691d"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -15350,15 +15702,22 @@
     "promptVocabularyHints": [
       {
         "word": "worried",
-        "vocabularyIds": ["vocab-a7095a66e0d8"]
+        "vocabularyIds": [
+          "vocab-a7095a66e0d8",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "mother",
-        "vocabularyIds": ["vocab-7fa86c660a00"]
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
       },
       {
         "word": "come",
-        "vocabularyIds": ["vocab-bc01756b4d89"]
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ],
     "grammarPointIds": [
@@ -15585,7 +15944,18 @@
     "solution": "ここから駅が見えます。",
     "type": "production",
     "promptVocabularyHints": [
-      { "word": "station", "vocabularyIds": ["vocab-d29031265cf4"] }
+      {
+        "word": "station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "here",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
+      }
     ],
     "grammarPointIds": ["mieru-kikoeru"]
   },
@@ -15598,7 +15968,19 @@
       "外": "vocab-6109638dac53"
     },
     "promptVocabularyHints": [
-      { "word": "birds", "vocabularyIds": ["vocab-683f3e7fb085"] }
+      {
+        "word": "birds",
+        "vocabularyIds": [
+          "vocab-683f3e7fb085",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "outside",
+        "vocabularyIds": [
+          "vocab-6109638dac53"
+        ]
+      }
     ],
     "grammarPointIds": ["mieru-kikoeru"]
   },
@@ -15628,15 +16010,22 @@
     "promptVocabularyHints": [
       {
         "word": "teacher",
-        "vocabularyIds": ["vocab-497356cf0646"]
+        "vocabularyIds": [
+          "vocab-497356cf0646"
+        ]
       },
       {
         "word": "explained",
-        "vocabularyIds": ["vocab-9683551a843c"]
+        "vocabularyIds": [
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "word",
-        "vocabularyIds": ["vocab-cef4a2049ff3"]
+        "vocabularyIds": [
+          "vocab-cef4a2049ff3"
+        ]
       }
     ],
     "grammarPointIds": ["te-itadaku"]
@@ -15688,15 +16077,22 @@
     "promptVocabularyHints": [
       {
         "word": "doctor",
-        "vocabularyIds": ["vocab-60e888b69674"]
+        "vocabularyIds": [
+          "vocab-60e888b69674"
+        ]
       },
       {
         "word": "explained",
-        "vocabularyIds": ["vocab-9683551a843c"]
+        "vocabularyIds": [
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "medicine",
-        "vocabularyIds": ["vocab-87bbe3de9902"]
+        "vocabularyIds": [
+          "vocab-87bbe3de9902"
+        ]
       }
     ],
     "grammarPointIds": ["te-kudasaru"]
@@ -15862,11 +16258,21 @@
     "promptVocabularyHints": [
       {
         "word": "today",
-        "vocabularyIds": ["vocab-6b9362de88a7"]
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
       },
       {
         "word": "dish",
-        "vocabularyIds": ["vocab-6ab8f730431c"]
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "This",
+        "vocabularyIds": [
+          "vocab-57367d42ac5c"
+        ]
       }
     ],
     "grammarPointIds": ["gozaimasu"]
@@ -16219,19 +16625,28 @@
     "promptVocabularyHints": [
       {
         "word": "takes",
-        "vocabularyIds": ["vocab-0a3ea16df0dc"]
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
+        ]
       },
       {
         "word": "hour",
-        "vocabularyIds": ["vocab-f6a8c4a23b51"]
+        "vocabularyIds": [
+          "vocab-f6a8c4a23b51"
+        ]
       },
       {
         "word": "clean",
-        "vocabularyIds": ["vocab-21537eeda1e7"]
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
       },
       {
         "word": "room",
-        "vocabularyIds": ["vocab-23523bbf8d9c"]
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
       }
     ],
     "grammarPointIds": ["noni-purpose"]
@@ -16706,6 +17121,18 @@
         "vocabularyIds": [
           "vocab-73fc24d6d3cb"
         ]
+      },
+      {
+        "word": "turn",
+        "vocabularyIds": [
+          "vocab-9b9a58f11bf9"
+        ]
+      },
+      {
+        "word": "left",
+        "vocabularyIds": [
+          "vocab-14be5202d5b3"
+        ]
       }
     ]
   },
@@ -16724,6 +17151,24 @@
         "word": "shop",
         "vocabularyIds": [
           "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "turn",
+        "vocabularyIds": [
+          "vocab-9b9a58f11bf9"
+        ]
+      },
+      {
+        "word": "right",
+        "vocabularyIds": [
+          "vocab-ed6bd4d73b76"
+        ]
+      },
+      {
+        "word": "in front",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
         ]
       }
     ]
@@ -16764,6 +17209,12 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "come",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ]
   },
@@ -16781,6 +17232,12 @@
         "word": "water",
         "vocabularyIds": [
           "vocab-28ddfdc9290c"
+        ]
+      },
+      {
+        "word": "bought",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
         ]
       }
     ]
@@ -16811,6 +17268,24 @@
         "vocabularyIds": [
           "vocab-82dcbecaf875"
         ]
+      },
+      {
+        "word": "went into",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "swam",
+        "vocabularyIds": [
+          "vocab-76a7f713c3db"
+        ]
       }
     ]
   },
@@ -16838,6 +17313,12 @@
         "word": "window",
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "bird",
+        "vocabularyIds": [
+          "vocab-683f3e7fb085"
         ]
       }
     ]
@@ -16868,6 +17349,12 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "sea",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
       }
     ]
   },
@@ -16897,6 +17384,24 @@
         "vocabularyIds": [
           "vocab-4c99b14fe21c"
         ]
+      },
+      {
+        "word": "come back",
+        "vocabularyIds": [
+          "vocab-2793645cdcc0"
+        ]
+      },
+      {
+        "word": "finishes",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "here",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
       }
     ]
   },
@@ -16925,6 +17430,24 @@
         "vocabularyIds": [
           "vocab-4c99b14fe21c"
         ]
+      },
+      {
+        "word": "morning",
+        "vocabularyIds": [
+          "vocab-d1ce9c780dd7"
+        ]
+      },
+      {
+        "word": "soon",
+        "vocabularyIds": [
+          "vocab-7d35ef299db0"
+        ]
+      },
+      {
+        "word": "finish",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
       }
     ]
   },
@@ -16952,6 +17475,18 @@
         "vocabularyIds": [
           "vocab-3097f42345bf"
         ]
+      },
+      {
+        "word": "lined up",
+        "vocabularyIds": [
+          "vocab-1e3947686d28"
+        ]
+      },
+      {
+        "word": "identical",
+        "vocabularyIds": [
+          "vocab-9ff4f40a3428"
+        ]
       }
     ]
   },
@@ -16976,7 +17511,14 @@
       {
         "word": "snowing",
         "vocabularyIds": [
+          "vocab-79db1765ce26",
           "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "now",
+        "vocabularyIds": [
+          "vocab-89beba69de5a"
         ]
       }
     ]
@@ -17007,6 +17549,19 @@
         "vocabularyIds": [
           "vocab-0f7ce836ef7a"
         ]
+      },
+      {
+        "word": "library",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "studying",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -17036,6 +17591,24 @@
         "word": "books",
         "vocabularyIds": [
           "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "Japanese",
+        "vocabularyIds": [
+          "vocab-cf2abf0c5be3"
+        ]
+      },
+      {
+        "word": "foreign",
+        "vocabularyIds": [
+          "vocab-8aa646a4debc"
+        ]
+      },
+      {
+        "word": "here",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
         ]
       }
     ]
@@ -17091,7 +17664,8 @@
       {
         "word": "graduating",
         "vocabularyIds": [
-          "vocab-2183db666af4"
+          "vocab-2183db666af4",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -17299,7 +17873,8 @@
       {
         "word": "explaining",
         "vocabularyIds": [
-          "vocab-9683551a843c"
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -17333,6 +17908,18 @@
         "vocabularyIds": [
           "vocab-a76603aae6e4"
         ]
+      },
+      {
+        "word": "station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "take",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
+        ]
       }
     ]
   },
@@ -17351,6 +17938,24 @@
         "word": "sturdy",
         "vocabularyIds": [
           "vocab-62a0b787b977"
+        ]
+      },
+      {
+        "word": "desk",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "teach",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "make",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -17746,6 +18351,37 @@
         "vocabularyIds": [
           "vocab-9a9ea8e8d12d"
         ]
+      },
+      {
+        "word": "meeting",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
+        ]
+      },
+      {
+        "word": "photos",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "showed",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "together",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "cooked",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -17765,6 +18401,24 @@
         "vocabularyIds": [
           "vocab-0ec838cc07ea"
         ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "kanji",
+        "vocabularyIds": [
+          "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "taught",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -17782,6 +18436,12 @@
         "word": "envelopes",
         "vocabularyIds": [
           "vocab-d3e35cbd8b7a"
+        ]
+      },
+      {
+        "word": "stamps",
+        "vocabularyIds": [
+          "vocab-36897e1da4ac"
         ]
       }
     ]
@@ -17801,6 +18461,24 @@
         "word": "door",
         "vocabularyIds": [
           "vocab-01adf406cacd"
+        ]
+      },
+      {
+        "word": "open",
+        "vocabularyIds": [
+          "vocab-56dc4d647d8b"
+        ]
+      },
+      {
+        "word": "still",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
+      },
+      {
+        "word": "someone",
+        "vocabularyIds": [
+          "vocab-78047982c503"
         ]
       }
     ]
@@ -17830,6 +18508,30 @@
         "word": "box",
         "vocabularyIds": [
           "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "sturdy",
+        "vocabularyIds": [
+          "vocab-62a0b787b977"
+        ]
+      },
+      {
+        "word": "heavy",
+        "vocabularyIds": [
+          "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "put",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "things",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
         ]
       }
     ]
@@ -17868,6 +18570,30 @@
         "word": "map",
         "vocabularyIds": [
           "vocab-3c687e40b035"
+        ]
+      },
+      {
+        "word": "way",
+        "vocabularyIds": [
+          "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "know",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "nearby",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "someone",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
         ]
       }
     ]
@@ -18054,6 +18780,18 @@
         "vocabularyIds": [
           "vocab-f6377dcbb564"
         ]
+      },
+      {
+        "word": "that",
+        "vocabularyIds": [
+          "vocab-7ae1ee3a0309"
+        ]
+      },
+      {
+        "word": "overnight",
+        "vocabularyIds": [
+          "vocab-42964aea18cf"
+        ]
       }
     ]
   },
@@ -18224,6 +18962,12 @@
         "word": "ticket",
         "vocabularyIds": [
           "vocab-f5d0af9cc8d2"
+        ]
+      },
+      {
+        "word": "in advance",
+        "vocabularyIds": [
+          "vocab-317542d02c5e"
         ]
       }
     ]
@@ -18694,7 +19438,8 @@
       {
         "word": "letting you know",
         "vocabularyIds": [
-          "vocab-e04a18cc6700"
+          "vocab-e04a18cc6700",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -19089,6 +19834,12 @@
         "vocabularyIds": [
           "vocab-1b65a0cb82d2"
         ]
+      },
+      {
+        "word": "things",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
       }
     ]
   },
@@ -19290,7 +20041,8 @@
       {
         "word": "notify",
         "vocabularyIds": [
-          "vocab-e04a18cc6700"
+          "vocab-e04a18cc6700",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -19327,7 +20079,8 @@
       {
         "word": "clean",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -19381,7 +20134,15 @@
       {
         "word": "fail",
         "vocabularyIds": [
-          "vocab-8d39ee892820"
+          "vocab-8d39ee892820",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "try the same thing again",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a",
+          "vocab-a72e26bc8cb2"
         ]
       }
     ],
@@ -19828,6 +20589,19 @@
         "vocabularyIds": [
           "vocab-40ae6dddb10a"
         ]
+      },
+      {
+        "word": "Sunday",
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
+      },
+      {
+        "word": "weather was nice",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f",
+          "vocab-2850b5703e8b"
+        ]
       }
     ]
   },
@@ -19856,6 +20630,24 @@
         "word": "park",
         "vocabularyIds": [
           "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "younger sister",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "rice balls",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -19886,6 +20678,24 @@
         "vocabularyIds": [
           "vocab-2d479962e6d5"
         ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "rice balls",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "made",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -19914,6 +20724,24 @@
         "word": "bag",
         "vocabularyIds": [
           "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "water",
+        "vocabularyIds": [
+          "vocab-28ddfdc9290c"
+        ]
+      },
+      {
+        "word": "tea",
+        "vocabularyIds": [
+          "vocab-d18ca13aa386"
+        ]
+      },
+      {
+        "word": "put",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
         ]
       }
     ]
@@ -19946,6 +20774,18 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "younger sister",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "left",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
       }
     ]
   },
@@ -19974,6 +20814,18 @@
         "word": "bus",
         "vocabularyIds": [
           "vocab-826a124ad930"
+        ]
+      },
+      {
+        "word": "park",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "takes",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
         ]
       }
     ]
@@ -20004,6 +20856,18 @@
         "vocabularyIds": [
           "vocab-826a124ad930"
         ]
+      },
+      {
+        "word": "next",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "arrive",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ]
   },
@@ -20027,9 +20891,15 @@
     ],
     "promptVocabularyHints": [
       {
-        "word": "sister",
+        "word": "younger sister",
         "vocabularyIds": [
           "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "wait",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
         ]
       }
     ]
@@ -20060,6 +20930,18 @@
         "vocabularyIds": [
           "vocab-c3f997ee44ba"
         ]
+      },
+      {
+        "word": "far away",
+        "vocabularyIds": [
+          "vocab-8b4370afb039"
+        ]
+      },
+      {
+        "word": "walked",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -20088,6 +20970,18 @@
         "word": "street",
         "vocabularyIds": [
           "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "met",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
         ]
       }
     ]
@@ -20118,6 +21012,24 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "park",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "with us",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
       }
     ]
   },
@@ -20145,6 +21057,18 @@
         "vocabularyIds": [
           "vocab-c32242596278"
         ]
+      },
+      {
+        "word": "park",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "large",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd"
+        ]
       }
     ]
   },
@@ -20171,6 +21095,12 @@
         "word": "pond",
         "vocabularyIds": [
           "vocab-c32242596278"
+        ]
+      },
+      {
+        "word": "sat down",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
         ]
       }
     ]
@@ -20201,6 +21131,25 @@
         "vocabularyIds": [
           "vocab-42edc1b83779"
         ]
+      },
+      {
+        "word": "rice balls",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "ate",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "talked",
+        "vocabularyIds": [
+          "vocab-be9551d57abc",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -20229,6 +21178,18 @@
         "word": "water",
         "vocabularyIds": [
           "vocab-28ddfdc9290c"
+        ]
+      },
+      {
+        "word": "younger sister",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "drank",
+        "vocabularyIds": [
+          "vocab-dcd3acd6b659"
         ]
       }
     ]
@@ -20259,6 +21220,30 @@
         "vocabularyIds": [
           "vocab-a16373e2426c"
         ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "photos",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "show",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "took",
+        "vocabularyIds": [
+          "vocab-897d3a642135"
+        ]
       }
     ]
   },
@@ -20287,6 +21272,18 @@
         "word": "sky",
         "vocabularyIds": [
           "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "afternoon",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
         ]
       }
     ]
@@ -20317,6 +21314,19 @@
         "vocabularyIds": [
           "vocab-72460e05df01"
         ]
+      },
+      {
+        "word": "rained",
+        "vocabularyIds": [
+          "vocab-7e87850c448d",
+          "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "went home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -20345,6 +21355,18 @@
         "word": "bus",
         "vocabularyIds": [
           "vocab-826a124ad930"
+        ]
+      },
+      {
+        "word": "got on",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "went home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
         ]
       }
     ]
@@ -20375,6 +21397,30 @@
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
         ]
+      },
+      {
+        "word": "home",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "park",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "showed",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
       }
     ]
   },
@@ -20403,6 +21449,30 @@
         "word": "library",
         "vocabularyIds": [
           "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "Last week",
+        "vocabularyIds": [
+          "vocab-b669051ec4f4"
+        ]
+      },
+      {
+        "word": "new",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
+      },
+      {
+        "word": "first time",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -20433,6 +21503,18 @@
         "vocabularyIds": [
           "vocab-b11f169893fb"
         ]
+      },
+      {
+        "word": "station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "white",
+        "vocabularyIds": [
+          "vocab-d67a7d3dacc9"
+        ]
       }
     ]
   },
@@ -20461,6 +21543,12 @@
         "word": "building",
         "vocabularyIds": [
           "vocab-b11f169893fb"
+        ]
+      },
+      {
+        "word": "library",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
         ]
       }
     ]
@@ -20491,6 +21579,30 @@
         "vocabularyIds": [
           "vocab-9567eaf8fe9b"
         ]
+      },
+      {
+        "word": "Inside",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "quietly",
+        "vocabularyIds": [
+          "vocab-61b57e2d4702"
+        ]
+      },
+      {
+        "word": "books",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "reading",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
       }
     ]
   },
@@ -20519,6 +21631,24 @@
         "word": "library",
         "vocabularyIds": [
           "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "staff member",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "borrow",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
         ]
       }
     ]
@@ -20549,6 +21679,30 @@
         "vocabularyIds": [
           "vocab-fcdd7a903190"
         ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "paper",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "name",
+        "vocabularyIds": [
+          "vocab-09558b341dc0"
+        ]
+      },
+      {
+        "word": "write",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -20577,6 +21731,18 @@
         "word": "pen",
         "vocabularyIds": [
           "vocab-0aba8d2005d4"
+        ]
+      },
+      {
+        "word": "bag",
+        "vocabularyIds": [
+          "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "took",
+        "vocabularyIds": [
+          "vocab-a001b24baf12"
         ]
       }
     ]
@@ -20607,6 +21773,42 @@
         "vocabularyIds": [
           "vocab-d060cd928492"
         ]
+      },
+      {
+        "word": "name",
+        "vocabularyIds": [
+          "vocab-09558b341dc0"
+        ]
+      },
+      {
+        "word": "address",
+        "vocabularyIds": [
+          "vocab-fcdd7a903190"
+        ]
+      },
+      {
+        "word": "writing",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "library",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "staff member",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "handed",
+        "vocabularyIds": [
+          "vocab-e713380aad5b"
+        ]
       }
     ]
   },
@@ -20635,6 +21837,18 @@
         "word": "card",
         "vocabularyIds": [
           "vocab-a586e52ce913"
+        ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
         ]
       }
     ]
@@ -20665,6 +21879,24 @@
         "vocabularyIds": [
           "vocab-a586e52ce913"
         ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "borrow",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
+        ]
+      },
+      {
+        "word": "show",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
       }
     ]
   },
@@ -20690,7 +21922,8 @@
       {
         "word": "pay",
         "vocabularyIds": [
-          "vocab-45988c6cec92"
+          "vocab-45988c6cec92",
+          "vocab-d242b38667c8"
         ]
       }
     ]
@@ -20721,6 +21954,24 @@
         "vocabularyIds": [
           "vocab-9ba01fdc9897"
         ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "next",
+        "vocabularyIds": [
+          "vocab-eddc7f95d55c"
+        ]
+      },
+      {
+        "word": "return",
+        "vocabularyIds": [
+          "vocab-648683b83781"
+        ]
       }
     ]
   },
@@ -20749,6 +22000,18 @@
         "word": "card",
         "vocabularyIds": [
           "vocab-a586e52ce913"
+        ]
+      },
+      {
+        "word": "books",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "look",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -20779,6 +22042,24 @@
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
         ]
+      },
+      {
+        "word": "cats",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "lots",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
+        ]
       }
     ]
   },
@@ -20808,6 +22089,24 @@
         "vocabularyIds": [
           "vocab-24f188a06d2c"
         ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "here",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
       }
     ]
   },
@@ -20834,6 +22133,19 @@
         "word": "speak",
         "vocabularyIds": [
           "vocab-0b969a8c0944"
+        ]
+      },
+      {
+        "word": "loudly",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "Yes",
+        "vocabularyIds": [
+          "vocab-6bbf1546d4d7"
         ]
       }
     ]
@@ -20864,6 +22176,30 @@
         "vocabularyIds": [
           "vocab-0cbee2d10284"
         ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "reading",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
+      },
+      {
+        "word": "photographs",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "looking",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -20892,6 +22228,24 @@
         "word": "home",
         "vocabularyIds": [
           "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "read",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "borrowed",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
         ]
       }
     ]
@@ -20922,6 +22276,24 @@
         "vocabularyIds": [
           "vocab-704870bca266"
         ]
+      },
+      {
+        "word": "going home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "card",
+        "vocabularyIds": [
+          "vocab-a586e52ce913"
+        ]
+      },
+      {
+        "word": "put",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
       }
     ]
   },
@@ -20951,6 +22323,25 @@
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
         ]
+      },
+      {
+        "word": "study",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "another visit",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "here",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
       }
     ]
   },
@@ -20977,6 +22368,18 @@
         "word": "birthday",
         "vocabularyIds": [
           "vocab-5841d3db2c97"
+        ]
+      },
+      {
+        "word": "Yesterday",
+        "vocabularyIds": [
+          "vocab-eb208b6436bb"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
         ]
       }
     ]
@@ -21009,6 +22412,30 @@
         "vocabularyIds": [
           "vocab-6ab8f730431c"
         ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "sweet",
+        "vocabularyIds": [
+          "vocab-3661d8e205a0"
+        ]
+      },
+      {
+        "word": "things",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "good",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
+        ]
       }
     ]
   },
@@ -21037,6 +22464,18 @@
         "word": "shop",
         "vocabularyIds": [
           "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "cake",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "buy",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
         ]
       }
     ]
@@ -21067,6 +22506,24 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "this year",
+        "vocabularyIds": [
+          "vocab-365704d56220"
+        ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "made",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -21095,6 +22552,30 @@
         "word": "photo",
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "father",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "made",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
+      },
+      {
+        "word": "cake",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -21125,6 +22606,24 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "smaller",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "make",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -21153,6 +22652,12 @@
         "word": "eggs",
         "vocabularyIds": [
           "vocab-190923f1528e"
+        ]
+      },
+      {
+        "word": "kitchen",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
         ]
       }
     ]
@@ -21183,6 +22688,30 @@
         "vocabularyIds": [
           "vocab-190923f1528e"
         ]
+      },
+      {
+        "word": "all",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "use",
+        "vocabularyIds": [
+          "vocab-9af9c5ffb30e"
+        ]
+      },
+      {
+        "word": "father",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -21211,6 +22740,36 @@
         "word": "sugar",
         "vocabularyIds": [
           "vocab-bbd430030244"
+        ]
+      },
+      {
+        "word": "father",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "add",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "Yes, you may",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "But",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
         ]
       }
     ]
@@ -21241,6 +22800,30 @@
         "vocabularyIds": [
           "vocab-f6a8c4a23b51"
         ]
+      },
+      {
+        "word": "cake",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "making",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
+      },
+      {
+        "word": "first time",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "took",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
+        ]
       }
     ]
   },
@@ -21267,6 +22850,18 @@
         "word": "cooking",
         "vocabularyIds": [
           "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "better",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
         ]
       }
     ]
@@ -21297,6 +22892,30 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "showed",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "made",
+        "vocabularyIds": [
+          "vocab-581d18f92555"
+        ]
       }
     ]
   },
@@ -21326,6 +22945,18 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "pretty",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
+        ]
       }
     ]
   },
@@ -21353,6 +22984,12 @@
         "vocabularyIds": [
           "vocab-7fa86c660a00"
         ]
+      },
+      {
+        "word": "come home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -21376,9 +23013,21 @@
     ],
     "promptVocabularyHints": [
       {
-        "word": "brother",
+        "word": "older brother",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "yet",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
         ]
       }
     ]
@@ -21409,6 +23058,30 @@
         "vocabularyIds": [
           "vocab-f1af08d4c51c"
         ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "came home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "cake",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "put",
+        "vocabularyIds": [
+          "vocab-db6357cc3ab6"
+        ]
       }
     ]
   },
@@ -21437,6 +23110,36 @@
         "word": "cake",
         "vocabularyIds": [
           "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "ate",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "tastier",
+        "vocabularyIds": [
+          "vocab-2f5084eba81c"
         ]
       }
     ]
@@ -21469,6 +23172,18 @@
         "vocabularyIds": [
           "vocab-3661d8e205a0"
         ]
+      },
+      {
+        "word": "cake",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "delicious",
+        "vocabularyIds": [
+          "vocab-2f5084eba81c"
+        ]
       }
     ]
   },
@@ -21497,6 +23212,25 @@
         "word": "year",
         "vocabularyIds": [
           "vocab-fb3e6c8865d4"
+        ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "bigger",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9",
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "make",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -21527,6 +23261,24 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "next year",
+        "vocabularyIds": [
+          "vocab-fb3e6c8865d4"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "make",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -21556,6 +23308,36 @@
         "vocabularyIds": [
           "vocab-fbb71c77ac0e"
         ]
+      },
+      {
+        "word": "Yesterday",
+        "vocabularyIds": [
+          "vocab-eb208b6436bb"
+        ]
+      },
+      {
+        "word": "afternoon",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "school",
+        "vocabularyIds": [
+          "vocab-42edc1b83779"
+        ]
+      },
+      {
+        "word": "returned",
+        "vocabularyIds": [
+          "vocab-2793645cdcc0"
+        ]
       }
     ]
   },
@@ -21584,6 +23366,18 @@
         "word": "book",
         "vocabularyIds": [
           "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "forgotten",
+        "vocabularyIds": [
+          "vocab-53c63c8d3e25"
+        ]
+      },
+      {
+        "word": "get",
+        "vocabularyIds": [
+          "vocab-9ed3b3695645"
         ]
       }
     ]
@@ -21643,6 +23437,12 @@
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
         ]
+      },
+      {
+        "word": "open",
+        "vocabularyIds": [
+          "vocab-56dc4d647d8b"
+        ]
       }
     ]
   },
@@ -21671,6 +23471,30 @@
         "word": "bag",
         "vocabularyIds": [
           "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "book",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "putting",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "quiet",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "cry",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
         ]
       }
     ]
@@ -21703,6 +23527,12 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -21731,6 +23561,24 @@
         "word": "chairs",
         "vocabularyIds": [
           "vocab-7863488ec2b8"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "desks",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -21761,6 +23609,18 @@
         "vocabularyIds": [
           "vocab-135a822fbf3a"
         ]
+      },
+      {
+        "word": "quiet",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -21789,6 +23649,18 @@
         "word": "desk",
         "vocabularyIds": [
           "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "cry",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "teacher",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
         ]
       }
     ]
@@ -21819,6 +23691,18 @@
         "vocabularyIds": [
           "vocab-28102c121d50"
         ]
+      },
+      {
+        "word": "desk",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "large",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd"
+        ]
       }
     ]
   },
@@ -21847,6 +23731,24 @@
         "word": "cat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "box",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "black",
+        "vocabularyIds": [
+          "vocab-52a94fe2784e"
+        ]
+      },
+      {
+        "word": "inside",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
         ]
       }
     ]
@@ -21877,6 +23779,31 @@
         "vocabularyIds": [
           "vocab-123a10eb50b0"
         ]
+      },
+      {
+        "word": "box",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "coming out",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
+      },
+      {
+        "word": "quietly",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "meowing",
+        "vocabularyIds": [
+          "vocab-c0ecee8c2c68"
+        ]
       }
     ]
   },
@@ -21905,6 +23832,18 @@
         "word": "cat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -21935,6 +23874,18 @@
         "vocabularyIds": [
           "vocab-497356cf0646"
         ]
+      },
+      {
+        "word": "get",
+        "vocabularyIds": [
+          "vocab-0adf764f9311"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -21963,6 +23914,24 @@
         "word": "cat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "teacher",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
+        ]
+      },
+      {
+        "word": "nearby",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "household",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -21993,6 +23962,12 @@
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
         ]
+      },
+      {
+        "word": "comes in",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
       }
     ]
   },
@@ -22022,6 +23997,36 @@
         "vocabularyIds": [
           "vocab-01adf406cacd"
         ]
+      },
+      {
+        "word": "teacher",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
+        ]
+      },
+      {
+        "word": "opened",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "cat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "classroom",
+        "vocabularyIds": [
+          "vocab-fbb71c77ac0e"
+        ]
+      },
+      {
+        "word": "left",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
       }
     ]
   },
@@ -22050,6 +24055,24 @@
         "word": "tomorrow",
         "vocabularyIds": [
           "vocab-bec9ce9d08c8"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "cat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "come",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
         ]
       }
     ]
@@ -22082,6 +24105,12 @@
         "vocabularyIds": [
           "vocab-42edc1b83779"
         ]
+      },
+      {
+        "word": "cat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
       }
     ]
   },
@@ -22110,6 +24139,30 @@
         "word": "book",
         "vocabularyIds": [
           "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "taking",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "home",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
         ]
       }
     ]
@@ -22140,6 +24193,24 @@
         "vocabularyIds": [
           "vocab-e49f0c143bbc"
         ]
+      },
+      {
+        "word": "Saturday",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "house",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -22169,6 +24240,24 @@
         "vocabularyIds": [
           "vocab-8e7233a38df0"
         ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "writes",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -22194,9 +24283,39 @@
     ],
     "promptVocabularyHints": [
       {
-        "word": "brother",
+        "word": "older brother",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "far away",
+        "vocabularyIds": [
+          "vocab-8b4370afb039"
+        ]
+      },
+      {
+        "word": "town",
+        "vocabularyIds": [
+          "vocab-09d74d630a45"
+        ]
+      },
+      {
+        "word": "lives",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "see",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
         ]
       }
     ]
@@ -22227,6 +24346,24 @@
         "vocabularyIds": [
           "vocab-5ca53fa1b955"
         ]
+      },
+      {
+        "word": "day",
+        "vocabularyIds": [
+          "vocab-f3881ce313e7"
+        ]
+      },
+      {
+        "word": "email",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "send",
+        "vocabularyIds": [
+          "vocab-d4cd95d9b9a5"
+        ]
       }
     ]
   },
@@ -22256,6 +24393,24 @@
         "vocabularyIds": [
           "vocab-842637e88e8c"
         ]
+      },
+      {
+        "word": "lunch",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "doing",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -22283,7 +24438,31 @@
       {
         "word": "use",
         "vocabularyIds": [
-          "vocab-4184877824ff"
+          "vocab-9af9c5ffb30e"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "know",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      },
+      {
+        "word": "good",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
         ]
       }
     ]
@@ -22314,6 +24493,19 @@
         "vocabularyIds": [
           "vocab-0609e7997541"
         ]
+      },
+      {
+        "word": "sat",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "explained",
+        "vocabularyIds": [
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -22342,6 +24534,30 @@
         "word": "kanji",
         "vocabularyIds": [
           "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "bigger",
+        "vocabularyIds": [
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -22372,6 +24588,30 @@
         "vocabularyIds": [
           "vocab-e99feae5bc25"
         ]
+      },
+      {
+        "word": "kanji",
+        "vocabularyIds": [
+          "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "bigger",
+        "vocabularyIds": [
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "clearly",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
       }
     ]
   },
@@ -22400,6 +24640,18 @@
         "word": "write",
         "vocabularyIds": [
           "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -22430,6 +24682,24 @@
         "vocabularyIds": [
           "vocab-fa6a4c8f27b4"
         ]
+      },
+      {
+        "word": "garden",
+        "vocabularyIds": [
+          "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "write",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
       }
     ]
   },
@@ -22458,6 +24728,30 @@
         "word": "explanation",
         "vocabularyIds": [
           "vocab-9683551a843c"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "listening",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "email",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "wrote",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -22488,6 +24782,24 @@
         "vocabularyIds": [
           "vocab-32b69415feac"
         ]
+      },
+      {
+        "word": "flowers",
+        "vocabularyIds": [
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "beautiful",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
+        ]
+      },
+      {
+        "word": "wrote",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -22516,6 +24828,36 @@
         "word": "button",
         "vocabularyIds": [
           "vocab-6e6aad33bc6f"
+        ]
+      },
+      {
+        "word": "pressed",
+        "vocabularyIds": [
+          "vocab-f49763b8a94b"
+        ]
+      },
+      {
+        "word": "written",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "words",
+        "vocabularyIds": [
+          "vocab-cef4a2049ff3"
+        ]
+      },
+      {
+        "word": "deleted",
+        "vocabularyIds": [
+          "vocab-fda6e04cdc9d"
+        ]
+      },
+      {
+        "word": "But",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
         ]
       }
     ]
@@ -22546,6 +24888,24 @@
         "vocabularyIds": [
           "vocab-d34997e828cb"
         ]
+      },
+      {
+        "word": "all right",
+        "vocabularyIds": [
+          "vocab-2d473f5bae43"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -22574,6 +24934,24 @@
         "word": "email",
         "vocabularyIds": [
           "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "slowly",
+        "vocabularyIds": [
+          "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "wrote",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -22604,6 +24982,24 @@
         "vocabularyIds": [
           "vocab-d18ca13aa386"
         ]
+      },
+      {
+        "word": "email",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "sending",
+        "vocabularyIds": [
+          "vocab-d4cd95d9b9a5"
+        ]
+      },
+      {
+        "word": "drank",
+        "vocabularyIds": [
+          "vocab-dcd3acd6b659"
+        ]
       }
     ]
   },
@@ -22632,6 +25028,24 @@
         "word": "phone",
         "vocabularyIds": [
           "vocab-24df87472770"
+        ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "email",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "Thank you",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
         ]
       }
     ]
@@ -22662,6 +25076,24 @@
         "vocabularyIds": [
           "vocab-046ed410f49b"
         ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "on my own",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "write",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -22690,6 +25122,36 @@
         "word": "cook",
         "vocabularyIds": [
           "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "leaving",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "grandfather",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "Tomorrow",
+        "vocabularyIds": [
+          "vocab-bec9ce9d08c8"
+        ]
+      },
+      {
+        "word": "teach",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -22720,6 +25182,36 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "Saturday",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "mountains",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "near",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "lives",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      },
+      {
+        "word": "visit",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
+        ]
       }
     ]
   },
@@ -22748,6 +25240,18 @@
         "word": "arrive",
         "vocabularyIds": [
           "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "house",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -22778,6 +25282,18 @@
         "vocabularyIds": [
           "vocab-dc7f5fc156cf"
         ]
+      },
+      {
+        "word": "station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "standing",
+        "vocabularyIds": [
+          "vocab-bd365f430f35"
+        ]
       }
     ]
   },
@@ -22806,6 +25322,48 @@
         "word": "right",
         "vocabularyIds": [
           "vocab-ed6bd4d73b76"
+        ]
+      },
+      {
+        "word": "mountains",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "goes",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "left",
+        "vocabularyIds": [
+          "vocab-14be5202d5b3"
+        ]
+      },
+      {
+        "word": "nearby",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -22836,6 +25394,24 @@
         "vocabularyIds": [
           "vocab-ed6bd4d73b76"
         ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -22864,6 +25440,31 @@
         "word": "left",
         "vocabularyIds": [
           "vocab-14be5202d5b3"
+        ]
+      },
+      {
+        "word": "listening",
+        "vocabularyIds": [
+          "vocab-be9551d57abc",
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "carefully",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "boarded",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
         ]
       }
     ]
@@ -22894,6 +25495,18 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -22922,6 +25535,24 @@
         "word": "window",
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "outside",
+        "vocabularyIds": [
+          "vocab-6109638dac53"
+        ]
+      },
+      {
+        "word": "looking",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -22952,6 +25583,24 @@
         "vocabularyIds": [
           "vocab-47c1227c459b"
         ]
+      },
+      {
+        "word": "mountains",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "see",
+        "vocabularyIds": [
+          "vocab-e99feae5bc25"
+        ]
+      },
+      {
+        "word": "clearly",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
       }
     ]
   },
@@ -22980,6 +25629,36 @@
         "word": "train",
         "vocabularyIds": [
           "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "mountains",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "next to",
+        "vocabularyIds": [
+          "vocab-1e9c76154fae"
+        ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -23010,6 +25689,30 @@
         "vocabularyIds": [
           "vocab-47c1227c459b"
         ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "goes",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      },
+      {
+        "word": "No",
+        "vocabularyIds": [
+          "vocab-5e97c99f1db9"
+        ]
       }
     ]
   },
@@ -23038,6 +25741,31 @@
         "word": "station",
         "vocabularyIds": [
           "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "next",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "got off",
+        "vocabularyIds": [
+          "vocab-2438f15019e7"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "phoned",
+        "vocabularyIds": [
+          "vocab-24df87472770",
+          "vocab-115e9c23e2b9"
         ]
       }
     ]
@@ -23068,6 +25796,24 @@
         "vocabularyIds": [
           "vocab-f19598f8742b"
         ]
+      },
+      {
+        "word": "sea",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "near",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ]
   },
@@ -23097,6 +25843,24 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "all right",
+        "vocabularyIds": [
+          "vocab-2d473f5bae43"
+        ]
+      },
+      {
+        "word": "lunch",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "made",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -23125,6 +25889,42 @@
         "word": "postcards",
         "vocabularyIds": [
           "vocab-39d2d353efa5"
+        ]
+      },
+      {
+        "word": "next",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "time",
+        "vocabularyIds": [
+          "vocab-f6a8c4a23b51"
+        ]
+      },
+      {
+        "word": "station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "bought",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
         ]
       }
     ]
@@ -23157,6 +25957,24 @@
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
         ]
+      },
+      {
+        "word": "sea",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "beautiful",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
       }
     ]
   },
@@ -23186,6 +26004,36 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "next",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "boarding",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -23214,6 +26062,24 @@
         "word": "arrived",
         "vocabularyIds": [
           "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "afternoon",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "house",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -23246,6 +26112,36 @@
         "vocabularyIds": [
           "vocab-39d2d353efa5"
         ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "sea",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -23275,6 +26171,30 @@
         "vocabularyIds": [
           "vocab-842637e88e8c"
         ]
+      },
+      {
+        "word": "Next time",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "sea",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
       }
     ]
   },
@@ -23301,6 +26221,13 @@
         "word": "Japanese",
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
+        ]
+      },
+      {
+        "word": "studying",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -23329,6 +26256,25 @@
         "vocabularyIds": [
           "vocab-3841b646739f"
         ]
+      },
+      {
+        "word": "study",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "always",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
       }
     ]
   },
@@ -23355,6 +26301,36 @@
         "word": "dog",
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "Sit",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "sits down",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "say",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "straight away",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "our",
+        "vocabularyIds": [
+          "vocab-c023efb2cd45"
         ]
       }
     ]
@@ -23385,6 +26361,12 @@
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
         ]
+      },
+      {
+        "word": "understand",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
       }
     ]
   },
@@ -23413,6 +26395,24 @@
         "word": "word",
         "vocabularyIds": [
           "vocab-cef4a2049ff3"
+        ]
+      },
+      {
+        "word": "Today",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "teach",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
         ]
       }
     ]
@@ -23443,6 +26443,18 @@
         "vocabularyIds": [
           "vocab-7fa86c660a00"
         ]
+      },
+      {
+        "word": "teach",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -23472,6 +26484,24 @@
         "vocabularyIds": [
           "vocab-d26eb9131afb"
         ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "show",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "teach",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -23498,6 +26528,24 @@
         "word": "food",
         "vocabularyIds": [
           "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "kitchen",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
+        ]
+      },
+      {
+        "word": "box",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
         ]
       }
     ]
@@ -23526,6 +26574,30 @@
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
         ]
+      },
+      {
+        "word": "food",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "held",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "stood",
+        "vocabularyIds": [
+          "vocab-17e3177c62d5"
+        ]
       }
     ]
   },
@@ -23552,6 +26624,30 @@
         "word": "food",
         "vocabularyIds": [
           "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "very",
+        "vocabularyIds": [
+          "vocab-ffc41bd9a841"
+        ]
+      },
+      {
+        "word": "happy",
+        "vocabularyIds": [
+          "vocab-9cc2d4a9bbe1"
         ]
       }
     ]
@@ -23582,6 +26678,30 @@
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
         ]
+      },
+      {
+        "word": "waited",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "little while",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ]
   },
@@ -23611,6 +26731,12 @@
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
         ]
+      },
+      {
+        "word": "food",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
       }
     ]
   },
@@ -23639,6 +26765,36 @@
         "word": "same",
         "vocabularyIds": [
           "vocab-9ff4f40a3428"
+        ]
+      },
+      {
+        "word": "Next",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "food",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "holding",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "word",
+        "vocabularyIds": [
+          "vocab-cef4a2049ff3"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -23694,6 +26850,30 @@
         "vocabularyIds": [
           "vocab-2d479962e6d5"
         ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "waiting",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "straight",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -23722,6 +26902,24 @@
         "word": "important",
         "vocabularyIds": [
           "vocab-aad97415a910"
+        ]
+      },
+      {
+        "word": "Japanese",
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
+      },
+      {
+        "word": "Food",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
         ]
       }
     ]
@@ -23752,6 +26950,18 @@
         "vocabularyIds": [
           "vocab-ec4fa4315542"
         ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "studying",
+        "vocabularyIds": [
+          "vocab-15863d9e899d"
+        ]
       }
     ]
   },
@@ -23781,6 +26991,25 @@
         "vocabularyIds": [
           "vocab-d26eb9131afb"
         ]
+      },
+      {
+        "word": "study",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "dog",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -23809,6 +27038,12 @@
         "word": "same",
         "vocabularyIds": [
           "vocab-9ff4f40a3428"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
         ]
       }
     ]
@@ -23841,6 +27076,18 @@
         "vocabularyIds": [
           "vocab-3841b646739f"
         ]
+      },
+      {
+        "word": "saying",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "ate",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
       }
     ]
   },
@@ -23867,6 +27114,42 @@
         "word": "moved",
         "vocabularyIds": [
           "vocab-d2b59fda6f1a"
+        ]
+      },
+      {
+        "word": "Saturday",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "older sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "help",
+        "vocabularyIds": [
+          "vocab-19dc754d2746"
+        ]
+      },
+      {
+        "word": "new",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
+      },
+      {
+        "word": "house",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -23895,6 +27178,32 @@
         "vocabularyIds": [
           "vocab-567f42b89301"
         ]
+      },
+      {
+        "word": "room",
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
+      },
+      {
+        "word": "all",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "put away",
+        "vocabularyIds": [
+          "vocab-60057b2d177c"
+        ]
+      },
+      {
+        "word": "three in the afternoon",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a",
+          "vocab-1bedf722c04a",
+          "vocab-e267b19a680f"
+        ]
       }
     ]
   },
@@ -23921,6 +27230,49 @@
         "word": "shelf",
         "vocabularyIds": [
           "vocab-19250758e8ef"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "kitchen",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
+        ]
+      },
+      {
+        "word": "cleaning",
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "boxes",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "books",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "took",
+        "vocabularyIds": [
+          "vocab-a001b24baf12"
+        ]
+      },
+      {
+        "word": "arranged",
+        "vocabularyIds": [
+          "vocab-6377c107ca68"
         ]
       }
     ]
@@ -23949,6 +27301,25 @@
         "vocabularyIds": [
           "vocab-d4dc972ab510"
         ]
+      },
+      {
+        "word": "childhood",
+        "vocabularyIds": [
+          "vocab-5fd1d3759699",
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "collecting",
+        "vocabularyIds": [
+          "vocab-26f8d7da9641"
+        ]
+      },
+      {
+        "word": "books",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
       }
     ]
   },
@@ -23975,6 +27346,42 @@
         "word": "light",
         "vocabularyIds": [
           "vocab-463ea6ce108e"
+        ]
+      },
+      {
+        "word": "books",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "boxes",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "box",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "heavy",
+        "vocabularyIds": [
+          "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "red",
+        "vocabularyIds": [
+          "vocab-a595b5ca5679"
+        ]
+      },
+      {
+        "word": "very",
+        "vocabularyIds": [
+          "vocab-ffc41bd9a841"
         ]
       }
     ]
@@ -24003,6 +27410,30 @@
         "vocabularyIds": [
           "vocab-d060cd928492"
         ]
+      },
+      {
+        "word": "opening",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "old",
+        "vocabularyIds": [
+          "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "lots",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
+        ]
+      },
+      {
+        "word": "inside",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
       }
     ]
   },
@@ -24029,6 +27460,36 @@
         "word": "box",
         "vocabularyIds": [
           "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "throw",
+        "vocabularyIds": [
+          "vocab-d4dc972ab510"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "moment",
+        "vocabularyIds": [
+          "vocab-b35b57d1d2b3"
+        ]
+      },
+      {
+        "word": "Wait",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -24057,6 +27518,30 @@
         "vocabularyIds": [
           "vocab-162459c6ef3e"
         ]
+      },
+      {
+        "word": "inside",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "carefully",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "look",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -24082,7 +27567,38 @@
       {
         "word": "drawing",
         "vocabularyIds": [
-          "vocab-1ec067551dd4"
+          "vocab-1ec067551dd4",
+          "vocab-40e15207ddda"
+        ]
+      },
+      {
+        "word": "sheets",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "closely",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "child",
+        "vocabularyIds": [
+          "vocab-5fd1d3759699"
+        ]
+      },
+      {
+        "word": "house",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -24111,6 +27627,24 @@
         "vocabularyIds": [
           "vocab-d34997e828cb"
         ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "Under",
+        "vocabularyIds": [
+          "vocab-520308b3c3b4"
+        ]
+      },
+      {
+        "word": "Thank you",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
+        ]
       }
     ]
   },
@@ -24136,7 +27670,32 @@
       {
         "word": "treasure",
         "vocabularyIds": [
-          "vocab-b98c225a97fd"
+          "vocab-b98c225a97fd",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "badly drawn",
+        "vocabularyIds": [
+          "vocab-8aeedc2d7a47"
+        ]
+      },
+      {
+        "word": "picture",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "Why",
+        "vocabularyIds": [
+          "vocab-8684d9811d46"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -24165,6 +27724,18 @@
         "vocabularyIds": [
           "vocab-40e15207ddda"
         ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "smiled",
+        "vocabularyIds": [
+          "vocab-4f4fa5bb1705"
+        ]
       }
     ]
   },
@@ -24192,6 +27763,24 @@
         "vocabularyIds": [
           "vocab-5841d3db2c97"
         ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "given",
+        "vocabularyIds": [
+          "vocab-eee8b9c95721"
+        ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
       }
     ]
   },
@@ -24218,6 +27807,36 @@
         "word": "remember",
         "vocabularyIds": [
           "vocab-0ec838cc07ea"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "clearly",
+        "vocabularyIds": [
+          "vocab-f87e559add33"
+        ]
+      },
+      {
+        "word": "much",
+        "vocabularyIds": [
+          "vocab-255c097781c5"
+        ]
+      },
+      {
+        "word": "remembered",
+        "vocabularyIds": [
+          "vocab-0ec838cc07ea"
+        ]
+      },
+      {
+        "word": "time",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
         ]
       }
     ]
@@ -24248,6 +27867,24 @@
         "vocabularyIds": [
           "vocab-1ec067551dd4"
         ]
+      },
+      {
+        "word": "moves",
+        "vocabularyIds": [
+          "vocab-d2b59fda6f1a"
+        ]
+      },
+      {
+        "word": "taking",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "She",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
       }
     ]
   },
@@ -24274,6 +27911,24 @@
         "word": "while",
         "vocabularyIds": [
           "vocab-f5635cfb88b4"
+        ]
+      },
+      {
+        "word": "say",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -24302,6 +27957,18 @@
         "vocabularyIds": [
           "vocab-b98c225a97fd"
         ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "thrown away",
+        "vocabularyIds": [
+          "vocab-d4dc972ab510"
+        ]
       }
     ]
   },
@@ -24328,6 +27995,36 @@
         "word": "draw",
         "vocabularyIds": [
           "vocab-40e15207ddda"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "Next time",
+        "vocabularyIds": [
+          "vocab-5178598c5709"
+        ]
+      },
+      {
+        "word": "even",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9"
+        ]
+      },
+      {
+        "word": "better",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-a905e5f18cff"
         ]
       }
     ]
@@ -24356,6 +28053,24 @@
         "vocabularyIds": [
           "vocab-0cbee2d10284"
         ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "put",
+        "vocabularyIds": [
+          "vocab-db6357cc3ab6"
+        ]
       }
     ]
   },
@@ -24382,6 +28097,30 @@
         "word": "happily",
         "vocabularyIds": [
           "vocab-58974357459a"
+        ]
+      },
+      {
+        "word": "finished",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "sister",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "drawing",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "looking",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -24439,6 +28178,18 @@
         "vocabularyIds": [
           "vocab-2dba63ed9209"
         ]
+      },
+      {
+        "word": "like",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
+      },
+      {
+        "word": "No",
+        "vocabularyIds": [
+          "vocab-5e97c99f1db9"
+        ]
       }
     ]
   },
@@ -24465,6 +28216,18 @@
         "word": "game",
         "vocabularyIds": [
           "vocab-d0d5c0952530"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "scary",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
         ]
       }
     ]
@@ -24495,6 +28258,12 @@
         "vocabularyIds": [
           "vocab-873a33bd6c13"
         ]
+      },
+      {
+        "word": "died",
+        "vocabularyIds": [
+          "vocab-dd5d31dbf7c9"
+        ]
       }
     ]
   },
@@ -24520,8 +28289,9 @@
     ],
     "promptVocabularyHints": [
       {
-        "word": "again",
+        "word": "play it again",
         "vocabularyIds": [
+          "vocab-58a04652246f",
           "vocab-a72e26bc8cb2"
         ]
       }
@@ -24549,9 +28319,15 @@
     ],
     "promptVocabularyHints": [
       {
-        "word": "brother",
+        "word": "older brother",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "taught",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
         ]
       }
     ]
@@ -24582,6 +28358,30 @@
         "vocabularyIds": [
           "vocab-97526e11c703"
         ]
+      },
+      {
+        "word": "older brother",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "carefully",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "look",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -24610,6 +28410,24 @@
         "word": "slowly",
         "vocabularyIds": [
           "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "walked",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "bridge",
+        "vocabularyIds": [
+          "vocab-873a33bd6c13"
+        ]
+      },
+      {
+        "word": "cross",
+        "vocabularyIds": [
+          "vocab-9aa7d5bc2d8f"
         ]
       }
     ]
@@ -24669,6 +28487,18 @@
         "vocabularyIds": [
           "vocab-b4a022a9e7a6"
         ]
+      },
+      {
+        "word": "unfamiliar",
+        "vocabularyIds": [
+          "vocab-531b240786ce"
+        ]
+      },
+      {
+        "word": "walking",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -24698,6 +28528,12 @@
         "vocabularyIds": [
           "vocab-83b219893eca"
         ]
+      },
+      {
+        "word": "listening",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -24726,6 +28562,18 @@
         "word": "fun",
         "vocabularyIds": [
           "vocab-9cc2d4a9bbe1"
+        ]
+      },
+      {
+        "word": "before",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
+        ]
+      },
+      {
+        "word": "better",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
         ]
       }
     ]
@@ -24785,6 +28633,18 @@
         "vocabularyIds": [
           "vocab-bb85f028d944"
         ]
+      },
+      {
+        "word": "played",
+        "vocabularyIds": [
+          "vocab-58a04652246f"
+        ]
+      },
+      {
+        "word": "Yes",
+        "vocabularyIds": [
+          "vocab-6bbf1546d4d7"
+        ]
       }
     ]
   },
@@ -24813,6 +28673,18 @@
         "word": "difficult",
         "vocabularyIds": [
           "vocab-6ed0b6d4c374"
+        ]
+      },
+      {
+        "word": "game",
+        "vocabularyIds": [
+          "vocab-d0d5c0952530"
+        ]
+      },
+      {
+        "word": "fun",
+        "vocabularyIds": [
+          "vocab-9825648af79e"
         ]
       }
     ]
@@ -24872,6 +28744,24 @@
         "vocabularyIds": [
           "vocab-ad7167347a2a"
         ]
+      },
+      {
+        "word": "first time",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "playing",
+        "vocabularyIds": [
+          "vocab-58a04652246f"
+        ]
+      },
+      {
+        "word": "say",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -24901,6 +28791,18 @@
         "vocabularyIds": [
           "vocab-acc3dd26ba1e"
         ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "short",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ]
   },
@@ -24927,6 +28829,12 @@
         "word": "first",
         "vocabularyIds": [
           "vocab-2dba63ed9209"
+        ]
+      },
+      {
+        "word": "good",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
         ]
       }
     ]
@@ -24957,6 +28865,18 @@
         "vocabularyIds": [
           "vocab-dd5d31dbf7c9"
         ]
+      },
+      {
+        "word": "another",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "give it",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a"
+        ]
       }
     ]
   },
@@ -24985,6 +28905,30 @@
         "word": "spring",
         "vocabularyIds": [
           "vocab-18597113ac94"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "trip",
+        "vocabularyIds": [
+          "vocab-2e3ba98d2367"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -25015,6 +28959,12 @@
         "vocabularyIds": [
           "vocab-9baf2fabdc97"
         ]
+      },
+      {
+        "word": "visit",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -25043,6 +28993,42 @@
         "word": "Shinkansen",
         "vocabularyIds": [
           "vocab-b4dca49d44f1"
+        ]
+      },
+      {
+        "word": "morning",
+        "vocabularyIds": [
+          "vocab-40ae6dddb10a"
+        ]
+      },
+      {
+        "word": "early",
+        "vocabularyIds": [
+          "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "took",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "Station",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "got off",
+        "vocabularyIds": [
+          "vocab-2438f15019e7"
         ]
       }
     ]
@@ -25073,6 +29059,24 @@
         "vocabularyIds": [
           "vocab-3c687e40b035"
         ]
+      },
+      {
+        "word": "visit",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "places",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "many",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
+        ]
       }
     ]
   },
@@ -25101,6 +29105,30 @@
         "word": "bus",
         "vocabularyIds": [
           "vocab-826a124ad930"
+        ]
+      },
+      {
+        "word": "morning",
+        "vocabularyIds": [
+          "vocab-40ae6dddb10a"
+        ]
+      },
+      {
+        "word": "old",
+        "vocabularyIds": [
+          "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -25131,6 +29159,25 @@
         "vocabularyIds": [
           "vocab-32b69415feac"
         ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "cherry blossoms",
+        "vocabularyIds": [
+          "vocab-0a69b16000c7",
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "saw",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -25159,6 +29206,24 @@
         "word": "map",
         "vocabularyIds": [
           "vocab-3c687e40b035"
+        ]
+      },
+      {
+        "word": "soon",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "looked",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -25189,6 +29254,18 @@
         "vocabularyIds": [
           "vocab-c97677d187f5"
         ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -25215,6 +29292,24 @@
         "word": "friend",
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "short",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "break",
+        "vocabularyIds": [
+          "vocab-acc3dd26ba1e"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -25245,6 +29340,30 @@
         "vocabularyIds": [
           "vocab-6132962d1ace"
         ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "sweets",
+        "vocabularyIds": [
+          "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "ordered",
+        "vocabularyIds": [
+          "vocab-a905e5f18cff"
+        ]
       }
     ]
   },
@@ -25273,6 +29392,30 @@
         "word": "plans",
         "vocabularyIds": [
           "vocab-1b1b5806b28b"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "someone",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "day",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-0b969a8c0944"
         ]
       }
     ]
@@ -25303,6 +29446,36 @@
         "vocabularyIds": [
           "vocab-3c687e40b035"
         ]
+      },
+      {
+        "word": "showed",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "All",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "today",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -25331,6 +29504,30 @@
         "word": "river",
         "vocabularyIds": [
           "vocab-82dcbecaf875"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "person",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "path",
+        "vocabularyIds": [
+          "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
         ]
       }
     ]
@@ -25361,6 +29558,30 @@
         "vocabularyIds": [
           "vocab-0609e7997541"
         ]
+      },
+      {
+        "word": "over there",
+        "vocabularyIds": [
+          "vocab-5b274f581a57"
+        ]
+      },
+      {
+        "word": "walk",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "nice",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -25390,6 +29611,24 @@
         "vocabularyIds": [
           "vocab-82dcbecaf875"
         ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "leaving",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
+      },
+      {
+        "word": "walked",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -25417,6 +29656,36 @@
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
         ]
+      },
+      {
+        "word": "river",
+        "vocabularyIds": [
+          "vocab-82dcbecaf875"
+        ]
+      },
+      {
+        "word": "By",
+        "vocabularyIds": [
+          "vocab-08a53edb01c1"
+        ]
+      },
+      {
+        "word": "flowers",
+        "vocabularyIds": [
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "looking",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "taking",
+        "vocabularyIds": [
+          "vocab-897d3a642135"
+        ]
       }
     ]
   },
@@ -25443,6 +29712,18 @@
         "word": "temple",
         "vocabularyIds": [
           "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "day",
+        "vocabularyIds": [
+          "vocab-f3881ce313e7"
+        ]
+      },
+      {
+        "word": "visited",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -25473,6 +29754,30 @@
         "vocabularyIds": [
           "vocab-09d74d630a45"
         ]
+      },
+      {
+        "word": "slowly",
+        "vocabularyIds": [
+          "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "walking",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "love",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
       }
     ]
   },
@@ -25501,6 +29806,20 @@
         "word": "friend",
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "come to Kyoto again",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89",
+          "vocab-62153df2c4e3",
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -25533,6 +29852,36 @@
         "vocabularyIds": [
           "vocab-7fa86c660a00"
         ]
+      },
+      {
+        "word": "Next time",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "shop",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "sweets",
+        "vocabularyIds": [
+          "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "buy",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "take home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -25561,6 +29910,30 @@
         "word": "tonight",
         "vocabularyIds": [
           "vocab-b733006acec6"
+        ]
+      },
+      {
+        "word": "friends",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "party",
+        "vocabularyIds": [
+          "vocab-37388d6a51a3"
+        ]
+      },
+      {
+        "word": "have",
+        "vocabularyIds": [
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "my place",
+        "vocabularyIds": [
+          "vocab-c023efb2cd45"
         ]
       }
     ]
@@ -25591,6 +29964,30 @@
         "vocabularyIds": [
           "vocab-50bc45f0097a"
         ]
+      },
+      {
+        "word": "everyone",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "try",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "curry",
+        "vocabularyIds": [
+          "vocab-323e543ce9f9"
+        ]
+      },
+      {
+        "word": "make",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -25620,6 +30017,37 @@
         "vocabularyIds": [
           "vocab-5ee635ff604e"
         ]
+      },
+      {
+        "word": "food",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "friends",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "as mild as possible",
+        "vocabularyIds": [
+          "vocab-4aca05a29ab9",
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "much",
+        "vocabularyIds": [
+          "vocab-255c097781c5"
+        ]
       }
     ]
   },
@@ -25646,6 +30074,36 @@
         "word": "shopping",
         "vocabularyIds": [
           "vocab-723d3f75fc14"
+        ]
+      },
+      {
+        "word": "going",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "needed",
+        "vocabularyIds": [
+          "vocab-884e78e7d501"
+        ]
+      },
+      {
+        "word": "things",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "paper",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "wrote down",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -25676,6 +30134,30 @@
         "vocabularyIds": [
           "vocab-280c303db8c8"
         ]
+      },
+      {
+        "word": "lunch",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "nearby",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "shopping",
+        "vocabularyIds": [
+          "vocab-723d3f75fc14"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -25704,6 +30186,42 @@
         "word": "rice",
         "vocabularyIds": [
           "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "vegetables",
+        "vocabularyIds": [
+          "vocab-88763af54360"
+        ]
+      },
+      {
+        "word": "chicken",
+        "vocabularyIds": [
+          "vocab-50bc45f0097a"
+        ]
+      },
+      {
+        "word": "milk",
+        "vocabularyIds": [
+          "vocab-e90f788a51b5"
+        ]
+      },
+      {
+        "word": "choosing",
+        "vocabularyIds": [
+          "vocab-cbc44d67ceca"
+        ]
+      },
+      {
+        "word": "section",
+        "vocabularyIds": [
+          "vocab-7b5e58c274e7"
+        ]
+      },
+      {
+        "word": "went",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -25734,6 +30252,30 @@
         "vocabularyIds": [
           "vocab-cdc7fbcaab99"
         ]
+      },
+      {
+        "word": "home",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "rice",
+        "vocabularyIds": [
+          "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "still be",
+        "vocabularyIds": [
+          "vocab-de6d33bc1dab"
+        ]
+      },
+      {
+        "word": "everyone",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
       }
     ]
   },
@@ -25762,6 +30304,36 @@
         "word": "heavier",
         "vocabularyIds": [
           "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "rice",
+        "vocabularyIds": [
+          "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "bought",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "shopping",
+        "vocabularyIds": [
+          "vocab-567f42b89301"
+        ]
+      },
+      {
+        "word": "expected",
+        "vocabularyIds": [
+          "vocab-c64ca071011e"
+        ]
+      },
+      {
+        "word": "ended up",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
         ]
       }
     ]
@@ -25792,6 +30364,43 @@
         "vocabularyIds": [
           "vocab-19dc754d2746"
         ]
+      },
+      {
+        "word": "got home",
+        "vocabularyIds": [
+          "vocab-8af58778f14e",
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "early",
+        "vocabularyIds": [
+          "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "come",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "called",
+        "vocabularyIds": [
+          "vocab-24df87472770"
+        ]
       }
     ]
   },
@@ -25821,6 +30430,36 @@
         "vocabularyIds": [
           "vocab-88763af54360"
         ]
+      },
+      {
+        "word": "cook",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "starting",
+        "vocabularyIds": [
+          "vocab-79261a065ba5"
+        ]
+      },
+      {
+        "word": "meat",
+        "vocabularyIds": [
+          "vocab-b639fedc63ec"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "cut",
+        "vocabularyIds": [
+          "vocab-1ee90bf5d13a"
+        ]
       }
     ]
   },
@@ -25847,6 +30486,24 @@
         "word": "curry",
         "vocabularyIds": [
           "vocab-323e543ce9f9"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "arrived",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
+      },
+      {
+        "word": "making",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -25877,6 +30534,36 @@
         "vocabularyIds": [
           "vocab-317fd78ce0fc"
         ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "setting out",
+        "vocabularyIds": [
+          "vocab-6377c107ca68"
+        ]
+      },
+      {
+        "word": "curry",
+        "vocabularyIds": [
+          "vocab-323e543ce9f9"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "tasted",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
       }
     ]
   },
@@ -25905,6 +30592,24 @@
         "word": "tasted",
         "vocabularyIds": [
           "vocab-40977d83691d"
+        ]
+      },
+      {
+        "word": "spicy",
+        "vocabularyIds": [
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "spicier",
+        "vocabularyIds": [
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "expected",
+        "vocabularyIds": [
+          "vocab-c64ca071011e"
         ]
       }
     ]
@@ -25935,6 +30640,36 @@
         "vocabularyIds": [
           "vocab-e90f788a51b5"
         ]
+      },
+      {
+        "word": "at a loss",
+        "vocabularyIds": [
+          "vocab-b82779a220f4"
+        ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "adding",
+        "vocabularyIds": [
+          "vocab-5bf183e71692"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -25963,6 +30698,24 @@
         "word": "added",
         "vocabularyIds": [
           "vocab-5bf183e71692"
+        ]
+      },
+      {
+        "word": "milk",
+        "vocabularyIds": [
+          "vocab-e90f788a51b5"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -25993,6 +30746,12 @@
         "vocabularyIds": [
           "vocab-19dc754d2746"
         ]
+      },
+      {
+        "word": "friend",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
       }
     ]
   },
@@ -26021,6 +30780,24 @@
         "word": "table",
         "vocabularyIds": [
           "vocab-f1af08d4c51c"
+        ]
+      },
+      {
+        "word": "food",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "ready",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "set",
+        "vocabularyIds": [
+          "vocab-ae4dcbc971a5"
         ]
       }
     ]
@@ -26104,6 +30881,30 @@
         "vocabularyIds": [
           "vocab-e05017b24480"
         ]
+      },
+      {
+        "word": "good",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "eat",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "more",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -26132,6 +30933,30 @@
         "word": "waiting",
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "cooking",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "everyone",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "arrives",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
+      },
+      {
+        "word": "harder",
+        "vocabularyIds": [
+          "vocab-6ed0b6d4c374"
         ]
       }
     ]
@@ -26185,6 +31010,12 @@
         "word": "early",
         "vocabularyIds": [
           "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
         ]
       }
     ]
@@ -26332,7 +31163,8 @@
       {
         "word": "reservation",
         "vocabularyIds": [
-          "vocab-b7d9c4f1e563"
+          "vocab-b7d9c4f1e563",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -26380,6 +31212,12 @@
         "word": "fever",
         "vocabularyIds": [
           "vocab-5737cdeed6f7"
+        ]
+      },
+      {
+        "word": "still",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
         ]
       }
     ]
@@ -26471,7 +31309,8 @@
       {
         "word": "leave",
         "vocabularyIds": [
-          "vocab-208c75c5154e"
+          "vocab-208c75c5154e",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -26483,7 +31322,8 @@
       {
         "word": "check",
         "vocabularyIds": [
-          "vocab-00267c54cf8b"
+          "vocab-00267c54cf8b",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -26584,7 +31424,8 @@
       {
         "word": "gloves",
         "vocabularyIds": [
-          "vocab-20fc26e20fc1"
+          "vocab-20fc26e20fc1",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -26714,7 +31555,14 @@
       {
         "word": "studying",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "now",
+        "vocabularyIds": [
+          "vocab-89beba69de5a"
         ]
       }
     ]
@@ -26883,6 +31731,12 @@
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
         ]
+      },
+      {
+        "word": "before",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
+        ]
       }
     ]
   },
@@ -26923,13 +31777,20 @@
       {
         "word": "practiced",
         "vocabularyIds": [
-          "vocab-0a5beae1698c"
+          "vocab-0a5beae1698c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
         "word": "thought",
         "vocabularyIds": [
           "vocab-c64ca071011e"
+        ]
+      },
+      {
+        "word": "more",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9"
         ]
       }
     ]
@@ -27101,6 +31962,12 @@
         "word": "praised",
         "vocabularyIds": [
           "vocab-46d460451e75"
+        ]
+      },
+      {
+        "word": "always",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
         ]
       }
     ]
@@ -27297,7 +32164,8 @@
       {
         "word": "convenient",
         "vocabularyIds": [
-          "vocab-7b97771af3dc"
+          "vocab-7b97771af3dc",
+          "vocab-ab645ed42d67"
         ]
       },
       {
@@ -27766,7 +32634,8 @@
       {
         "word": "higher",
         "vocabularyIds": [
-          "vocab-775979a197ea"
+          "vocab-775979a197ea",
+          "vocab-b87d435fd7f9"
         ]
       }
     ]
@@ -28027,6 +32896,12 @@
         "word": "get in",
         "vocabularyIds": [
           "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "yet",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
         ]
       }
     ]
@@ -28846,7 +33721,8 @@
       {
         "word": "getting married",
         "vocabularyIds": [
-          "vocab-98d11b98626d"
+          "vocab-98d11b98626d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -29251,7 +34127,8 @@
       {
         "word": "cook",
         "vocabularyIds": [
-          "vocab-6ab8f730431c"
+          "vocab-6ab8f730431c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -29771,7 +34648,8 @@
       {
         "word": "soccer",
         "vocabularyIds": [
-          "vocab-8c8a56e8dd8d"
+          "vocab-8c8a56e8dd8d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -31001,7 +35879,8 @@
       {
         "word": "talking",
         "vocabularyIds": [
-          "vocab-be9551d57abc"
+          "vocab-be9551d57abc",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -31344,7 +36223,8 @@
       {
         "word": "absent",
         "vocabularyIds": [
-          "vocab-80497d75f04b"
+          "vocab-80497d75f04b",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -33248,7 +38128,8 @@
       {
         "word": "studied",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -33470,6 +38351,12 @@
         "vocabularyIds": [
           "vocab-385cc0d9ee98"
         ]
+      },
+      {
+        "word": "more",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
       }
     ],
     "tokenOverrides": {
@@ -33574,7 +38461,8 @@
       {
         "word": "go for a walk",
         "vocabularyIds": [
-          "vocab-739ad06f157c"
+          "vocab-739ad06f157c",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]

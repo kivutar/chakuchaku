@@ -102,12 +102,12 @@ test("contextual vocabulary detection excludes revealed hints and absent words",
   }), ["eat"]);
 });
 
-test("meal hints exclude the complete revealed word from contextual SRS credit", async () => {
+test("meal and cinema hints exclude the complete revealed word from contextual SRS credit", async () => {
   const [exercises, vocabulary] = await Promise.all([
     readFile(new URL("../data/exercises.json", import.meta.url), "utf8").then(JSON.parse),
     readFile(new URL("../data/jlpt-n5-vocabulary.json", import.meta.url), "utf8").then(JSON.parse)
   ]);
-  const meals = new Set(["朝御飯", "昼御飯", "晩御飯"]);
+  const meals = new Set(["朝御飯", "昼御飯", "晩御飯", "映画館"]);
   const mealIds = new Set(vocabulary.filter(({ term }) => meals.has(term)).map(({ id }) => id));
   const checkedMeals = new Set();
 

@@ -874,14 +874,23 @@ test("every story sentence joins the grammar pool in both directions with the or
   }
 });
 
-test("all story grammar cards have localized dictionary hints for the exact vocabulary in their Japanese answers", async () => {
-  const [exercises, french] = await Promise.all([
-    readJson("data/exercises.json"), readJson("data/locales/fr/exercises.json")
+test("all story grammar cards hint the answer vocabulary or the verb underlying a tested construction", async () => {
+  const [exercises, french, vocabulary] = await Promise.all([
+    readJson("data/exercises.json"), readJson("data/locales/fr/exercises.json"),
+    readJson("data/jlpt-n5-vocabulary.json")
   ]);
+  const idFor = (term) => vocabulary.find((entry) => entry.term === term).id;
   const productions = exercises.filter((exercise) => exercise.type === "production" &&
     exercise.readingSentenceId);
   assert.equal(productions.length, prepared.flatMap(({ sentences }) => sentences).length);
   for (const exercise of productions) {
+    const allowedIds = new Set(exercise.vocabularyIds);
+    // Hint the dictionary verb, while leaving the tested ～方 construction to the learner.
+    if (exercise.grammarPointIds.includes("kata-how-to") && allowedIds.has(idFor("使い方"))) {
+      allowedIds.add(idFor("使う"));
+      assert.ok(!exercise.promptVocabularyHints.some(({ vocabularyIds }) =>
+        vocabularyIds.includes(idFor("使い方"))));
+    }
     assert.ok(exercise.promptVocabularyHints.length > 0);
     const localized = french[exercise.id];
     assert.equal(localized.promptVocabularyHints.length, exercise.promptVocabularyHints.length);
@@ -890,7 +899,7 @@ test("all story grammar cards have localized dictionary hints for the exact voca
       const localizedHint = localized.promptVocabularyHints[index];
       assert.ok(localized.translation.toLowerCase().includes(localizedHint.word.toLowerCase()));
       assert.deepEqual(localizedHint.vocabularyIds, hint.vocabularyIds);
-      assert.ok(hint.vocabularyIds.every((id) => exercise.vocabularyIds.includes(id)));
+      assert.ok(hint.vocabularyIds.every((id) => allowedIds.has(id)), `${exercise.id}: ${hint.word}`);
     }
   }
   const floor = productions.find(({ readingSentenceId }) => readingSentenceId === "reading-library-card-03");

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import test from "node:test";
+import { runInNewContext } from "node:vm";
 import { fileURLToPath } from "node:url";
 
 import {
@@ -22,6 +23,63 @@ test("Prompt hints support contractions and phrases without matching inside word
   assert.equal(hasPromptHint("My younger brother got up early.", "younger brother", "en"), true);
   assert.equal(hasPromptHint("My younger brother got up early.", "GOT UP", "en"), true);
   assert.equal(hasPromptHint("My younger brothers got up early.", "younger brother", "en"), false);
+});
+
+test("every English and French production hint is reachable in the actual sentence renderer", async () => {
+  const [exercises, french, vocabulary, app] = await Promise.all([
+    readJson("data/exercises.json"), readJson("data/locales/fr/exercises.json"),
+    readJson("data/jlpt-n5-vocabulary.json"), readFile(join(rootDirectory, "app.js"), "utf8")
+  ]);
+  const splitterSource = app.slice(app.indexOf("function isPlainWordCharacter("),
+    app.indexOf("function renderPlainSentence("));
+  const knownIds = new Set(vocabulary.map(({ id }) => id));
+  for (const locale of ["en", "fr"]) {
+    const split = runInNewContext(`${splitterSource}\nsplitPlainSentenceWithHints`, {
+      getUserLocale: () => locale
+    });
+    for (const exercise of exercises.filter(({ type }) => type === "production")) {
+      const localized = locale === "fr" ? french[exercise.id] : exercise;
+      const text = locale === "fr" ? localized.translation : exercise.text;
+      const hints = localized.promptVocabularyHints;
+      const context = `${exercise.id} (${locale})`;
+      assert.ok(hints.length > 0, context);
+      assert.equal(new Set(hints.map(({ word }) => word.toLocaleLowerCase(locale))).size,
+        hints.length, `${context}: duplicate hint surface`);
+      assert.deepEqual(hints.map(({ vocabularyIds }) => vocabularyIds),
+        exercise.promptVocabularyHints.map(({ vocabularyIds }) => vocabularyIds), context);
+      assert.ok(hints.every(({ vocabularyIds }) => vocabularyIds.every((id) => knownIds.has(id))), context);
+      const segments = split(text, hints);
+      assert.equal(segments.map(({ text }) => text).join(""), text, context);
+      const visibleWords = new Set(segments.filter(({ hint }) => hint).map(({ hint }) => hint.word));
+      for (const { word } of hints) {
+        assert.ok(visibleWords.has(word), `${context}: hidden or unmatched hint "${word}"`);
+      }
+    }
+  }
+});
+
+test("sentence hints cover content words and distinguish coffee from the cafe", async () => {
+  const [exercises, french, vocabulary] = await Promise.all([
+    readJson("data/exercises.json"), readJson("data/locales/fr/exercises.json"),
+    readJson("data/jlpt-n5-vocabulary.json")
+  ]);
+  const terms = new Map(vocabulary.map(({ id, term }) => [id, term]));
+  for (const [id, expectedTerms] of [
+    ["production-story-evening-curry-not-too-spicy", ["辛い", "物", "食べる", "友達", "なるべく", "余り"]],
+    ["production-story-hungry-student-already-knows-sit", ["犬", "座る", "言う", "すぐに", "うち"]],
+    ["production-snow-falling-now", ["雪", "降る", "今"]],
+    ["production-morning-newspaper-breakfast-work", ["朝御飯", "食べる"]]
+  ]) {
+    const exercise = exercises.find((entry) => entry.id === id);
+    const hintedTerms = new Set(exercise.promptVocabularyHints.flatMap(({ vocabularyIds }) =>
+      vocabularyIds.map((id) => terms.get(id))));
+    for (const term of expectedTerms) assert.ok(hintedTerms.has(term), `${id}: missing ${term}`);
+  }
+  const cafe = french["production-cafe-then-cinema"].promptVocabularyHints;
+  assert.deepEqual(cafe.find(({ word }) => word === "du café").vocabularyIds.map((id) => terms.get(id)),
+    ["コーヒー", "飲む"]);
+  assert.deepEqual(cafe.find(({ word }) => word === "un café").vocabularyIds.map((id) => terms.get(id)),
+    ["喫茶店"]);
 });
 
 test("French prompt tokens handle apostrophes and punctuation", () => {

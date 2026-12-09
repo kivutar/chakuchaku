@@ -1946,7 +1946,8 @@
       {
         "word": "lire",
         "vocabularyIds": [
-          "vocab-24f188a06d2c"
+          "vocab-24f188a06d2c",
+          "vocab-0ac038632611"
         ]
       },
       {
@@ -2072,6 +2073,12 @@
         "vocabularyIds": [
           "vocab-fd63d3fc7c86"
         ]
+      },
+      {
+        "word": "vais",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -2094,6 +2101,12 @@
         "word": "un",
         "vocabularyIds": [
           "vocab-277587e6fa07"
+        ]
+      },
+      {
+        "word": "Excusez-moi",
+        "vocabularyIds": [
+          "vocab-20c644122287"
         ]
       }
     ]
@@ -2233,6 +2246,12 @@
         "word": "achèteras",
         "vocabularyIds": [
           "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "viennent",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
         ]
       }
     ]
@@ -2791,6 +2810,12 @@
         "vocabularyIds": [
           "vocab-bec9ce9d08c8"
         ]
+      },
+      {
+        "word": "me lève",
+        "vocabularyIds": [
+          "vocab-72c5b362c4f2"
+        ]
       }
     ]
   },
@@ -2800,7 +2825,8 @@
       {
         "word": "dîne",
         "vocabularyIds": [
-          "vocab-696613003517"
+          "vocab-696613003517",
+          "vocab-ec4fa4315542"
         ]
       },
       {
@@ -3197,7 +3223,8 @@
         "word": "nettoyer",
         "vocabularyIds": [
           "vocab-8af58778f14e",
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -3561,7 +3588,8 @@
       {
         "word": "test",
         "vocabularyIds": [
-          "vocab-bffa6c2157d5"
+          "vocab-bffa6c2157d5",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -3796,7 +3824,8 @@
       {
         "word": "lessive",
         "vocabularyIds": [
-          "vocab-30e81148f7ab"
+          "vocab-30e81148f7ab",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -3808,7 +3837,8 @@
       {
         "word": "nettoie",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -4000,7 +4030,8 @@
       {
         "word": "étudient",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -4291,7 +4322,8 @@
       {
         "word": "étudie",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -4335,6 +4367,12 @@
           "vocab-0ac038632611",
           "vocab-fcc4b149bcdb"
         ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -4354,9 +4392,10 @@
         ]
       },
       {
-        "word": "légères",
+        "word": "plus légères",
         "vocabularyIds": [
-          "vocab-463ea6ce108e"
+          "vocab-463ea6ce108e",
+          "vocab-b87d435fd7f9"
         ]
       },
       {
@@ -4660,8 +4699,7 @@
       {
         "word": "petit-déjeuner",
         "vocabularyIds": [
-          "vocab-40ae6dddb10a",
-          "vocab-2bf5dccca2b0",
+          "vocab-818846d31820",
           "vocab-ec4fa4315542"
         ]
       },
@@ -4846,7 +4884,7 @@
     "translation": "Je bois du café dans un café, puis mon ami et moi allons au cinéma ensemble.",
     "promptVocabularyHints": [
       {
-        "word": "café",
+        "word": "du café",
         "vocabularyIds": [
           "vocab-f5f2c2dca175",
           "vocab-dcd3acd6b659"
@@ -4859,7 +4897,7 @@
         ]
       },
       {
-        "word": "café",
+        "word": "un café",
         "vocabularyIds": [
           "vocab-caa3749b479b"
         ]
@@ -5022,6 +5060,12 @@
         "vocabularyIds": [
           "vocab-c64ca071011e"
         ]
+      },
+      {
+        "word": "nouveau",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
       }
     ]
   },
@@ -5155,6 +5199,12 @@
         "word": "reposer",
         "vocabularyIds": [
           "vocab-acc3dd26ba1e"
+        ]
+      },
+      {
+        "word": "bien",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
         ]
       }
     ]
@@ -5709,6 +5759,12 @@
         "word": "vieille",
         "vocabularyIds": [
           "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
         ]
       }
     ]
@@ -6368,7 +6424,8 @@
       {
         "word": "étudier",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -6403,7 +6460,8 @@
       {
         "word": "étudié",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -6423,7 +6481,8 @@
       {
         "word": "nettoyé",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -6455,7 +6514,8 @@
       {
         "word": "étudiez",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -6502,7 +6562,8 @@
       {
         "word": "nettoyer",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -6826,7 +6887,8 @@
       {
         "word": "devoirs",
         "vocabularyIds": [
-          "vocab-f26f501fa1c2"
+          "vocab-f26f501fa1c2",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -7179,7 +7241,8 @@
       {
         "word": "étudier",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -7558,7 +7621,8 @@
       {
         "word": "étudié",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -7673,7 +7737,8 @@
       {
         "word": "appeler",
         "vocabularyIds": [
-          "vocab-24df87472770"
+          "vocab-24df87472770",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -7736,7 +7801,8 @@
       {
         "word": "étudier",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -7896,7 +7962,8 @@
       {
         "word": "appelle",
         "vocabularyIds": [
-          "vocab-24df87472770"
+          "vocab-24df87472770",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -8150,7 +8217,8 @@
       {
         "word": "étudier",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -8254,7 +8322,8 @@
       {
         "word": "étudier",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -8294,7 +8363,8 @@
       {
         "word": "trop dormi",
         "vocabularyIds": [
-          "vocab-dedac553ff95"
+          "vocab-dedac553ff95",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -8618,7 +8688,8 @@
       {
         "word": "étudié",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -8707,6 +8778,12 @@
         "vocabularyIds": [
           "vocab-58974357459a"
         ]
+      },
+      {
+        "word": "me rend",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
       }
     ]
   },
@@ -8723,6 +8800,13 @@
         "word": "médicament",
         "vocabularyIds": [
           "vocab-87bbe3de9902"
+        ]
+      },
+      {
+        "word": "aller mieux",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f",
+          "vocab-3653e718a1a5"
         ]
       }
     ]
@@ -8794,6 +8878,18 @@
         "vocabularyIds": [
           "vocab-7b9d866e6dc2"
         ]
+      },
+      {
+        "word": "fais",
+        "vocabularyIds": [
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "choses",
+        "vocabularyIds": [
+          "vocab-2ab01f1ec07e"
+        ]
       }
     ]
   },
@@ -8816,6 +8912,12 @@
         "word": "amer",
         "vocabularyIds": [
           "vocab-b264619d7291"
+        ]
+      },
+      {
+        "word": "goût",
+        "vocabularyIds": [
+          "vocab-40977d83691d"
         ]
       }
     ]
@@ -9201,7 +9303,8 @@
       {
         "word": "inquiété",
         "vocabularyIds": [
-          "vocab-a7095a66e0d8"
+          "vocab-a7095a66e0d8",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -9365,6 +9468,12 @@
         "vocabularyIds": [
           "vocab-d29031265cf4"
         ]
+      },
+      {
+        "word": "ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
       }
     ]
   },
@@ -9374,7 +9483,14 @@
       {
         "word": "oiseaux",
         "vocabularyIds": [
-          "vocab-683f3e7fb085"
+          "vocab-683f3e7fb085",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "dehors",
+        "vocabularyIds": [
+          "vocab-6109638dac53"
         ]
       }
     ]
@@ -9397,7 +9513,8 @@
       {
         "word": "expliquer",
         "vocabularyIds": [
-          "vocab-9683551a843c"
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -9449,7 +9566,8 @@
       {
         "word": "expliquer",
         "vocabularyIds": [
-          "vocab-9683551a843c"
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -9611,6 +9729,12 @@
         "word": "plat",
         "vocabularyIds": [
           "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "Voici",
+        "vocabularyIds": [
+          "vocab-57367d42ac5c"
         ]
       }
     ]
@@ -9938,7 +10062,8 @@
       {
         "word": "nettoyer",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -10329,6 +10454,18 @@
         "vocabularyIds": [
           "vocab-73fc24d6d3cb"
         ]
+      },
+      {
+        "word": "tournerai",
+        "vocabularyIds": [
+          "vocab-9b9a58f11bf9"
+        ]
+      },
+      {
+        "word": "gauche",
+        "vocabularyIds": [
+          "vocab-14be5202d5b3"
+        ]
       }
     ]
   },
@@ -10339,6 +10476,24 @@
         "word": "magasin",
         "vocabularyIds": [
           "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "Tournez",
+        "vocabularyIds": [
+          "vocab-9b9a58f11bf9"
+        ]
+      },
+      {
+        "word": "droite",
+        "vocabularyIds": [
+          "vocab-ed6bd4d73b76"
+        ]
+      },
+      {
+        "word": "devant",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
         ]
       }
     ]
@@ -10357,6 +10512,12 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "Venez",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ]
   },
@@ -10367,6 +10528,12 @@
         "word": "eau",
         "vocabularyIds": [
           "vocab-28ddfdc9290c"
+        ]
+      },
+      {
+        "word": "acheter",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
         ]
       }
     ]
@@ -10382,6 +10549,24 @@
         "vocabularyIds": [
           "vocab-82dcbecaf875"
         ]
+      },
+      {
+        "word": "entré",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "nagé",
+        "vocabularyIds": [
+          "vocab-76a7f713c3db"
+        ]
       }
     ]
   },
@@ -10395,6 +10580,12 @@
         "word": "fenêtre",
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "oiseau",
+        "vocabularyIds": [
+          "vocab-683f3e7fb085"
         ]
       }
     ]
@@ -10410,6 +10601,12 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "mer",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
       }
     ]
   },
@@ -10423,6 +10620,24 @@
         "word": "cours",
         "vocabularyIds": [
           "vocab-4c99b14fe21c"
+        ]
+      },
+      {
+        "word": "Revenez",
+        "vocabularyIds": [
+          "vocab-2793645cdcc0"
+        ]
+      },
+      {
+        "word": "fin",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
         ]
       }
     ]
@@ -10438,6 +10653,24 @@
         "vocabularyIds": [
           "vocab-4c99b14fe21c"
         ]
+      },
+      {
+        "word": "matin",
+        "vocabularyIds": [
+          "vocab-d1ce9c780dd7"
+        ]
+      },
+      {
+        "word": "bientôt",
+        "vocabularyIds": [
+          "vocab-7d35ef299db0"
+        ]
+      },
+      {
+        "word": "terminer",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
       }
     ]
   },
@@ -10452,6 +10685,18 @@
         "vocabularyIds": [
           "vocab-3097f42345bf"
         ]
+      },
+      {
+        "word": "alignés",
+        "vocabularyIds": [
+          "vocab-1e3947686d28"
+        ]
+      },
+      {
+        "word": "identiques",
+        "vocabularyIds": [
+          "vocab-9ff4f40a3428"
+        ]
       }
     ]
   },
@@ -10464,7 +10709,14 @@
       {
         "word": "neige",
         "vocabularyIds": [
+          "vocab-79db1765ce26",
           "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "en ce moment",
+        "vocabularyIds": [
+          "vocab-89beba69de5a"
         ]
       }
     ]
@@ -10480,6 +10732,19 @@
         "vocabularyIds": [
           "vocab-0f7ce836ef7a"
         ]
+      },
+      {
+        "word": "bibliothèque",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "étudie",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -10493,6 +10758,24 @@
         "word": "livres",
         "vocabularyIds": [
           "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "japonais",
+        "vocabularyIds": [
+          "vocab-cf2abf0c5be3"
+        ]
+      },
+      {
+        "word": "étrangers",
+        "vocabularyIds": [
+          "vocab-8aa646a4debc"
+        ]
+      },
+      {
+        "word": "ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
         ]
       }
     ]
@@ -10515,7 +10798,8 @@
       {
         "word": "diplôme",
         "vocabularyIds": [
-          "vocab-2183db666af4"
+          "vocab-2183db666af4",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -10643,7 +10927,8 @@
       {
         "word": "explique",
         "vocabularyIds": [
-          "vocab-9683551a843c"
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -10659,6 +10944,18 @@
         "vocabularyIds": [
           "vocab-a76603aae6e4"
         ]
+      },
+      {
+        "word": "gare",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "pris",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
+        ]
       }
     ]
   },
@@ -10669,6 +10966,24 @@
         "word": "solide",
         "vocabularyIds": [
           "vocab-62a0b787b977"
+        ]
+      },
+      {
+        "word": "bureau",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "Expliquez",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "fabriquer",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -10911,6 +11226,37 @@
         "vocabularyIds": [
           "vocab-9a9ea8e8d12d"
         ]
+      },
+      {
+        "word": "vu",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
+        ]
+      },
+      {
+        "word": "photos",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "montré",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "ensemble",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "cuisiné",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -10921,6 +11267,24 @@
         "word": "mémoriser",
         "vocabularyIds": [
           "vocab-0ec838cc07ea"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "kanjis",
+        "vocabularyIds": [
+          "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "appris",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
         ]
       }
     ]
@@ -10933,6 +11297,12 @@
         "vocabularyIds": [
           "vocab-d3e35cbd8b7a"
         ]
+      },
+      {
+        "word": "timbres",
+        "vocabularyIds": [
+          "vocab-36897e1da4ac"
+        ]
       }
     ]
   },
@@ -10943,6 +11313,24 @@
         "word": "porte",
         "vocabularyIds": [
           "vocab-01adf406cacd"
+        ]
+      },
+      {
+        "word": "ouverte",
+        "vocabularyIds": [
+          "vocab-56dc4d647d8b"
+        ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
+      },
+      {
+        "word": "quelqu’un",
+        "vocabularyIds": [
+          "vocab-78047982c503"
         ]
       }
     ]
@@ -10957,6 +11345,30 @@
         "word": "boîte",
         "vocabularyIds": [
           "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "solide",
+        "vocabularyIds": [
+          "vocab-62a0b787b977"
+        ]
+      },
+      {
+        "word": "lourds",
+        "vocabularyIds": [
+          "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "mettez",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "objets",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
         ]
       }
     ]
@@ -10974,6 +11386,30 @@
         "word": "plan",
         "vocabularyIds": [
           "vocab-3c687e40b035"
+        ]
+      },
+      {
+        "word": "chemin",
+        "vocabularyIds": [
+          "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "connaissais",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
         ]
       }
     ]
@@ -11084,6 +11520,18 @@
         "vocabularyIds": [
           "vocab-f6377dcbb564"
         ]
+      },
+      {
+        "word": "aussi",
+        "vocabularyIds": [
+          "vocab-7ae1ee3a0309"
+        ]
+      },
+      {
+        "word": "nuit",
+        "vocabularyIds": [
+          "vocab-42964aea18cf"
+        ]
       }
     ]
   },
@@ -11182,6 +11630,12 @@
         "word": "billet",
         "vocabularyIds": [
           "vocab-f5d0af9cc8d2"
+        ]
+      },
+      {
+        "word": "à l’avance",
+        "vocabularyIds": [
+          "vocab-317542d02c5e"
         ]
       }
     ]
@@ -11472,7 +11926,8 @@
       {
         "word": "prévenu",
         "vocabularyIds": [
-          "vocab-e04a18cc6700"
+          "vocab-e04a18cc6700",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -11725,6 +12180,12 @@
         "vocabularyIds": [
           "vocab-1b65a0cb82d2"
         ]
+      },
+      {
+        "word": "ce que",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
       }
     ]
   },
@@ -11840,7 +12301,8 @@
       {
         "word": "prévenir",
         "vocabularyIds": [
-          "vocab-e04a18cc6700"
+          "vocab-e04a18cc6700",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -11869,7 +12331,8 @@
       {
         "word": "nettoyer",
         "vocabularyIds": [
-          "vocab-21537eeda1e7"
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -11895,7 +12358,15 @@
       {
         "word": "échoue",
         "vocabularyIds": [
-          "vocab-8d39ee892820"
+          "vocab-8d39ee892820",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "réessayer la même chose",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a",
+          "vocab-a72e26bc8cb2"
         ]
       }
     ]
@@ -12162,6 +12633,19 @@
         "vocabularyIds": [
           "vocab-40ae6dddb10a"
         ]
+      },
+      {
+        "word": "dimanche",
+        "vocabularyIds": [
+          "vocab-b7519a0f57a7"
+        ]
+      },
+      {
+        "word": "faisait beau",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f",
+          "vocab-2850b5703e8b"
+        ]
       }
     ]
   },
@@ -12175,6 +12659,24 @@
         "word": "parc",
         "vocabularyIds": [
           "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "petite sœur",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "onigiri",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "manger",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -12190,6 +12692,24 @@
         "vocabularyIds": [
           "vocab-2d479962e6d5"
         ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "onigiri",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "préparé",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -12203,6 +12723,24 @@
         "word": "sac",
         "vocabularyIds": [
           "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "eau",
+        "vocabularyIds": [
+          "vocab-28ddfdc9290c"
+        ]
+      },
+      {
+        "word": "thé",
+        "vocabularyIds": [
+          "vocab-d18ca13aa386"
+        ]
+      },
+      {
+        "word": "mis",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
         ]
       }
     ]
@@ -12218,6 +12756,18 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "petite sœur",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "quitté",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
       }
     ]
   },
@@ -12231,6 +12781,18 @@
         "word": "bus",
         "vocabularyIds": [
           "vocab-826a124ad930"
+        ]
+      },
+      {
+        "word": "parc",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "faut",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
         ]
       }
     ]
@@ -12246,6 +12808,18 @@
         "vocabularyIds": [
           "vocab-826a124ad930"
         ]
+      },
+      {
+        "word": "prochain",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "arrive",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ]
   },
@@ -12256,9 +12830,15 @@
     "translation": "Ma petite sœur a dit qu’elle ne voulait pas attendre.",
     "promptVocabularyHints": [
       {
-        "word": "sœur",
+        "word": "petite sœur",
         "vocabularyIds": [
           "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "attendre",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
         ]
       }
     ]
@@ -12274,6 +12854,18 @@
         "vocabularyIds": [
           "vocab-c3f997ee44ba"
         ]
+      },
+      {
+        "word": "loin",
+        "vocabularyIds": [
+          "vocab-8b4370afb039"
+        ]
+      },
+      {
+        "word": "allés à pied",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -12287,6 +12879,18 @@
         "word": "rue",
         "vocabularyIds": [
           "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "rencontré",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
         ]
       }
     ]
@@ -12302,6 +12906,24 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "parc",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "avec nous",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
       }
     ]
   },
@@ -12315,6 +12937,18 @@
         "word": "étang",
         "vocabularyIds": [
           "vocab-c32242596278"
+        ]
+      },
+      {
+        "word": "parc",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "grand",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd"
         ]
       }
     ]
@@ -12330,6 +12964,12 @@
         "vocabularyIds": [
           "vocab-c32242596278"
         ]
+      },
+      {
+        "word": "assis",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
       }
     ]
   },
@@ -12343,6 +12983,25 @@
         "word": "école",
         "vocabularyIds": [
           "vocab-42edc1b83779"
+        ]
+      },
+      {
+        "word": "onigiri",
+        "vocabularyIds": [
+          "vocab-ff4eec38bc5b"
+        ]
+      },
+      {
+        "word": "mangé",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "parlé",
+        "vocabularyIds": [
+          "vocab-be9551d57abc",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -12358,6 +13017,18 @@
         "vocabularyIds": [
           "vocab-28ddfdc9290c"
         ]
+      },
+      {
+        "word": "petite sœur",
+        "vocabularyIds": [
+          "vocab-735d35e5b1be"
+        ]
+      },
+      {
+        "word": "bu",
+        "vocabularyIds": [
+          "vocab-dcd3acd6b659"
+        ]
       }
     ]
   },
@@ -12371,6 +13042,30 @@
         "word": "famille",
         "vocabularyIds": [
           "vocab-a16373e2426c"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "photos",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "montrera",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "pris",
+        "vocabularyIds": [
+          "vocab-897d3a642135"
         ]
       }
     ]
@@ -12386,6 +13081,18 @@
         "vocabularyIds": [
           "vocab-19bd7db9d5d0"
         ]
+      },
+      {
+        "word": "après-midi",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "assombri",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
       }
     ]
   },
@@ -12399,6 +13106,19 @@
         "word": "tôt",
         "vocabularyIds": [
           "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "plu",
+        "vocabularyIds": [
+          "vocab-7e87850c448d",
+          "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "rentrés",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
         ]
       }
     ]
@@ -12414,6 +13134,18 @@
         "vocabularyIds": [
           "vocab-826a124ad930"
         ]
+      },
+      {
+        "word": "montés",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "rentrés",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -12427,6 +13159,30 @@
         "word": "photos",
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "maison",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "parc",
+        "vocabularyIds": [
+          "vocab-c3f997ee44ba"
+        ]
+      },
+      {
+        "word": "montré",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
         ]
       }
     ]
@@ -12442,6 +13198,30 @@
         "vocabularyIds": [
           "vocab-ca8d0efe19a3"
         ]
+      },
+      {
+        "word": "semaine dernière",
+        "vocabularyIds": [
+          "vocab-b669051ec4f4"
+        ]
+      },
+      {
+        "word": "nouvelle",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
+      },
+      {
+        "word": "première fois",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -12455,6 +13235,18 @@
         "word": "bâtiment",
         "vocabularyIds": [
           "vocab-b11f169893fb"
+        ]
+      },
+      {
+        "word": "gare",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "blanc",
+        "vocabularyIds": [
+          "vocab-d67a7d3dacc9"
         ]
       }
     ]
@@ -12470,6 +13262,12 @@
         "vocabularyIds": [
           "vocab-b11f169893fb"
         ]
+      },
+      {
+        "word": "bibliothèque",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
       }
     ]
   },
@@ -12483,6 +13281,30 @@
         "word": "étudiants",
         "vocabularyIds": [
           "vocab-9567eaf8fe9b"
+        ]
+      },
+      {
+        "word": "intérieur",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "en silence",
+        "vocabularyIds": [
+          "vocab-61b57e2d4702"
+        ]
+      },
+      {
+        "word": "livres",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "lisaient",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
         ]
       }
     ]
@@ -12498,6 +13320,24 @@
         "vocabularyIds": [
           "vocab-ca8d0efe19a3"
         ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "emprunter",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
+        ]
       }
     ]
   },
@@ -12511,6 +13351,30 @@
         "word": "adresse",
         "vocabularyIds": [
           "vocab-fcdd7a903190"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "feuille",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "nom",
+        "vocabularyIds": [
+          "vocab-09558b341dc0"
+        ]
+      },
+      {
+        "word": "Écrivez",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -12526,6 +13390,18 @@
         "vocabularyIds": [
           "vocab-0aba8d2005d4"
         ]
+      },
+      {
+        "word": "sac",
+        "vocabularyIds": [
+          "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "sorti",
+        "vocabularyIds": [
+          "vocab-a001b24baf12"
+        ]
       }
     ]
   },
@@ -12539,6 +13415,42 @@
         "word": "feuille",
         "vocabularyIds": [
           "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "nom",
+        "vocabularyIds": [
+          "vocab-09558b341dc0"
+        ]
+      },
+      {
+        "word": "adresse",
+        "vocabularyIds": [
+          "vocab-fcdd7a903190"
+        ]
+      },
+      {
+        "word": "écrit",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "bibliothèque",
+        "vocabularyIds": [
+          "vocab-ca8d0efe19a3"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "remis",
+        "vocabularyIds": [
+          "vocab-e713380aad5b"
         ]
       }
     ]
@@ -12554,6 +13466,18 @@
         "vocabularyIds": [
           "vocab-a586e52ce913"
         ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "petite",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
       }
     ]
   },
@@ -12568,6 +13492,24 @@
         "vocabularyIds": [
           "vocab-a586e52ce913"
         ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "empruntez",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
+        ]
+      },
+      {
+        "word": "montrer",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
       }
     ]
   },
@@ -12580,7 +13522,8 @@
       {
         "word": "payer",
         "vocabularyIds": [
-          "vocab-45988c6cec92"
+          "vocab-45988c6cec92",
+          "vocab-d242b38667c8"
         ]
       }
     ]
@@ -12596,6 +13539,24 @@
         "vocabularyIds": [
           "vocab-9ba01fdc9897"
         ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "prochain",
+        "vocabularyIds": [
+          "vocab-eddc7f95d55c"
+        ]
+      },
+      {
+        "word": "rendre",
+        "vocabularyIds": [
+          "vocab-648683b83781"
+        ]
       }
     ]
   },
@@ -12609,6 +13570,18 @@
         "word": "carte",
         "vocabularyIds": [
           "vocab-a586e52ce913"
+        ]
+      },
+      {
+        "word": "livres",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "regarder",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -12624,6 +13597,24 @@
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
         ]
+      },
+      {
+        "word": "chats",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "beaucoup",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
+        ]
       }
     ]
   },
@@ -12637,6 +13628,24 @@
         "word": "lire",
         "vocabularyIds": [
           "vocab-24f188a06d2c"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
         ]
       }
     ]
@@ -12652,6 +13661,19 @@
         "vocabularyIds": [
           "vocab-0b969a8c0944"
         ]
+      },
+      {
+        "word": "fort",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "Oui",
+        "vocabularyIds": [
+          "vocab-6bbf1546d4d7"
+        ]
       }
     ]
   },
@@ -12665,6 +13687,30 @@
         "word": "table",
         "vocabularyIds": [
           "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "lu",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
+      },
+      {
+        "word": "photos",
+        "vocabularyIds": [
+          "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -12680,6 +13726,24 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "lire",
+        "vocabularyIds": [
+          "vocab-24f188a06d2c"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "emprunté",
+        "vocabularyIds": [
+          "vocab-fcc4b149bcdb"
+        ]
       }
     ]
   },
@@ -12693,6 +13757,24 @@
         "word": "sac",
         "vocabularyIds": [
           "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "rentrer",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "carte",
+        "vocabularyIds": [
+          "vocab-a586e52ce913"
+        ]
+      },
+      {
+        "word": "mis",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
         ]
       }
     ]
@@ -12708,6 +13790,25 @@
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
         ]
+      },
+      {
+        "word": "étudier",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "prochaine fois",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
       }
     ]
   },
@@ -12721,6 +13822,18 @@
         "word": "anniversaire",
         "vocabularyIds": [
           "vocab-5841d3db2c97"
+        ]
+      },
+      {
+        "word": "Hier",
+        "vocabularyIds": [
+          "vocab-eb208b6436bb"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
         ]
       }
     ]
@@ -12736,6 +13849,30 @@
         "vocabularyIds": [
           "vocab-6ab8f730431c"
         ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "sucrées",
+        "vocabularyIds": [
+          "vocab-3661d8e205a0"
+        ]
+      },
+      {
+        "word": "choses",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "doué",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
+        ]
       }
     ]
   },
@@ -12749,6 +13886,18 @@
         "word": "magasin",
         "vocabularyIds": [
           "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "gâteau",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "achetons",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
         ]
       }
     ]
@@ -12764,6 +13913,24 @@
         "vocabularyIds": [
           "vocab-8af58778f14e"
         ]
+      },
+      {
+        "word": "cette année",
+        "vocabularyIds": [
+          "vocab-365704d56220"
+        ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "fait",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -12777,6 +13944,30 @@
         "word": "photo",
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "père",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "fait",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
+      },
+      {
+        "word": "gâteau",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -12792,6 +13983,24 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "Faisons",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -12805,6 +14014,12 @@
         "word": "œufs",
         "vocabularyIds": [
           "vocab-190923f1528e"
+        ]
+      },
+      {
+        "word": "cuisine",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
         ]
       }
     ]
@@ -12820,6 +14035,30 @@
         "vocabularyIds": [
           "vocab-190923f1528e"
         ]
+      },
+      {
+        "word": "tous",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "utiliser",
+        "vocabularyIds": [
+          "vocab-9af9c5ffb30e"
+        ]
+      },
+      {
+        "word": "père",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -12833,6 +14072,36 @@
         "word": "sucre",
         "vocabularyIds": [
           "vocab-bbd430030244"
+        ]
+      },
+      {
+        "word": "père",
+        "vocabularyIds": [
+          "vocab-d15ca6ea1179"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "mets",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "Oui, tu peux",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "Mais",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
         ]
       }
     ]
@@ -12848,6 +14117,30 @@
         "vocabularyIds": [
           "vocab-f6a8c4a23b51"
         ]
+      },
+      {
+        "word": "gâteau",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "faisais",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
+      },
+      {
+        "word": "première fois",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "pris",
+        "vocabularyIds": [
+          "vocab-0a3ea16df0dc"
+        ]
       }
     ]
   },
@@ -12861,6 +14154,18 @@
         "word": "cuisine",
         "vocabularyIds": [
           "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "mieux",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
         ]
       }
     ]
@@ -12876,6 +14181,30 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "montré",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "fait",
+        "vocabularyIds": [
+          "vocab-581d18f92555"
+        ]
       }
     ]
   },
@@ -12889,6 +14218,18 @@
         "word": "gâteau",
         "vocabularyIds": [
           "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "joli",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
         ]
       }
     ]
@@ -12904,6 +14245,12 @@
         "vocabularyIds": [
           "vocab-7fa86c660a00"
         ]
+      },
+      {
+        "word": "rentrée",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -12914,9 +14261,21 @@
     "translation": "Mon grand frère a dit : « Ne le mange pas encore, s’il te plaît. »",
     "promptVocabularyHints": [
       {
-        "word": "frère",
+        "word": "grand frère",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "mange",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
         ]
       }
     ]
@@ -12932,6 +14291,30 @@
         "vocabularyIds": [
           "vocab-f1af08d4c51c"
         ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "retour",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "gâteau",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "posé",
+        "vocabularyIds": [
+          "vocab-db6357cc3ab6"
+        ]
       }
     ]
   },
@@ -12945,6 +14328,36 @@
         "word": "gâteau",
         "vocabularyIds": [
           "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "mangé",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "magasin",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "meilleur",
+        "vocabularyIds": [
+          "vocab-2f5084eba81c"
         ]
       }
     ]
@@ -12960,6 +14373,18 @@
         "vocabularyIds": [
           "vocab-3661d8e205a0"
         ]
+      },
+      {
+        "word": "gâteau",
+        "vocabularyIds": [
+          "vocab-da08a01c25e4"
+        ]
+      },
+      {
+        "word": "délicieux",
+        "vocabularyIds": [
+          "vocab-2f5084eba81c"
+        ]
       }
     ]
   },
@@ -12973,6 +14398,25 @@
         "word": "année",
         "vocabularyIds": [
           "vocab-fb3e6c8865d4"
+        ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "plus grand",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9",
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "faire",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -12988,6 +14432,24 @@
         "vocabularyIds": [
           "vocab-da08a01c25e4"
         ]
+      },
+      {
+        "word": "année prochaine",
+        "vocabularyIds": [
+          "vocab-fb3e6c8865d4"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "faire",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -13002,6 +14464,36 @@
         "vocabularyIds": [
           "vocab-fbb71c77ac0e"
         ]
+      },
+      {
+        "word": "Hier",
+        "vocabularyIds": [
+          "vocab-eb208b6436bb"
+        ]
+      },
+      {
+        "word": "après-midi",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "école",
+        "vocabularyIds": [
+          "vocab-42edc1b83779"
+        ]
+      },
+      {
+        "word": "retourné",
+        "vocabularyIds": [
+          "vocab-2793645cdcc0"
+        ]
       }
     ]
   },
@@ -13015,6 +14507,18 @@
         "word": "livre",
         "vocabularyIds": [
           "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "oublié",
+        "vocabularyIds": [
+          "vocab-53c63c8d3e25"
+        ]
+      },
+      {
+        "word": "chercher",
+        "vocabularyIds": [
+          "vocab-9ed3b3695645"
         ]
       }
     ]
@@ -13044,6 +14548,12 @@
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
         ]
+      },
+      {
+        "word": "ouverte",
+        "vocabularyIds": [
+          "vocab-56dc4d647d8b"
+        ]
       }
     ]
   },
@@ -13057,6 +14567,30 @@
         "word": "sac",
         "vocabularyIds": [
           "vocab-704870bca266"
+        ]
+      },
+      {
+        "word": "livre",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "mettais",
+        "vocabularyIds": [
+          "vocab-b5e9e035a8be"
+        ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "cri",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
         ]
       }
     ]
@@ -13072,6 +14606,12 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -13085,6 +14625,24 @@
         "word": "chaises",
         "vocabularyIds": [
           "vocab-7863488ec2b8"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "bureaux",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -13100,6 +14658,18 @@
         "vocabularyIds": [
           "vocab-135a822fbf3a"
         ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "de nouveau",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -13113,6 +14683,18 @@
         "word": "bureau",
         "vocabularyIds": [
           "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "cri",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "professeur",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
         ]
       }
     ]
@@ -13128,6 +14710,18 @@
         "vocabularyIds": [
           "vocab-28102c121d50"
         ]
+      },
+      {
+        "word": "bureau",
+        "vocabularyIds": [
+          "vocab-0cbee2d10284"
+        ]
+      },
+      {
+        "word": "grande",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd"
+        ]
       }
     ]
   },
@@ -13141,6 +14735,24 @@
         "word": "chat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "boîte",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "noir",
+        "vocabularyIds": [
+          "vocab-52a94fe2784e"
+        ]
+      },
+      {
+        "word": "dans",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
         ]
       }
     ]
@@ -13156,6 +14768,31 @@
         "vocabularyIds": [
           "vocab-123a10eb50b0"
         ]
+      },
+      {
+        "word": "boîte",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "sortir",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
+      },
+      {
+        "word": "doucement",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "miaulait",
+        "vocabularyIds": [
+          "vocab-c0ecee8c2c68"
+        ]
       }
     ]
   },
@@ -13169,6 +14806,18 @@
         "word": "chat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -13184,6 +14833,18 @@
         "vocabularyIds": [
           "vocab-497356cf0646"
         ]
+      },
+      {
+        "word": "chercher",
+        "vocabularyIds": [
+          "vocab-0adf764f9311"
+        ]
+      },
+      {
+        "word": "allés",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -13197,6 +14858,24 @@
         "word": "chat",
         "vocabularyIds": [
           "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "professeur",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
+        ]
+      },
+      {
+        "word": "tout près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "famille",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -13212,6 +14891,12 @@
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
         ]
+      },
+      {
+        "word": "entre",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
       }
     ]
   },
@@ -13225,6 +14910,36 @@
         "word": "porte",
         "vocabularyIds": [
           "vocab-01adf406cacd"
+        ]
+      },
+      {
+        "word": "professeur",
+        "vocabularyIds": [
+          "vocab-497356cf0646"
+        ]
+      },
+      {
+        "word": "ouvert",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "chat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "classe",
+        "vocabularyIds": [
+          "vocab-fbb71c77ac0e"
+        ]
+      },
+      {
+        "word": "sorti",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
         ]
       }
     ]
@@ -13240,6 +14955,24 @@
         "vocabularyIds": [
           "vocab-bec9ce9d08c8"
         ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "chat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
+        ]
+      },
+      {
+        "word": "reviendra",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
       }
     ]
   },
@@ -13253,6 +14986,12 @@
         "word": "école",
         "vocabularyIds": [
           "vocab-42edc1b83779"
+        ]
+      },
+      {
+        "word": "chat",
+        "vocabularyIds": [
+          "vocab-123a10eb50b0"
         ]
       }
     ]
@@ -13268,6 +15007,30 @@
         "vocabularyIds": [
           "vocab-0ac038632611"
         ]
+      },
+      {
+        "word": "emportant",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "maison",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "rentré",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
       }
     ]
   },
@@ -13281,6 +15044,24 @@
         "word": "grand-père",
         "vocabularyIds": [
           "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "Samedi",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "chez",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -13296,6 +15077,24 @@
         "vocabularyIds": [
           "vocab-8e7233a38df0"
         ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "écrit",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -13306,9 +15105,39 @@
     "translation": "Mon grand frère habite dans une ville lointaine, donc mon grand-père ne peut pas le voir très souvent.",
     "promptVocabularyHints": [
       {
-        "word": "frère",
+        "word": "grand frère",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "lointaine",
+        "vocabularyIds": [
+          "vocab-8b4370afb039"
+        ]
+      },
+      {
+        "word": "ville",
+        "vocabularyIds": [
+          "vocab-09d74d630a45"
+        ]
+      },
+      {
+        "word": "habite",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "voir",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
         ]
       }
     ]
@@ -13324,6 +15153,24 @@
         "vocabularyIds": [
           "vocab-5ca53fa1b955"
         ]
+      },
+      {
+        "word": "jour",
+        "vocabularyIds": [
+          "vocab-f3881ce313e7"
+        ]
+      },
+      {
+        "word": "mail",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "envoyer",
+        "vocabularyIds": [
+          "vocab-d4cd95d9b9a5"
+        ]
       }
     ]
   },
@@ -13338,6 +15185,24 @@
         "vocabularyIds": [
           "vocab-842637e88e8c"
         ]
+      },
+      {
+        "word": "déjeuner",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "faire",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -13350,7 +15215,31 @@
       {
         "word": "utiliser",
         "vocabularyIds": [
-          "vocab-4184877824ff"
+          "vocab-9af9c5ffb30e"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "sais",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "répondu",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      },
+      {
+        "word": "Bonne",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
         ]
       }
     ]
@@ -13366,6 +15255,19 @@
         "vocabularyIds": [
           "vocab-0609e7997541"
         ]
+      },
+      {
+        "word": "assis",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "expliqué",
+        "vocabularyIds": [
+          "vocab-9683551a843c",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -13379,6 +15281,30 @@
         "word": "kanjis",
         "vocabularyIds": [
           "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "petits",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "Agrandissez",
+        "vocabularyIds": [
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -13394,6 +15320,30 @@
         "vocabularyIds": [
           "vocab-e99feae5bc25"
         ]
+      },
+      {
+        "word": "kanjis",
+        "vocabularyIds": [
+          "vocab-535c688e8bf9"
+        ]
+      },
+      {
+        "word": "agrandi",
+        "vocabularyIds": [
+          "vocab-f6377dcbb564"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "clairement",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
       }
     ]
   },
@@ -13407,6 +15357,18 @@
         "word": "écrire",
         "vocabularyIds": [
           "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -13422,6 +15384,24 @@
         "vocabularyIds": [
           "vocab-fa6a4c8f27b4"
         ]
+      },
+      {
+        "word": "jardin",
+        "vocabularyIds": [
+          "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "écrire",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "répondu",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
       }
     ]
   },
@@ -13435,6 +15415,30 @@
         "word": "explications",
         "vocabularyIds": [
           "vocab-9683551a843c"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "écoutant",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "mail",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "écrit",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -13450,6 +15454,24 @@
         "vocabularyIds": [
           "vocab-32b69415feac"
         ]
+      },
+      {
+        "word": "fleurs",
+        "vocabularyIds": [
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "belles",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
+        ]
+      },
+      {
+        "word": "écrit",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -13463,6 +15485,36 @@
         "word": "bouton",
         "vocabularyIds": [
           "vocab-6e6aad33bc6f"
+        ]
+      },
+      {
+        "word": "appuyé",
+        "vocabularyIds": [
+          "vocab-f49763b8a94b"
+        ]
+      },
+      {
+        "word": "écrits",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
+      },
+      {
+        "word": "mots",
+        "vocabularyIds": [
+          "vocab-cef4a2049ff3"
+        ]
+      },
+      {
+        "word": "effacé",
+        "vocabularyIds": [
+          "vocab-fda6e04cdc9d"
+        ]
+      },
+      {
+        "word": "Mais",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
         ]
       }
     ]
@@ -13478,6 +15530,24 @@
         "vocabularyIds": [
           "vocab-d34997e828cb"
         ]
+      },
+      {
+        "word": "pas grave",
+        "vocabularyIds": [
+          "vocab-2d473f5bae43"
+        ]
+      },
+      {
+        "word": "à nouveau",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -13491,6 +15561,24 @@
         "word": "mail",
         "vocabularyIds": [
           "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "lentement",
+        "vocabularyIds": [
+          "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "réécrit",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -13506,6 +15594,24 @@
         "vocabularyIds": [
           "vocab-d18ca13aa386"
         ]
+      },
+      {
+        "word": "mail",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "envoyé",
+        "vocabularyIds": [
+          "vocab-d4cd95d9b9a5"
+        ]
+      },
+      {
+        "word": "bu",
+        "vocabularyIds": [
+          "vocab-dcd3acd6b659"
+        ]
       }
     ]
   },
@@ -13519,6 +15625,24 @@
         "word": "téléphone",
         "vocabularyIds": [
           "vocab-24df87472770"
+        ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "mail",
+        "vocabularyIds": [
+          "vocab-046ed410f49b"
+        ]
+      },
+      {
+        "word": "Merci",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
         ]
       }
     ]
@@ -13534,6 +15658,24 @@
         "vocabularyIds": [
           "vocab-046ed410f49b"
         ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "tout seul",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "écrire",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
+        ]
       }
     ]
   },
@@ -13547,6 +15689,36 @@
         "word": "cuisiner",
         "vocabularyIds": [
           "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "partir",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "grand-père",
+        "vocabularyIds": [
+          "vocab-e49f0c143bbc"
+        ]
+      },
+      {
+        "word": "Demain",
+        "vocabularyIds": [
+          "vocab-bec9ce9d08c8"
+        ]
+      },
+      {
+        "word": "apprendrai",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -13562,6 +15734,36 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "Samedi",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "habite",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      },
+      {
+        "word": "rendre visite",
+        "vocabularyIds": [
+          "vocab-40179481fcf6"
+        ]
       }
     ]
   },
@@ -13575,6 +15777,18 @@
         "word": "arriver",
         "vocabularyIds": [
           "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "chez",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -13590,6 +15804,18 @@
         "vocabularyIds": [
           "vocab-dc7f5fc156cf"
         ]
+      },
+      {
+        "word": "gare",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "à l’arrêt",
+        "vocabularyIds": [
+          "vocab-bd365f430f35"
+        ]
       }
     ]
   },
@@ -13603,6 +15829,48 @@
         "word": "droite",
         "vocabularyIds": [
           "vocab-ed6bd4d73b76"
+        ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "va",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "gauche",
+        "vocabularyIds": [
+          "vocab-14be5202d5b3"
+        ]
+      },
+      {
+        "word": "près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -13618,6 +15886,24 @@
         "vocabularyIds": [
           "vocab-ed6bd4d73b76"
         ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "indiqué",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -13631,6 +15917,31 @@
         "word": "gauche",
         "vocabularyIds": [
           "vocab-14be5202d5b3"
+        ]
+      },
+      {
+        "word": "écouter",
+        "vocabularyIds": [
+          "vocab-be9551d57abc",
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "bien",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "monté",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
         ]
       }
     ]
@@ -13646,6 +15957,18 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "irait",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -13659,6 +15982,24 @@
         "word": "fenêtre",
         "vocabularyIds": [
           "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "dehors",
+        "vocabularyIds": [
+          "vocab-6109638dac53"
+        ]
+      },
+      {
+        "word": "regardais",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -13674,6 +16015,24 @@
         "vocabularyIds": [
           "vocab-47c1227c459b"
         ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "voyais",
+        "vocabularyIds": [
+          "vocab-e99feae5bc25"
+        ]
+      },
+      {
+        "word": "très bien",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
       }
     ]
   },
@@ -13687,6 +16046,36 @@
         "word": "train",
         "vocabularyIds": [
           "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "va",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "à côté",
+        "vocabularyIds": [
+          "vocab-1e9c76154fae"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -13702,6 +16091,30 @@
         "vocabularyIds": [
           "vocab-47c1227c459b"
         ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "va",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "répondu",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      },
+      {
+        "word": "Non",
+        "vocabularyIds": [
+          "vocab-5e97c99f1db9"
+        ]
       }
     ]
   },
@@ -13715,6 +16128,31 @@
         "word": "gare",
         "vocabularyIds": [
           "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "suivante",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "descendu",
+        "vocabularyIds": [
+          "vocab-2438f15019e7"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "téléphoné",
+        "vocabularyIds": [
+          "vocab-24df87472770",
+          "vocab-115e9c23e2b9"
         ]
       }
     ]
@@ -13730,6 +16168,24 @@
         "vocabularyIds": [
           "vocab-f19598f8742b"
         ]
+      },
+      {
+        "word": "mer",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ]
   },
@@ -13743,6 +16199,24 @@
         "word": "ami",
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "Pas de problème",
+        "vocabularyIds": [
+          "vocab-2d473f5bae43"
+        ]
+      },
+      {
+        "word": "déjeuner",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "préparé",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -13758,6 +16232,42 @@
         "vocabularyIds": [
           "vocab-39d2d353efa5"
         ]
+      },
+      {
+        "word": "prochain",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "temps",
+        "vocabularyIds": [
+          "vocab-f6a8c4a23b51"
+        ]
+      },
+      {
+        "word": "gare",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "acheté",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
       }
     ]
   },
@@ -13771,6 +16281,24 @@
         "word": "photo",
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "mer",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "belle",
+        "vocabularyIds": [
+          "vocab-58a738a344fe"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
         ]
       }
     ]
@@ -13786,6 +16314,36 @@
         "vocabularyIds": [
           "vocab-ddd9dca106e2"
         ]
+      },
+      {
+        "word": "suivant",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "train",
+        "vocabularyIds": [
+          "vocab-dc7f5fc156cf"
+        ]
+      },
+      {
+        "word": "monter",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "allait",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -13799,6 +16357,24 @@
         "word": "arrivé",
         "vocabularyIds": [
           "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "après-midi",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "chez",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -13814,6 +16390,36 @@
         "vocabularyIds": [
           "vocab-39d2d353efa5"
         ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "mer",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "aller",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -13827,6 +16433,30 @@
         "word": "ensemble",
         "vocabularyIds": [
           "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "prochaine fois",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "mer",
+        "vocabularyIds": [
+          "vocab-47c1227c459b"
+        ]
+      },
+      {
+        "word": "allons",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "répondu",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
         ]
       }
     ]
@@ -13842,6 +16472,13 @@
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
         ]
+      },
+      {
+        "word": "étudier",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
       }
     ]
   },
@@ -13855,6 +16492,25 @@
         "word": "friandises",
         "vocabularyIds": [
           "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "étudie",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "toujours",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
+      },
+      {
+        "word": "mange",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -13870,6 +16526,36 @@
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
         ]
+      },
+      {
+        "word": "Assis",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "s’assoit",
+        "vocabularyIds": [
+          "vocab-1920bee7857b"
+        ]
+      },
+      {
+        "word": "dis",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "tout de suite",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "notre",
+        "vocabularyIds": [
+          "vocab-c023efb2cd45"
+        ]
       }
     ]
   },
@@ -13883,6 +16569,12 @@
         "word": "Attends",
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "comprend",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
         ]
       }
     ]
@@ -13898,6 +16590,24 @@
         "vocabularyIds": [
           "vocab-cef4a2049ff3"
         ]
+      },
+      {
+        "word": "Aujourd’hui",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "apprendre",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -13911,6 +16621,18 @@
         "word": "mère",
         "vocabularyIds": [
           "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "apprendre",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -13926,6 +16648,24 @@
         "vocabularyIds": [
           "vocab-d26eb9131afb"
         ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "Montre",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "apprends",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -13939,6 +16679,24 @@
         "word": "nourriture",
         "vocabularyIds": [
           "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "cuisine",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
+        ]
+      },
+      {
+        "word": "boîte",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
         ]
       }
     ]
@@ -13954,6 +16712,30 @@
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
         ]
+      },
+      {
+        "word": "nourriture",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "tenant",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "placé",
+        "vocabularyIds": [
+          "vocab-17e3177c62d5"
+        ]
       }
     ]
   },
@@ -13967,6 +16749,30 @@
         "word": "nourriture",
         "vocabularyIds": [
           "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "très",
+        "vocabularyIds": [
+          "vocab-ffc41bd9a841"
+        ]
+      },
+      {
+        "word": "content",
+        "vocabularyIds": [
+          "vocab-9cc2d4a9bbe1"
         ]
       }
     ]
@@ -13982,6 +16788,30 @@
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
         ]
+      },
+      {
+        "word": "attendu",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "petit moment",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
       }
     ]
   },
@@ -13996,6 +16826,12 @@
         "vocabularyIds": [
           "vocab-4cd1238bcb91"
         ]
+      },
+      {
+        "word": "nourriture",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
       }
     ]
   },
@@ -14009,6 +16845,36 @@
         "word": "même",
         "vocabularyIds": [
           "vocab-9ff4f40a3428"
+        ]
+      },
+      {
+        "word": "Ensuite",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "nourriture",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "tenir",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "mot",
+        "vocabularyIds": [
+          "vocab-cef4a2049ff3"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -14038,6 +16904,30 @@
         "vocabularyIds": [
           "vocab-2d479962e6d5"
         ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "attendre",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "directement",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -14051,6 +16941,24 @@
         "word": "importante",
         "vocabularyIds": [
           "vocab-aad97415a910"
+        ]
+      },
+      {
+        "word": "japonais",
+        "vocabularyIds": [
+          "vocab-e6870aa0d14e"
+        ]
+      },
+      {
+        "word": "nourriture",
+        "vocabularyIds": [
+          "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
         ]
       }
     ]
@@ -14066,6 +16974,18 @@
         "vocabularyIds": [
           "vocab-ec4fa4315542"
         ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "étudier",
+        "vocabularyIds": [
+          "vocab-15863d9e899d"
+        ]
       }
     ]
   },
@@ -14079,6 +16999,25 @@
         "word": "nourriture",
         "vocabularyIds": [
           "vocab-d26eb9131afb"
+        ]
+      },
+      {
+        "word": "étudies",
+        "vocabularyIds": [
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "chien",
+        "vocabularyIds": [
+          "vocab-4cd1238bcb91"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -14094,6 +17033,12 @@
         "vocabularyIds": [
           "vocab-9ff4f40a3428"
         ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-7fa86c660a00"
+        ]
       }
     ]
   },
@@ -14107,6 +17052,18 @@
         "word": "friandise",
         "vocabularyIds": [
           "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "dire",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "mangé",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -14122,6 +17079,42 @@
         "vocabularyIds": [
           "vocab-d2b59fda6f1a"
         ]
+      },
+      {
+        "word": "Samedi",
+        "vocabularyIds": [
+          "vocab-440290628fd6"
+        ]
+      },
+      {
+        "word": "sœur aînée",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "aider",
+        "vocabularyIds": [
+          "vocab-19dc754d2746"
+        ]
+      },
+      {
+        "word": "nouvelle",
+        "vocabularyIds": [
+          "vocab-288a95a40d95"
+        ]
+      },
+      {
+        "word": "maison",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -14135,6 +17128,32 @@
         "word": "affaires",
         "vocabularyIds": [
           "vocab-567f42b89301"
+        ]
+      },
+      {
+        "word": "pièce",
+        "vocabularyIds": [
+          "vocab-23523bbf8d9c"
+        ]
+      },
+      {
+        "word": "toutes",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "ranger",
+        "vocabularyIds": [
+          "vocab-60057b2d177c"
+        ]
+      },
+      {
+        "word": "quinze heures",
+        "vocabularyIds": [
+          "vocab-3e1bdafed48a",
+          "vocab-1bedf722c04a",
+          "vocab-e267b19a680f"
         ]
       }
     ]
@@ -14150,6 +17169,49 @@
         "vocabularyIds": [
           "vocab-19250758e8ef"
         ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "cuisine",
+        "vocabularyIds": [
+          "vocab-2d479962e6d5"
+        ]
+      },
+      {
+        "word": "nettoyait",
+        "vocabularyIds": [
+          "vocab-21537eeda1e7",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "cartons",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "livres",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "sorti",
+        "vocabularyIds": [
+          "vocab-a001b24baf12"
+        ]
+      },
+      {
+        "word": "rangés",
+        "vocabularyIds": [
+          "vocab-6377c107ca68"
+        ]
       }
     ]
   },
@@ -14163,6 +17225,25 @@
         "word": "jeter",
         "vocabularyIds": [
           "vocab-d4dc972ab510"
+        ]
+      },
+      {
+        "word": "enfance",
+        "vocabularyIds": [
+          "vocab-5fd1d3759699",
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "collectionne",
+        "vocabularyIds": [
+          "vocab-26f8d7da9641"
+        ]
+      },
+      {
+        "word": "livres",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
         ]
       }
     ]
@@ -14178,6 +17259,42 @@
         "vocabularyIds": [
           "vocab-463ea6ce108e"
         ]
+      },
+      {
+        "word": "livres",
+        "vocabularyIds": [
+          "vocab-0ac038632611"
+        ]
+      },
+      {
+        "word": "cartons",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "carton",
+        "vocabularyIds": [
+          "vocab-28102c121d50"
+        ]
+      },
+      {
+        "word": "lourds",
+        "vocabularyIds": [
+          "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "rouge",
+        "vocabularyIds": [
+          "vocab-a595b5ca5679"
+        ]
+      },
+      {
+        "word": "très",
+        "vocabularyIds": [
+          "vocab-ffc41bd9a841"
+        ]
       }
     ]
   },
@@ -14191,6 +17308,30 @@
         "word": "papiers",
         "vocabularyIds": [
           "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "ouvert",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "vieux",
+        "vocabularyIds": [
+          "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "beaucoup",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
+        ]
+      },
+      {
+        "word": "à l’intérieur",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
         ]
       }
     ]
@@ -14206,6 +17347,36 @@
         "vocabularyIds": [
           "vocab-28102c121d50"
         ]
+      },
+      {
+        "word": "jeter",
+        "vocabularyIds": [
+          "vocab-d4dc972ab510"
+        ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-b35b57d1d2b3"
+        ]
+      },
+      {
+        "word": "Attends",
+        "vocabularyIds": [
+          "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -14220,6 +17391,30 @@
         "vocabularyIds": [
           "vocab-162459c6ef3e"
         ]
+      },
+      {
+        "word": "intérieur",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "bien",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "regarder",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "encore une fois",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -14232,7 +17427,38 @@
       {
         "word": "dessin",
         "vocabularyIds": [
-          "vocab-1ec067551dd4"
+          "vocab-1ec067551dd4",
+          "vocab-40e15207ddda"
+        ]
+      },
+      {
+        "word": "feuilles",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "de près",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "regardant",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "enfant",
+        "vocabularyIds": [
+          "vocab-5fd1d3759699"
+        ]
+      },
+      {
+        "word": "maison",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
         ]
       }
     ]
@@ -14248,6 +17474,24 @@
         "vocabularyIds": [
           "vocab-d34997e828cb"
         ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "Sous",
+        "vocabularyIds": [
+          "vocab-520308b3c3b4"
+        ]
+      },
+      {
+        "word": "Merci",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
+        ]
       }
     ]
   },
@@ -14260,7 +17504,32 @@
       {
         "word": "tiens",
         "vocabularyIds": [
-          "vocab-b98c225a97fd"
+          "vocab-b98c225a97fd",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "mal fait",
+        "vocabularyIds": [
+          "vocab-8aeedc2d7a47"
+        ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "Pourquoi",
+        "vocabularyIds": [
+          "vocab-8684d9811d46"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -14276,6 +17545,18 @@
         "vocabularyIds": [
           "vocab-40e15207ddda"
         ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "souri",
+        "vocabularyIds": [
+          "vocab-4f4fa5bb1705"
+        ]
       }
     ]
   },
@@ -14289,6 +17570,24 @@
         "word": "anniversaire",
         "vocabularyIds": [
           "vocab-5841d3db2c97"
+        ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "offert",
+        "vocabularyIds": [
+          "vocab-eee8b9c95721"
+        ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
         ]
       }
     ]
@@ -14304,6 +17603,36 @@
         "vocabularyIds": [
           "vocab-0ec838cc07ea"
         ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "très bien",
+        "vocabularyIds": [
+          "vocab-f87e559add33"
+        ]
+      },
+      {
+        "word": "beaucoup",
+        "vocabularyIds": [
+          "vocab-255c097781c5"
+        ]
+      },
+      {
+        "word": "souvenait",
+        "vocabularyIds": [
+          "vocab-0ec838cc07ea"
+        ]
+      },
+      {
+        "word": "époque",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
       }
     ]
   },
@@ -14317,6 +17646,24 @@
         "word": "dessin",
         "vocabularyIds": [
           "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "déménage",
+        "vocabularyIds": [
+          "vocab-d2b59fda6f1a"
+        ]
+      },
+      {
+        "word": "emporter",
+        "vocabularyIds": [
+          "vocab-516ad1128c71"
+        ]
+      },
+      {
+        "word": "Elle",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
         ]
       }
     ]
@@ -14332,6 +17679,24 @@
         "vocabularyIds": [
           "vocab-f5635cfb88b4"
         ]
+      },
+      {
+        "word": "dire",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -14345,6 +17710,18 @@
         "word": "précieux",
         "vocabularyIds": [
           "vocab-b98c225a97fd"
+        ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "jeté",
+        "vocabularyIds": [
+          "vocab-d4dc972ab510"
         ]
       }
     ]
@@ -14360,6 +17737,36 @@
         "vocabularyIds": [
           "vocab-40e15207ddda"
         ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "prochaine fois",
+        "vocabularyIds": [
+          "vocab-5178598c5709"
+        ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9"
+        ]
+      },
+      {
+        "word": "mieux",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-a905e5f18cff"
+        ]
       }
     ]
   },
@@ -14374,6 +17781,24 @@
         "vocabularyIds": [
           "vocab-0cbee2d10284"
         ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "posé",
+        "vocabularyIds": [
+          "vocab-db6357cc3ab6"
+        ]
       }
     ]
   },
@@ -14387,6 +17812,30 @@
         "word": "heureux",
         "vocabularyIds": [
           "vocab-58974357459a"
+        ]
+      },
+      {
+        "word": "terminé",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "sœur",
+        "vocabularyIds": [
+          "vocab-e3507900ad06"
+        ]
+      },
+      {
+        "word": "dessin",
+        "vocabularyIds": [
+          "vocab-1ec067551dd4"
+        ]
+      },
+      {
+        "word": "regardait",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -14416,6 +17865,18 @@
         "vocabularyIds": [
           "vocab-2dba63ed9209"
         ]
+      },
+      {
+        "word": "aimais",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
+      },
+      {
+        "word": "Non",
+        "vocabularyIds": [
+          "vocab-5e97c99f1db9"
+        ]
       }
     ]
   },
@@ -14429,6 +17890,18 @@
         "word": "jeu",
         "vocabularyIds": [
           "vocab-d0d5c0952530"
+        ]
+      },
+      {
+        "word": "sombre",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "effrayant",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
         ]
       }
     ]
@@ -14444,6 +17917,12 @@
         "vocabularyIds": [
           "vocab-873a33bd6c13"
         ]
+      },
+      {
+        "word": "mourais",
+        "vocabularyIds": [
+          "vocab-dd5d31dbf7c9"
+        ]
       }
     ]
   },
@@ -14456,6 +17935,7 @@
       {
         "word": "rejoué",
         "vocabularyIds": [
+          "vocab-58a04652246f",
           "vocab-a72e26bc8cb2"
         ]
       }
@@ -14468,9 +17948,15 @@
     "translation": "Parce que mon grand frère m’a appris à jouer.",
     "promptVocabularyHints": [
       {
-        "word": "frère",
+        "word": "grand frère",
         "vocabularyIds": [
           "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "appris",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
         ]
       }
     ]
@@ -14486,6 +17972,30 @@
         "vocabularyIds": [
           "vocab-97526e11c703"
         ]
+      },
+      {
+        "word": "grand frère",
+        "vocabularyIds": [
+          "vocab-cda9169e9fa2"
+        ]
+      },
+      {
+        "word": "bien",
+        "vocabularyIds": [
+          "vocab-ac0d84b30392"
+        ]
+      },
+      {
+        "word": "Regarde",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -14499,6 +18009,24 @@
         "word": "lentement",
         "vocabularyIds": [
           "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "marché",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "pont",
+        "vocabularyIds": [
+          "vocab-873a33bd6c13"
+        ]
+      },
+      {
+        "word": "traverser",
+        "vocabularyIds": [
+          "vocab-9aa7d5bc2d8f"
         ]
       }
     ]
@@ -14528,6 +18056,18 @@
         "vocabularyIds": [
           "vocab-b4a022a9e7a6"
         ]
+      },
+      {
+        "word": "ne connais pas",
+        "vocabularyIds": [
+          "vocab-531b240786ce"
+        ]
+      },
+      {
+        "word": "marcher",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -14542,6 +18082,12 @@
         "vocabularyIds": [
           "vocab-83b219893eca"
         ]
+      },
+      {
+        "word": "écouter",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
       }
     ]
   },
@@ -14555,6 +18101,18 @@
         "word": "amusant",
         "vocabularyIds": [
           "vocab-9cc2d4a9bbe1"
+        ]
+      },
+      {
+        "word": "avant",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
+        ]
+      },
+      {
+        "word": "meilleur",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
         ]
       }
     ]
@@ -14584,6 +18142,18 @@
         "vocabularyIds": [
           "vocab-bb85f028d944"
         ]
+      },
+      {
+        "word": "joué",
+        "vocabularyIds": [
+          "vocab-58a04652246f"
+        ]
+      },
+      {
+        "word": "Oui",
+        "vocabularyIds": [
+          "vocab-6bbf1546d4d7"
+        ]
       }
     ]
   },
@@ -14597,6 +18167,18 @@
         "word": "difficiles",
         "vocabularyIds": [
           "vocab-6ed0b6d4c374"
+        ]
+      },
+      {
+        "word": "jeux",
+        "vocabularyIds": [
+          "vocab-d0d5c0952530"
+        ]
+      },
+      {
+        "word": "amusants",
+        "vocabularyIds": [
+          "vocab-9825648af79e"
         ]
       }
     ]
@@ -14626,6 +18208,24 @@
         "vocabularyIds": [
           "vocab-ad7167347a2a"
         ]
+      },
+      {
+        "word": "première fois",
+        "vocabularyIds": [
+          "vocab-575d784f0748"
+        ]
+      },
+      {
+        "word": "jouent",
+        "vocabularyIds": [
+          "vocab-58a04652246f"
+        ]
+      },
+      {
+        "word": "dire",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -14639,6 +18239,18 @@
         "word": "pause",
         "vocabularyIds": [
           "vocab-acc3dd26ba1e"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "petite",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
         ]
       }
     ]
@@ -14654,6 +18266,12 @@
         "vocabularyIds": [
           "vocab-2dba63ed9209"
         ]
+      },
+      {
+        "word": "doué",
+        "vocabularyIds": [
+          "vocab-f78f531c55a5"
+        ]
       }
     ]
   },
@@ -14667,6 +18285,18 @@
         "word": "mourez",
         "vocabularyIds": [
           "vocab-dd5d31dbf7c9"
+        ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "essayez",
+        "vocabularyIds": [
+          "vocab-922ff9e0323a"
         ]
       }
     ]
@@ -14682,6 +18312,30 @@
         "vocabularyIds": [
           "vocab-18597113ac94"
         ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "voyage",
+        "vocabularyIds": [
+          "vocab-2e3ba98d2367"
+        ]
+      },
+      {
+        "word": "parti",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -14695,6 +18349,12 @@
         "word": "temples",
         "vocabularyIds": [
           "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "visiter",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -14710,6 +18370,42 @@
         "vocabularyIds": [
           "vocab-b4dca49d44f1"
         ]
+      },
+      {
+        "word": "matin",
+        "vocabularyIds": [
+          "vocab-40ae6dddb10a"
+        ]
+      },
+      {
+        "word": "tôt",
+        "vocabularyIds": [
+          "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "pris",
+        "vocabularyIds": [
+          "vocab-9e0eeba39759"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "gare",
+        "vocabularyIds": [
+          "vocab-d29031265cf4"
+        ]
+      },
+      {
+        "word": "descendus",
+        "vocabularyIds": [
+          "vocab-2438f15019e7"
+        ]
       }
     ]
   },
@@ -14723,6 +18419,24 @@
         "word": "carte",
         "vocabularyIds": [
           "vocab-3c687e40b035"
+        ]
+      },
+      {
+        "word": "visiter",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "endroits",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "beaucoup",
+        "vocabularyIds": [
+          "vocab-106fdb214a72"
         ]
       }
     ]
@@ -14738,6 +18452,30 @@
         "vocabularyIds": [
           "vocab-826a124ad930"
         ]
+      },
+      {
+        "word": "matin",
+        "vocabularyIds": [
+          "vocab-40ae6dddb10a"
+        ]
+      },
+      {
+        "word": "vieux",
+        "vocabularyIds": [
+          "vocab-e5fd15d61360"
+        ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "allés",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -14751,6 +18489,25 @@
         "word": "jardin",
         "vocabularyIds": [
           "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "fleurs de cerisier",
+        "vocabularyIds": [
+          "vocab-0a69b16000c7",
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "vu",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
         ]
       }
     ]
@@ -14766,6 +18523,24 @@
         "vocabularyIds": [
           "vocab-3c687e40b035"
         ]
+      },
+      {
+        "word": "vite",
+        "vocabularyIds": [
+          "vocab-86f4d5b7a565"
+        ]
+      },
+      {
+        "word": "à nouveau",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -14779,6 +18554,18 @@
         "word": "suivant",
         "vocabularyIds": [
           "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "aller",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -14794,6 +18581,24 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "petite",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "pause",
+        "vocabularyIds": [
+          "vocab-acc3dd26ba1e"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -14807,6 +18612,30 @@
         "word": "matcha",
         "vocabularyIds": [
           "vocab-6132962d1ace"
+        ]
+      },
+      {
+        "word": "temple",
+        "vocabularyIds": [
+          "vocab-9baf2fabdc97"
+        ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "pâtisseries",
+        "vocabularyIds": [
+          "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "commandé",
+        "vocabularyIds": [
+          "vocab-a905e5f18cff"
         ]
       }
     ]
@@ -14822,6 +18651,30 @@
         "vocabularyIds": [
           "vocab-1b1b5806b28b"
         ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "journée",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "parlé",
+        "vocabularyIds": [
+          "vocab-0b969a8c0944"
+        ]
       }
     ]
   },
@@ -14835,6 +18688,36 @@
         "word": "carte",
         "vocabularyIds": [
           "vocab-3c687e40b035"
+        ]
+      },
+      {
+        "word": "montré",
+        "vocabularyIds": [
+          "vocab-859aec8573b3"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "Tout",
+        "vocabularyIds": [
+          "vocab-e7e8233245a9"
+        ]
+      },
+      {
+        "word": "aujourd’hui",
+        "vocabularyIds": [
+          "vocab-6b9362de88a7"
+        ]
+      },
+      {
+        "word": "demandé",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
         ]
       }
     ]
@@ -14850,6 +18733,30 @@
         "vocabularyIds": [
           "vocab-82dcbecaf875"
         ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "personne",
+        "vocabularyIds": [
+          "vocab-ad7167347a2a"
+        ]
+      },
+      {
+        "word": "chemin",
+        "vocabularyIds": [
+          "vocab-b4a022a9e7a6"
+        ]
+      },
+      {
+        "word": "indiqué",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
       }
     ]
   },
@@ -14863,6 +18770,30 @@
         "word": "tranquillement",
         "vocabularyIds": [
           "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "là-bas",
+        "vocabularyIds": [
+          "vocab-5b274f581a57"
+        ]
+      },
+      {
+        "word": "se promener",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "agréable",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -14878,6 +18809,24 @@
         "vocabularyIds": [
           "vocab-82dcbecaf875"
         ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "quitté",
+        "vocabularyIds": [
+          "vocab-b2a9df4d0301"
+        ]
+      },
+      {
+        "word": "marché",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
       }
     ]
   },
@@ -14891,6 +18840,36 @@
         "word": "photos",
         "vocabularyIds": [
           "vocab-d5901ecbf5fb"
+        ]
+      },
+      {
+        "word": "rivière",
+        "vocabularyIds": [
+          "vocab-82dcbecaf875"
+        ]
+      },
+      {
+        "word": "Au bord",
+        "vocabularyIds": [
+          "vocab-08a53edb01c1"
+        ]
+      },
+      {
+        "word": "fleurs",
+        "vocabularyIds": [
+          "vocab-fa6a4c8f27b4"
+        ]
+      },
+      {
+        "word": "regardé",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
+      },
+      {
+        "word": "pris",
+        "vocabularyIds": [
+          "vocab-897d3a642135"
         ]
       }
     ]
@@ -14906,6 +18885,18 @@
         "vocabularyIds": [
           "vocab-9baf2fabdc97"
         ]
+      },
+      {
+        "word": "jour",
+        "vocabularyIds": [
+          "vocab-f3881ce313e7"
+        ]
+      },
+      {
+        "word": "visité",
+        "vocabularyIds": [
+          "vocab-385cc0d9ee98"
+        ]
       }
     ]
   },
@@ -14919,6 +18910,30 @@
         "word": "ville",
         "vocabularyIds": [
           "vocab-09d74d630a45"
+        ]
+      },
+      {
+        "word": "prenant le temps",
+        "vocabularyIds": [
+          "vocab-0609e7997541"
+        ]
+      },
+      {
+        "word": "marcher",
+        "vocabularyIds": [
+          "vocab-a76603aae6e4"
+        ]
+      },
+      {
+        "word": "Kyoto",
+        "vocabularyIds": [
+          "vocab-62153df2c4e3"
+        ]
+      },
+      {
+        "word": "aimer",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
         ]
       }
     ]
@@ -14934,6 +18949,20 @@
         "vocabularyIds": [
           "vocab-d9898f8a95b6"
         ]
+      },
+      {
+        "word": "Revenons à Kyoto",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89",
+          "vocab-62153df2c4e3",
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
       }
     ]
   },
@@ -14947,6 +18976,36 @@
         "word": "mère",
         "vocabularyIds": [
           "vocab-7fa86c660a00"
+        ]
+      },
+      {
+        "word": "prochaine fois",
+        "vocabularyIds": [
+          "vocab-c97677d187f5"
+        ]
+      },
+      {
+        "word": "boutique",
+        "vocabularyIds": [
+          "vocab-e70f9243d4c7"
+        ]
+      },
+      {
+        "word": "pâtisseries",
+        "vocabularyIds": [
+          "vocab-3841b646739f"
+        ]
+      },
+      {
+        "word": "acheter",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "rapporter",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
         ]
       }
     ]
@@ -14962,6 +19021,30 @@
         "vocabularyIds": [
           "vocab-b733006acec6"
         ]
+      },
+      {
+        "word": "amis",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "fête",
+        "vocabularyIds": [
+          "vocab-37388d6a51a3"
+        ]
+      },
+      {
+        "word": "faire",
+        "vocabularyIds": [
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "chez moi",
+        "vocabularyIds": [
+          "vocab-c023efb2cd45"
+        ]
       }
     ]
   },
@@ -14975,6 +19058,30 @@
         "word": "poulet",
         "vocabularyIds": [
           "vocab-50bc45f0097a"
+        ]
+      },
+      {
+        "word": "tout le monde",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "goûter",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "curry",
+        "vocabularyIds": [
+          "vocab-323e543ce9f9"
+        ]
+      },
+      {
+        "word": "préparer",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
         ]
       }
     ]
@@ -14990,6 +19097,37 @@
         "vocabularyIds": [
           "vocab-5ee635ff604e"
         ]
+      },
+      {
+        "word": "choses",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "manger",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "amis",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "le moins épicé possible",
+        "vocabularyIds": [
+          "vocab-4aca05a29ab9",
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "beaucoup",
+        "vocabularyIds": [
+          "vocab-255c097781c5"
+        ]
       }
     ]
   },
@@ -15003,6 +19141,36 @@
         "word": "courses",
         "vocabularyIds": [
           "vocab-723d3f75fc14"
+        ]
+      },
+      {
+        "word": "aller",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "besoin",
+        "vocabularyIds": [
+          "vocab-884e78e7d501"
+        ]
+      },
+      {
+        "word": "ce dont",
+        "vocabularyIds": [
+          "vocab-012e69e925d7"
+        ]
+      },
+      {
+        "word": "feuille",
+        "vocabularyIds": [
+          "vocab-d060cd928492"
+        ]
+      },
+      {
+        "word": "noté",
+        "vocabularyIds": [
+          "vocab-d34997e828cb"
         ]
       }
     ]
@@ -15018,6 +19186,30 @@
         "vocabularyIds": [
           "vocab-280c303db8c8"
         ]
+      },
+      {
+        "word": "déjeuner",
+        "vocabularyIds": [
+          "vocab-91b2f0a8bfc1"
+        ]
+      },
+      {
+        "word": "du quartier",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "courses",
+        "vocabularyIds": [
+          "vocab-723d3f75fc14"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
       }
     ]
   },
@@ -15031,6 +19223,42 @@
         "word": "riz",
         "vocabularyIds": [
           "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "légumes",
+        "vocabularyIds": [
+          "vocab-88763af54360"
+        ]
+      },
+      {
+        "word": "poulet",
+        "vocabularyIds": [
+          "vocab-50bc45f0097a"
+        ]
+      },
+      {
+        "word": "lait",
+        "vocabularyIds": [
+          "vocab-e90f788a51b5"
+        ]
+      },
+      {
+        "word": "choisi",
+        "vocabularyIds": [
+          "vocab-cbc44d67ceca"
+        ]
+      },
+      {
+        "word": "rayon",
+        "vocabularyIds": [
+          "vocab-7b5e58c274e7"
+        ]
+      },
+      {
+        "word": "allé",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
         ]
       }
     ]
@@ -15046,6 +19274,30 @@
         "vocabularyIds": [
           "vocab-cdc7fbcaab99"
         ]
+      },
+      {
+        "word": "maison",
+        "vocabularyIds": [
+          "vocab-8af58778f14e"
+        ]
+      },
+      {
+        "word": "riz",
+        "vocabularyIds": [
+          "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "rester",
+        "vocabularyIds": [
+          "vocab-de6d33bc1dab"
+        ]
+      },
+      {
+        "word": "tout le monde",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
       }
     ]
   },
@@ -15059,6 +19311,36 @@
         "word": "lourdes",
         "vocabularyIds": [
           "vocab-beff4a4d6b56"
+        ]
+      },
+      {
+        "word": "riz",
+        "vocabularyIds": [
+          "vocab-0958f7553d9f"
+        ]
+      },
+      {
+        "word": "acheté",
+        "vocabularyIds": [
+          "vocab-1b65a0cb82d2"
+        ]
+      },
+      {
+        "word": "courses",
+        "vocabularyIds": [
+          "vocab-567f42b89301"
+        ]
+      },
+      {
+        "word": "prévu",
+        "vocabularyIds": [
+          "vocab-c64ca071011e"
+        ]
+      },
+      {
+        "word": "se sont retrouvées",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
         ]
       }
     ]
@@ -15074,6 +19356,43 @@
         "vocabularyIds": [
           "vocab-19dc754d2746"
         ]
+      },
+      {
+        "word": "rentré",
+        "vocabularyIds": [
+          "vocab-8af58778f14e",
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "tôt",
+        "vocabularyIds": [
+          "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "viens",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "téléphoné",
+        "vocabularyIds": [
+          "vocab-24df87472770"
+        ]
       }
     ]
   },
@@ -15087,6 +19406,36 @@
         "word": "légumes",
         "vocabularyIds": [
           "vocab-88763af54360"
+        ]
+      },
+      {
+        "word": "cuisiner",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "commencer",
+        "vocabularyIds": [
+          "vocab-79261a065ba5"
+        ]
+      },
+      {
+        "word": "viande",
+        "vocabularyIds": [
+          "vocab-b639fedc63ec"
+        ]
+      },
+      {
+        "word": "petits",
+        "vocabularyIds": [
+          "vocab-769a80524957"
+        ]
+      },
+      {
+        "word": "découpé",
+        "vocabularyIds": [
+          "vocab-1ee90bf5d13a"
         ]
       }
     ]
@@ -15102,6 +19451,24 @@
         "vocabularyIds": [
           "vocab-323e543ce9f9"
         ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "arrivé",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
+      },
+      {
+        "word": "préparer",
+        "vocabularyIds": [
+          "vocab-a4ccf0b7bace"
+        ]
       }
     ]
   },
@@ -15115,6 +19482,36 @@
         "word": "verres",
         "vocabularyIds": [
           "vocab-317fd78ce0fc"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "disposait",
+        "vocabularyIds": [
+          "vocab-6377c107ca68"
+        ]
+      },
+      {
+        "word": "curry",
+        "vocabularyIds": [
+          "vocab-323e543ce9f9"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "goûté",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
         ]
       }
     ]
@@ -15130,6 +19527,24 @@
         "vocabularyIds": [
           "vocab-40977d83691d"
         ]
+      },
+      {
+        "word": "relever",
+        "vocabularyIds": [
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "épicé",
+        "vocabularyIds": [
+          "vocab-5ee635ff604e"
+        ]
+      },
+      {
+        "word": "prévu",
+        "vocabularyIds": [
+          "vocab-c64ca071011e"
+        ]
       }
     ]
   },
@@ -15143,6 +19558,36 @@
         "word": "lait",
         "vocabularyIds": [
           "vocab-e90f788a51b5"
+        ]
+      },
+      {
+        "word": "ne savais pas quoi faire",
+        "vocabularyIds": [
+          "vocab-b82779a220f4"
+        ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "ajouter",
+        "vocabularyIds": [
+          "vocab-5bf183e71692"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
         ]
       }
     ]
@@ -15158,6 +19603,24 @@
         "vocabularyIds": [
           "vocab-5bf183e71692"
         ]
+      },
+      {
+        "word": "lait",
+        "vocabularyIds": [
+          "vocab-e90f788a51b5"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "manger",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
       }
     ]
   },
@@ -15172,6 +19635,12 @@
         "vocabularyIds": [
           "vocab-19dc754d2746"
         ]
+      },
+      {
+        "word": "ami",
+        "vocabularyIds": [
+          "vocab-d9898f8a95b6"
+        ]
       }
     ]
   },
@@ -15185,6 +19654,24 @@
         "word": "table",
         "vocabularyIds": [
           "vocab-f1af08d4c51c"
+        ]
+      },
+      {
+        "word": "repas",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "prêt",
+        "vocabularyIds": [
+          "vocab-6393ca7aefde"
+        ]
+      },
+      {
+        "word": "mise",
+        "vocabularyIds": [
+          "vocab-ae4dcbc971a5"
         ]
       }
     ]
@@ -15238,6 +19725,30 @@
         "vocabularyIds": [
           "vocab-e05017b24480"
         ]
+      },
+      {
+        "word": "bon",
+        "vocabularyIds": [
+          "vocab-ef4cce00951f"
+        ]
+      },
+      {
+        "word": "peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "manger",
+        "vocabularyIds": [
+          "vocab-ec4fa4315542"
+        ]
+      },
+      {
+        "word": "plus",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
       }
     ]
   },
@@ -15251,6 +19762,30 @@
         "word": "Attendre",
         "vocabularyIds": [
           "vocab-6f30c5c5938f"
+        ]
+      },
+      {
+        "word": "cuisiner",
+        "vocabularyIds": [
+          "vocab-6ab8f730431c"
+        ]
+      },
+      {
+        "word": "tout le monde",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "arrive",
+        "vocabularyIds": [
+          "vocab-bc01756b4d89"
+        ]
+      },
+      {
+        "word": "difficile",
+        "vocabularyIds": [
+          "vocab-6ed0b6d4c374"
         ]
       }
     ]
@@ -15283,6 +19818,12 @@
         "word": "avance",
         "vocabularyIds": [
           "vocab-72460e05df01"
+        ]
+      },
+      {
+        "word": "un peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
         ]
       }
     ]
@@ -15378,7 +19919,8 @@
       {
         "word": "réserver",
         "vocabularyIds": [
-          "vocab-b7d9c4f1e563"
+          "vocab-b7d9c4f1e563",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -15411,6 +19953,12 @@
         "word": "fièvre",
         "vocabularyIds": [
           "vocab-5737cdeed6f7"
+        ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
         ]
       }
     ]
@@ -15462,7 +20010,8 @@
       {
         "word": "départ",
         "vocabularyIds": [
-          "vocab-208c75c5154e"
+          "vocab-208c75c5154e",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -15474,7 +20023,8 @@
       {
         "word": "vérifierai",
         "vocabularyIds": [
-          "vocab-00267c54cf8b"
+          "vocab-00267c54cf8b",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
@@ -15526,7 +20076,8 @@
       {
         "word": "gants",
         "vocabularyIds": [
-          "vocab-20fc26e20fc1"
+          "vocab-20fc26e20fc1",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -15614,7 +20165,14 @@
       {
         "word": "étudie",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
+        ]
+      },
+      {
+        "word": "actuellement",
+        "vocabularyIds": [
+          "vocab-89beba69de5a"
         ]
       }
     ]
@@ -15724,6 +20282,12 @@
         "vocabularyIds": [
           "vocab-e6870aa0d14e"
         ]
+      },
+      {
+        "word": "avant",
+        "vocabularyIds": [
+          "vocab-07f353ef981c"
+        ]
       }
     ]
   },
@@ -15748,13 +20312,20 @@
       {
         "word": "entraîner",
         "vocabularyIds": [
-          "vocab-0a5beae1698c"
+          "vocab-0a5beae1698c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
         "word": "pensé",
         "vocabularyIds": [
           "vocab-c64ca071011e"
+        ]
+      },
+      {
+        "word": "davantage",
+        "vocabularyIds": [
+          "vocab-b87d435fd7f9"
         ]
       }
     ]
@@ -15870,6 +20441,12 @@
         "vocabularyIds": [
           "vocab-46d460451e75"
         ]
+      },
+      {
+        "word": "toujours",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
       }
     ]
   },
@@ -15984,7 +20561,8 @@
       {
         "word": "convient",
         "vocabularyIds": [
-          "vocab-7b97771af3dc"
+          "vocab-7b97771af3dc",
+          "vocab-ab645ed42d67"
         ]
       },
       {
@@ -16300,9 +20878,10 @@
         ]
       },
       {
-        "word": "haute",
+        "word": "plus haute",
         "vocabularyIds": [
-          "vocab-775979a197ea"
+          "vocab-775979a197ea",
+          "vocab-b87d435fd7f9"
         ]
       }
     ]
@@ -16967,6 +21546,12 @@
         "vocabularyIds": [
           "vocab-82a114897d9c"
         ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
       }
     ]
   },
@@ -17023,7 +21608,8 @@
       {
         "word": "se marie",
         "vocabularyIds": [
-          "vocab-98d11b98626d"
+          "vocab-98d11b98626d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -17304,7 +21890,8 @@
       {
         "word": "cuisine",
         "vocabularyIds": [
-          "vocab-6ab8f730431c"
+          "vocab-6ab8f730431c",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -17648,7 +22235,8 @@
       {
         "word": "football",
         "vocabularyIds": [
-          "vocab-8c8a56e8dd8d"
+          "vocab-8c8a56e8dd8d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -18680,7 +23268,8 @@
       {
         "word": "absent",
         "vocabularyIds": [
-          "vocab-80497d75f04b"
+          "vocab-80497d75f04b",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -18771,7 +23360,8 @@
       {
         "word": "parle",
         "vocabularyIds": [
-          "vocab-be9551d57abc"
+          "vocab-be9551d57abc",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -19999,7 +24589,8 @@
       {
         "word": "étudié",
         "vocabularyIds": [
-          "vocab-15863d9e899d"
+          "vocab-15863d9e899d",
+          "vocab-dfb6d8ba613b"
         ]
       },
       {
@@ -20154,6 +24745,12 @@
         "vocabularyIds": [
           "vocab-385cc0d9ee98"
         ]
+      },
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
       }
     ]
   },
@@ -20216,7 +24813,8 @@
       {
         "word": "promène",
         "vocabularyIds": [
-          "vocab-739ad06f157c"
+          "vocab-739ad06f157c",
+          "vocab-dfb6d8ba613b"
         ]
       }
     ]
