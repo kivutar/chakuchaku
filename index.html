@@ -320,6 +320,17 @@
         ><span data-i18n="menu.about">About</span> <span aria-hidden="true">↗</span></a>
       </div>
     </div>
+    <div id="ai-grammar-loader" class="ai-grammar-loader" data-user-language hidden>
+      <div class="ai-grammar-wordmark" aria-hidden="true"></div>
+      <p id="ai-grammar-progress" role="status" tabindex="-1"></p>
+      <button id="ai-grammar-stop" class="dialog-close-button" type="button"
+        aria-label="Cancel" data-i18n-aria-label="aiGrammar.cancel" data-i18n-title="aiGrammar.cancel">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
     <dialog id="ai-grammar-dialog" class="app-dialog ai-grammar-dialog"
       data-user-language aria-labelledby="ai-grammar-title" aria-describedby="ai-grammar-status">
       <h2 id="ai-grammar-title" data-i18n="aiGrammar.title">AI sentences</h2>

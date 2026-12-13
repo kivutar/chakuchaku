@@ -516,7 +516,8 @@ html[data-native-platform] .web-store-only {
   display: none !important;
 }
 
-body.app-loading {
+body.app-loading,
+body:has(.ai-grammar-loader:not([hidden])) {
   overflow: hidden;
 }
 
@@ -540,7 +541,8 @@ html[data-native-platform] .loading-screen {
   display: none;
 }
 
-.loading-screen {
+.loading-screen,
+.ai-grammar-loader:not([hidden]) {
   position: fixed;
   z-index: 100;
   inset: 0;
@@ -548,6 +550,9 @@ html[data-native-platform] .loading-screen {
   place-items: center;
   padding: 2rem;
   background: #fafafa;
+}
+
+.loading-screen {
   opacity: 1;
   transition: opacity 220ms ease;
 }
@@ -725,6 +730,63 @@ main:has(.ai-grammar-mode:not([hidden])) {
 
 .ai-grammar-mode:hover {
   border-color: currentColor;
+}
+
+.ai-grammar-loader {
+  align-content: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.ai-grammar-wordmark {
+  position: relative;
+  width: min(60vw, 65vh, 15rem);
+  aspect-ratio: 2;
+}
+
+/* The diagonal follows the gap between the two チャク groups in the logo. */
+.ai-grammar-wordmark::before,
+.ai-grammar-wordmark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/branding/logo.png") center / cover no-repeat;
+  clip-path: polygon(0 0, 59% 0, 41% 100%, 0 100%);
+}
+
+.ai-grammar-wordmark::after {
+  clip-path: polygon(59% 0, 100% 0, 100% 100%, 41% 100%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-visual-effects="true"] .ai-grammar-wordmark::before,
+  html[data-visual-effects="true"] .ai-grammar-wordmark::after {
+    animation: chaku-step 1.6s ease-in-out infinite;
+  }
+
+  html[data-visual-effects="true"] .ai-grammar-wordmark::after {
+    animation-delay: 0.26s;
+  }
+}
+
+@keyframes chaku-step {
+  0%, 34%, 100% { transform: translateY(0); }
+  17% { transform: translateY(-0.45rem); }
+}
+
+#ai-grammar-progress {
+  margin: 0;
+  outline: none;
+  opacity: 0.72;
+  font-size: 0.95rem;
+}
+
+#ai-grammar-stop {
+  position: absolute;
+  top: calc(1rem + env(safe-area-inset-top));
+  right: calc(1rem + env(safe-area-inset-right));
+  width: 2.75rem;
+  height: 2.75rem;
 }
 
 #ai-grammar-exit {
@@ -4169,7 +4231,8 @@ html[data-adaptive-furigana="true"] ruby.has-known-kanji > rt {
     color: #edf3ee;
   }
 
-  .loading-screen {
+  .loading-screen,
+  .ai-grammar-loader:not([hidden]) {
     background: #101412;
   }
 
@@ -4192,7 +4255,8 @@ html[data-adaptive-furigana="true"] ruby.has-known-kanji > rt {
     border-color: #5b4f2c;
   }
 
-  .loading-logo {
+  .loading-logo,
+  .ai-grammar-wordmark {
     filter: brightness(1.55) saturate(0.85);
   }
 

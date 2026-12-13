@@ -17,7 +17,11 @@ calls and does not read or change learner data.
    reviews once rated. Offer **Start** or **Back to catalogue**. If the key is
    missing, link to the existing session key field in Settings. Generating
    sentences and checking answers are independent choices.
-2. Show one sentence in the usual lesson layout. The small “AI sentences”
+2. During creation and review, a full-screen view shows the ChakuChaku logo
+   and a short status. Cancel with the close button, Escape or Android Back.
+   The logo stays still with reduced motion or visual effects disabled.
+   A cached alternative appears immediately.
+   Show one sentence in the usual lesson layout. The small “AI sentences”
    control identifies the source and lets the learner leave. No speaker on
    either side. Reuse the current level, language, furigana and hint settings.
    The learner never has to write a prompt or choose how many points to test.

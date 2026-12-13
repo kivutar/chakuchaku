@@ -31,6 +31,7 @@ const minimumLoadingDuration = splashWasAlreadyShown ? 0 : 1600;
 const loadingStartedAt = window.performance.now();
 const preferredDarkColorScheme = window.matchMedia("(prefers-color-scheme: dark)");
 const loadingScreen = document.querySelector("#loading-screen");
+const mainElement = document.querySelector("main");
 const profileMenuContainer = document.querySelector(".profile-menu-container");
 const profileMenuButton = document.querySelector("#profile-menu-button");
 const profileMenu = document.querySelector("#profile-menu");
@@ -50,6 +51,9 @@ const newContentPaceInput = settingsDialog.querySelector('[data-setting="newCont
 const adaptiveFuriganaInput = settingsDialog.querySelector('[data-setting="adaptiveFurigana"]');
 const openAiApiKeyInput = document.querySelector("#openai-api-key");
 const aiMode = document.querySelector("#ai-grammar-mode");
+const aiLoader = document.querySelector("#ai-grammar-loader");
+const aiProgress = document.querySelector("#ai-grammar-progress");
+const aiStop = document.querySelector("#ai-grammar-stop");
 const aiExit = document.querySelector("#ai-grammar-exit");
 const aiAnother = document.querySelector("#ai-grammar-another");
 const aiDialog = document.querySelector("#ai-grammar-dialog");
@@ -4404,6 +4408,23 @@ function showAiDialog(message, confirm, action, cancel = "cancel") {
   (confirm ? aiConfirm : aiCancel).focus();
 }
 
+function showAiLoader() {
+  aiDialog.close();
+  mainElement.inert = true;
+  profileMenuContainer.inert = true;
+  aiProgress.textContent = t("aiGrammar.loading");
+  aiLoader.hidden = false;
+  aiProgress.focus({ preventScroll: true });
+}
+
+function finishAiRequest() {
+  if (!aiRequest) return;
+  aiRequest = undefined;
+  aiLoader.hidden = true;
+  mainElement.inert = false;
+  profileMenuContainer.inert = false;
+}
+
 function showGrammarLesson(lesson, draft = "", restoring = false) {
   ++lessonRequestId;
   displayLesson(lesson, { restoring });
@@ -4416,7 +4437,7 @@ function showGrammarLesson(lesson, draft = "", restoring = false) {
 
 function leaveAiGrammar() {
   aiRequest?.abort();
-  aiRequest = undefined;
+  finishAiRequest();
   aiDialog.close();
   if (aiSession && currentLesson.source === "ai") {
     const { lesson, draft, revealed } = aiSession.saved;
@@ -4426,14 +4447,16 @@ function leaveAiGrammar() {
   aiSession = undefined;
 }
 
-function dismissAiDialog() {
+function cancelAiPrompt() {
   // A cancelled replacement keeps the current draft or editable ratings intact.
   if (currentLesson?.source === "ai" && !resultReviewRecorded) {
     aiRequest?.abort();
-    aiRequest = undefined;
+    finishAiRequest();
     aiDialog.close();
+    aiAnother.focus({ preventScroll: true });
   } else {
     leaveAiGrammar();
+    aiMode.focus({ preventScroll: true });
   }
 }
 
@@ -4458,7 +4481,6 @@ function offerCatalogue(message, primary) {
 }
 
 function displayGeneratedLesson(lesson) {
-  aiDialog.close();
   aiSession.seen.add(globalThis.JlptN5AiGrammar.fingerprint(getJapaneseText(lesson)));
   showGrammarLesson(lesson);
 }
@@ -4488,14 +4510,14 @@ async function requestAiLesson(replacing = false) {
   }
   const controller = new AbortController();
   aiRequest = controller;
-  showAiDialog("loading", undefined, undefined, replacing ? "keep" : "leave");
+  showAiLoader();
   const timer = window.setTimeout(() => controller.abort(), 45000);
   try {
     const [lesson, alternative] = await ai.generate({
       catalogue: session.catalogue, plan, apiKey: openAiApiKey, signal: controller.signal,
       locale: getUserLocale(), split: splitPlainSentenceWithHints,
       onReview() {
-        if (aiRequest === controller) aiStatus.textContent = t("aiGrammar.review");
+        if (aiRequest === controller) aiProgress.textContent = t("aiGrammar.review");
       }
     });
     if (aiRequest !== controller) return;
@@ -4512,7 +4534,7 @@ async function requestAiLesson(replacing = false) {
     offerCatalogue(message, plan.primary);
   } finally {
     window.clearTimeout(timer);
-    if (aiRequest === controller) aiRequest = undefined;
+    if (aiRequest === controller) finishAiRequest();
   }
 }
 
@@ -6387,6 +6409,13 @@ function handleTranslationInputKeydown(event) {
 }
 
 function handleResultKeydown(event) {
+  if (aiRequest) {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      cancelAiPrompt();
+    }
+    return;
+  }
   if (currentStudySection === "reading" || aiDialog.open ||
       event.target === aiMode || event.target === aiAnother) return;
   const canSubmitKanjiChoice = !exerciseSubmitted &&
@@ -6527,13 +6556,14 @@ settingsDialog.addEventListener("close", () => profileMenuButton.focus());
 settingsDialog.addEventListener("change", handleSettingChange);
 aiMode.addEventListener("click", toggleAiGrammar);
 aiAnother.addEventListener("click", () => { void requestAiLesson(true); });
-aiCancel.addEventListener("click", dismissAiDialog);
+aiStop.addEventListener("click", cancelAiPrompt);
+aiCancel.addEventListener("click", cancelAiPrompt);
 aiDialog.addEventListener("cancel", (event) => {
   event.preventDefault();
-  dismissAiDialog();
+  cancelAiPrompt();
 });
 window.addEventListener("pagehide", () => {
-  if (aiDialog.open) dismissAiDialog();
+  if (aiDialog.open || aiRequest) cancelAiPrompt();
 });
 openAiApiKeyInput.addEventListener("input", handleSettingChange);
 progressExportButton.addEventListener("click", exportProgress);
@@ -6620,8 +6650,8 @@ async function configureNativeBehavior() {
   }
 
   await app.addListener("backButton", async ({ canGoBack }) => {
-    if (aiDialog.open) {
-      dismissAiDialog();
+    if (aiDialog.open || aiRequest) {
+      cancelAiPrompt();
       return;
     }
     if (settingsDialog.open) {

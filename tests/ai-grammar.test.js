@@ -239,6 +239,55 @@ test("deduplicate against catalogue and recent history in either direction, fail
   assert.equal(calls.length, 1);
 });
 
+test("the full-screen loader ignores late responses after cancelling a replacement", async () => {
+  const pending = [];
+  const context = {
+    AbortController, window: { setTimeout, clearTimeout }, navigator: { onLine: true },
+    t: (key) => key, getUserLocale: () => "fr", splitPlainSentenceWithHints: split,
+    aiSession: { catalogue, seen: new Set() }, openAiApiKey: "test", forcedExerciseType: undefined,
+    currentLesson: { source: "ai" }, resultReviewRecorded: false, aiRequest: undefined,
+    aiDialog: { open: true, close() { this.open = false; } },
+    mainElement: {}, profileMenuContainer: {}, aiLoader: { hidden: true },
+    aiProgress: { focus() {} }, aiAnother: { focus() {} },
+    JlptN5Srs: { readSrsData: () => ({}) }, JlptN5Stats: { readLearningStats: () => ({}) },
+    JlptN5AiGrammar: {
+      selectPlan: () => ({}),
+      generate: ({ signal, onReview }) => new Promise((resolve) => {
+        pending.push({ signal, onReview, resolve });
+      })
+    }
+  };
+  runInNewContext(source.slice(
+    source.indexOf("function showAiLoader("), source.indexOf("function toggleAiGrammar(")
+  ), context);
+  const shown = [];
+  context.displayGeneratedLesson = (lesson) => shown.push(lesson.id);
+  const first = context.requestAiLesson(true);
+  assert.equal(context.aiDialog.open, false);
+  assert.equal(context.aiLoader.hidden, false);
+  assert.equal(context.mainElement.inert, true);
+  assert.equal(context.profileMenuContainer.inert, true);
+  context.cancelAiPrompt();
+  assert.equal(pending[0].signal.aborted, true);
+  assert.equal(context.aiLoader.hidden, true);
+  assert.equal(context.mainElement.inert, false);
+
+  const second = context.requestAiLesson(true);
+  pending[0].onReview();
+  pending[0].resolve([{ id: "stale" }]);
+  await first;
+  assert.equal(context.aiProgress.textContent, "aiGrammar.loading");
+  assert.equal(context.aiLoader.hidden, false);
+  pending[1].onReview();
+  assert.equal(context.aiProgress.textContent, "aiGrammar.review");
+  pending[1].resolve([{ id: "current" }]);
+  await second;
+  assert.deepEqual(shown, ["current"]);
+  assert.equal(context.aiLoader.hidden, true);
+  assert.equal(context.mainElement.inert, false);
+  assert.equal(context.profileMenuContainer.inert, false);
+});
+
 test("backup preserves AI history and distinct completed recognitions unlock production", async () => {
   const ids = ["stem-dasu"];
   const lessons = await generate(select(ids), sudden);
