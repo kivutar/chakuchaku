@@ -200,6 +200,48 @@ test("French recognition requests identify the learner language and accept missi
   assert.deepEqual(input.acceptedLearnerLanguages, ["French", "English"]);
   assert.deepEqual(input.translationExamples, frenchLesson.referenceTranslations);
   assert.match(requestBody.instructions, /French or English/);
+  assert.doesNotMatch(requestBody.instructions, /require the target construction/);
+  assert.match(requestBody.instructions, /time and polarity/);
+  assert.match(requestBody.instructions, /No explicit politeness marker is needed/);
+});
+
+test("generated translations tie each meaning to its Japanese expression in grading order", async () => {
+  const teaLesson = {
+    source: "ai",
+    text: "音楽を聞きながらお茶を飲みます。",
+    solution: "Je bois du thé en écoutant de la musique.",
+    tokens: ["音楽", "を", "聞き", "ながら", "お茶", "を", "飲み", "ます", "。"]
+      .map((surface) => ({ surface })),
+    grammarHighlights: [
+      { grammarPointId: "nagara", tokenStart: 2, tokenEnd: 4 },
+      { grammarPointId: "verb-masu", tokenStart: 6, tokenEnd: 8 }
+    ]
+  };
+  const nagara = {
+    id: "nagara",
+    kind: "pattern",
+    pattern: "verb stem + ながら",
+    meaning: "Exprimer deux actions simultanées effectuées par le même sujet."
+  };
+  const userAnswer = "je bois le thé tout en écoutant de la musique";
+  let requestBody;
+  await assessGrammarPoints({
+    apiKey: "test-key",
+    lesson: teaLesson,
+    grammarPoints: [grammarPoints[1], nagara],
+    userAnswer,
+    locale: "fr",
+    fetchImpl: async (_url, options) => {
+      requestBody = JSON.parse(options.body);
+      return createCompletedResponse(["good", "good"]);
+    }
+  });
+
+  const input = JSON.parse(requestBody.input);
+  assert.equal(input.answer, userAnswer);
+  assert.deepEqual(input.grammar.map(({ expression }) => expression), ["飲みます", "聞きながら"]);
+  assert.match(requestBody.instructions, /Ignore article choices/);
+  assert.match(requestBody.instructions, /wrong tense or reversed polarity/);
 });
 
 test("English recognition autocorrect also accepts French answers", async () => {

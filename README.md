@@ -614,14 +614,22 @@ and no automatic retries. See the [50-answer comparison](docs/autocorrect-benchm
 Blank answers and answers matching the prepared solution are rated locally and
 cost no API request. AI selections remain editable before the learner advances.
 
+When translating from Japanese, the learner is graded on what each expression
+means in context. For example, “je bois” conveys 飲みます without an extra
+politeness marker. A change to “j’ai bu” or “je ne bois pas” changes the tense
+or polarity. When writing Japanese, the learner must form and use the assessed
+construction correctly.
+
 The learner's key is kept in `sessionStorage`, never in persistent settings or
 the repository, and is cleared when the tab session ends. The Settings UI warns
 learners to use a restricted project key. This is still browser-side key use,
 which is less secure than a backend secret store; it is an explicit tradeoff to
 preserve static hosting. See OpenAI's
 [API key guidance](https://developers.openai.com/api/docs/guides/production-best-practices#api-keys).
-The request sends only the displayed prompt, prepared translation, learner
-answer, and the assessed grammar patterns and meanings. `store: false` is set.
+The request includes the displayed prompt, reference translations, learner
+answer, language settings and assessed grammar patterns and meanings. For
+generated comprehension exercises it also identifies the Japanese expression
+for each point within the prompt. `store: false` is set.
 Authentication, quota, billing, network, refusal, incomplete, and malformed
 output failures leave the existing manual controls available.
 

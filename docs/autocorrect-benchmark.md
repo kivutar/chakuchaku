@@ -4,6 +4,10 @@
 49 of 50 answers. GPT-6 Luna matched 46. Sol took about 0.20 seconds
 longer at the median. The app now uses the tested Sol configuration.
 
+These scores predate separate grading instructions for comprehension and
+production. The runner matches cached results to the exact request, so the
+original comprehension results are excluded when running the updated grader.
+
 ## Results
 
 | Metric | GPT-6 Luna | GPT-6.2 Sol |
