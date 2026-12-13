@@ -2,7 +2,7 @@
   "use strict";
 
   const endpoint = "https://api.openai.com/v1/responses";
-  const model = "gpt-4.1-mini";
+  const model = "gpt-6.2-sol";
   const maximumAnswerLength = 500;
   const outcomes = new Set(["again", "good"]);
   function getExerciseType(lesson) {
@@ -138,7 +138,8 @@
           }
         }
       },
-      max_output_tokens: 100,
+      reasoning: { effort: "low" },
+      max_output_tokens: 1024,
       service_tier: "default",
       store: false
     };

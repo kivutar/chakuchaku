@@ -607,9 +607,10 @@ while preventing production from introducing unseen grammar.
 
 Settings can enable automatic `Again`/`Good` selection for the assessed grammar
 points. One request evaluates every point together using
-[`gpt-4.1-mini`](https://developers.openai.com/api/docs/models/gpt-4.1-mini),
-a non-reasoning 100-token output cap, standard service tier, no retry, and a
-strict [Structured Output](https://developers.openai.com/api/docs/guides/structured-outputs).
+[`gpt-6.2-sol`](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+with low reasoning effort and a 1,024-token output limit including reasoning.
+It uses the standard service tier, strict [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+and no automatic retries. See the [50-answer comparison](docs/autocorrect-benchmark.md).
 Blank answers and answers matching the prepared solution are rated locally and
 cost no API request. AI selections remain editable before the learner advances.
 

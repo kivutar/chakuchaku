@@ -126,8 +126,9 @@ There is no tokenizer or speech synthesis request.
 Both steps use `gpt-6.2-sol` with low reasoning effort and strict Structured
 Outputs through the Responses API. Output limits are 2,600 tokens for
 composition and 1,200 for review. Each generation uses up to two billable
-calls. Optional answer correction uses [its existing model](../autocorrect.js)
-and can incur a separate charge.
+calls. Optional [answer correction](../autocorrect.js) uses the same model
+and reasoning effort with a separate 1,024-token cap. This can incur one
+additional charge. Blank answers and reference matches are graded locally.
 
 Use the session key from Settings with `store: false`. Composition receives
 patterns, shortlists and up to four generated examples to avoid from the

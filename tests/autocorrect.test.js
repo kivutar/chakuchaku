@@ -32,6 +32,9 @@ function createCompletedResponse(outcomes) {
       return {
         status: "completed",
         output: [{
+          type: "reasoning",
+          summary: []
+        }, {
           type: "message",
           content: [{
             type: "output_text",
@@ -119,6 +122,9 @@ test("production requests send the English prompt and Japanese reference", async
 
   const input = JSON.parse(requestBody.input);
 
+  assert.equal(requestBody.model, "gpt-6.2-sol");
+  assert.deepEqual(requestBody.reasoning, { effort: "low" });
+  assert.equal(requestBody.max_output_tokens, 1024);
   assert.match(requestBody.instructions, /Japanese translation of a prompt written in English/);
   assert.match(requestBody.instructions, /example answer is one valid wording/);
   assert.match(requestBody.instructions, /smallest attempted span/);
@@ -267,11 +273,12 @@ test("one compact structured request evaluates every grammar point", async () =>
   const body = JSON.parse(requests[0][1].body);
   const input = JSON.parse(body.input);
 
+  assert.equal(model, "gpt-6.2-sol");
   assert.equal(body.model, model);
-  assert.equal(body.reasoning, undefined);
+  assert.deepEqual(body.reasoning, { effort: "low" });
   assert.equal(body.store, false);
   assert.equal(body.service_tier, "default");
-  assert.equal(body.max_output_tokens, 100);
+  assert.equal(body.max_output_tokens, 1024);
   assert.equal(body.text.format.type, "json_schema");
   assert.equal(body.text.format.strict, true);
   assert.equal(body.text.format.schema.properties.outcomes.minItems, grammarPoints.length);
