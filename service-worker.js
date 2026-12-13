@@ -48,6 +48,7 @@ const shellPaths = [
   "native.js",
   "native-synapse.js",
   "autocorrect.js",
+  "ai-grammar.js",
   "pwa.js",
   "vendor/ts-fsrs.js",
   "vendor/wanakana.js",

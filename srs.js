@@ -394,6 +394,7 @@
     readSrsData,
     getRetrievability,
     pickNextGrammarPoint,
+    pickNextItem,
     pickNextKana,
     pickNextVocabulary,
     pickNextKanji,

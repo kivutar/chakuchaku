@@ -143,6 +143,7 @@
     <script src="native-storage.js" defer></script>
     <script src="native.js" defer></script>
     <script src="autocorrect.js" defer></script>
+    <script src="ai-grammar.js" defer></script>
     <script src="pwa.js" defer></script>
     <script src="app.js" defer></script>
   </head>
@@ -319,6 +320,15 @@
         ><span data-i18n="menu.about">About</span> <span aria-hidden="true">↗</span></a>
       </div>
     </div>
+    <dialog id="ai-grammar-dialog" class="app-dialog ai-grammar-dialog"
+      data-user-language aria-labelledby="ai-grammar-title" aria-describedby="ai-grammar-status">
+      <h2 id="ai-grammar-title" data-i18n="aiGrammar.title">AI sentences</h2>
+      <p id="ai-grammar-status" role="status"></p>
+      <div class="ai-grammar-actions">
+        <button id="ai-grammar-cancel" class="ai-grammar-link" type="button"></button>
+        <button id="ai-grammar-confirm" class="action-button" type="button"></button>
+      </div>
+    </dialog>
     <dialog
       id="settings-dialog"
       class="app-dialog settings-dialog"
@@ -666,6 +676,14 @@
     <main>
       <section id="reading-view" class="reading-view" aria-labelledby="reading-title" hidden></section>
       <div class="lesson">
+        <button class="ai-grammar-mode" type="button" id="ai-grammar-mode" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 4Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 1Q19 5 23 5Q19 5 19 9Q19 5 15 5Q19 5 19 1Z"/>
+          </svg>
+          <span data-i18n="aiGrammar.title">AI sentences</span>
+          <span id="ai-grammar-exit" data-i18n="aiGrammar.leave" hidden>Back to catalogue</span>
+        </button>
         <section
           id="review-progress"
           class="review-progress"
@@ -933,6 +951,8 @@
           class="action-button lesson-control"
           type="button"
         >次へ</button>
+        <button id="ai-grammar-another" type="button" class="ai-grammar-link lesson-control"
+          data-i18n="aiGrammar.another" hidden>Another context</button>
         <div
           id="app-download-links"
           class="app-download-links web-store-only lesson-control"

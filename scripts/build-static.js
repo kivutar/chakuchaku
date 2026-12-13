@@ -52,6 +52,7 @@ const staticFiles = [
   "native.js",
   "native-synapse.js",
   "autocorrect.js",
+  "ai-grammar.js",
   "styles.css",
   "assets/branding/logo.png",
   "assets/branding/icon-192.png",

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChakuChaku · Phrases IA</title>
+  <link rel="icon" href="../assets/branding/icon-192.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    :root { --ink: #216548; --muted: #656b68; --line: #dedfdd; --tint: #e8f2ea; --paper: #fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #a4d8b8; --muted: #aab8ae; --line: #39423c; --tint: #21382b; --paper: #181d1a; }
+    }
+    body { display: flex; flex-direction: column; min-height: 100dvh; }
+    button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+    button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+    header, footer, .brand, .languages, .mode, .actions, .meta, .pager { display: flex; align-items: center; }
+    header, footer { padding: 1.15rem clamp(1rem, 3vw, 2.25rem); justify-content: space-between; gap: .75rem; }
+    .brand { gap: .5rem; font-size: .97rem; font-weight: 650; letter-spacing: -.025em; }
+    .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+    .languages { border: 1px solid var(--line); padding: 3px; border-radius: 2rem; }
+    .languages button { color: var(--muted); font-size: .75rem; font-weight: 600; padding: .5rem .76rem; border-radius: 2rem; }
+    .languages button[aria-pressed=true] { color: var(--ink); background: var(--tint); }
+    main { flex: 1; min-height: 0; padding: 2.2rem clamp(1.15rem, 4vw, 2.5rem); }
+    .lesson { max-width: 44rem; min-width: 0; }
+    .meta { justify-content: center; gap: .65rem; color: var(--muted); font-size: .83rem; }
+    .mode { gap: .45rem; color: var(--ink); background: var(--tint); padding: .4rem .8rem; font-weight: 600; border-radius: 1rem; }
+    .mode svg, .secondary svg { flex: none; width: 1rem; height: 1rem; }
+    .lesson-stage { gap: 1.6rem; }
+    .lesson-sentence { text-wrap: balance; overflow-wrap: anywhere; }
+    .lesson-sentence:not([lang=ja]) { font-size: clamp(1.45rem, 4.5vw, 2rem); line-height: 1.65; }
+    .lesson-sentence[lang=ja] { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 2.2; }
+    .word { display: inline; border-radius: .14em; text-decoration: underline dotted #86ac95 .065em; text-underline-offset: .19em; }
+    .word:hover, .word[aria-expanded=true] { color: var(--ink); background: var(--tint); }
+    .tip { position: fixed; z-index: 4; width: max-content; max-width: calc(100vw - 1rem); padding: .5rem .75rem; border-radius: .45rem; font-size: .95rem; line-height: 1.55; color: white; background: #222b26; box-shadow: 0 4px 14px #0002; }
+    ruby { ruby-align: center; }
+    .lesson rt { opacity: 1; animation: none; font-size: .5em; }
+    .production-guidance { flex-direction: column; gap: .5rem; }
+    .production-grammar-target { font-size: .91rem; padding: .28rem .52rem; border-radius: .4rem; }
+    .translation-input { width: min(100%, 33rem); field-sizing: content; min-height: 2.95rem; max-height: 9rem; overflow: auto; font-size: 1rem; }
+    .translation-input[readonly] { border-color: transparent; color: var(--muted); }
+    .translation-input[hidden], [hidden] { display: none !important; }
+    .actions { justify-content: center; flex-wrap: wrap; gap: .65rem 1.2rem; margin-top: 1.5rem; }
+    .actions .action-button { margin: 0; min-width: 7rem; border-radius: .45rem; }
+    .secondary { display: inline-flex; gap: .45rem; align-items: center; min-height: 2.75rem; color: var(--muted); font-size: .91rem; }
+    .secondary:hover { color: var(--ink); }
+    .solution.is-visible { max-height: none; overflow: visible; text-align: left; width: min(100%, 34rem); border-radius: .75rem; padding: 1.25rem; }
+    .solution-answer { font-size: 1.16rem; line-height: 1.8; text-align: center; text-wrap: balance; }
+    .solution-answer[lang=ja] { font-size: 1.32rem; line-height: 2.25; }
+    .solution-grammar { margin-top: .75rem; padding-top: 0; }
+    .solution-grammar-item { grid-template-columns: minmax(0, 1fr) auto; gap: .35rem 1rem; padding: .85rem 0; align-items: center; }
+    .solution-grammar-item:last-child { padding-bottom: 0; }
+    .solution-grammar-rating { grid-column: auto; margin: 0; width: 12rem; }
+    .solution-grammar-rating button { min-height: 2.6rem; }
+    .solution-grammar-pattern { font-size: .94rem; }
+    .chunk, .excerpt { display: inline-block; white-space: nowrap; }
+    .excerpt { margin-inline-start: .7rem; font-weight: 400; }
+    .excerpt mark { color: inherit; background: transparent; font-weight: 650; text-decoration: underline; text-underline-offset: .22em; text-decoration-color: #b6903a; }
+    .solution-grammar-name { font-weight: 500; }
+    footer { border-top: 1px solid var(--line); padding-block: .8rem; font-size: .8rem; color: var(--muted); }
+    .pager { flex: none; gap: .65rem; font-variant-numeric: tabular-nums; }
+    .pager button { border: 1px solid var(--line); border-radius: 50%; width: 2.45rem; height: 2.45rem; font-size: 1.15rem; }
+    .pager button:hover { background: var(--tint); color: var(--ink); }
+    dialog { max-width: min(26rem, calc(100% - 2rem)); padding: 1.5rem; background: var(--paper); color: inherit; border: 1px solid var(--line); border-radius: 1rem; }
+    dialog::backdrop { background: #101b1555; }
+    dialog h2 { margin: 0; font-size: 1.25rem; }
+    dialog p { color: var(--muted); font-size: .95rem; line-height: 1.6; }
+    dialog .action-button { margin: .4rem 0 0; width: 100%; }
+    @media (max-width: 580px) {
+      .solution-grammar-item { grid-template-columns: 1fr; gap: .65rem; }
+      .solution-grammar-rating { width: 100%; }
+      .lesson-stage { gap: 1.35rem; }
+      .meta { font-size: .75rem; gap: .5rem; }
+      .solution-answer[lang=ja] { font-size: clamp(1.05rem, 5vw, 1.32rem); }
+      .actions { gap: .45rem 1rem; }
+      .actions .action-button { min-width: 6rem; }
+      footer { font-size: .73rem; }
+      .pager { gap: .4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="../assets/branding/icon-192.png" alt="">ChakuChaku</div>
+    <div class="languages" role="group" aria-label="Langue / Language">
+      <button lang="fr" data-locale="fr" aria-label="Français">FR</button>
+      <button lang="en" data-locale="en" aria-label="English">EN</button>
+    </div>
+  </header>
+  <main>
+    <section class="lesson controls-visible">
+      <div class="lesson-stage">
+        <div class="meta">
+          <button class="mode" id="about" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M10 4c0 5 3 8 8 8-5 0-8 3-8 8 0-5-3-8-8-8 5 0 8-3 8-8Z"/><path d="M19 2v6m-3-3h6"/></svg>
+            <span id="mode"></span>
+          </button>
+          <span id="direction"></span>
+        </div>
+        <p id="prompt" class="lesson-sentence" aria-live="polite"></p>
+        <div class="production-guidance" id="guidance">
+          <span class="production-guidance-label" id="use"></span>
+          <div class="production-grammar-targets" id="targets" lang="ja"></div>
+        </div>
+        <textarea id="answer" class="translation-input" maxlength="500" rows="1" autocomplete="off"></textarea>
+      </div>
+      <section id="result" class="solution is-visible" hidden aria-live="polite">
+        <p id="reference" class="solution-answer"></p>
+        <div class="solution-grammar"><ul class="solution-grammar-list" id="ratings"></ul></div>
+      </section>
+      <div class="actions">
+        <button id="submit" class="action-button"></button>
+        <button id="another" class="secondary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 0 1 15-6l3 3m0-6v6h-6M21 13a9 9 0 0 1-15 6l-3-3m0 6v-6h6"/></svg>
+          <span id="replace"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span id="note"></span>
+    <div class="pager"><button id="previous">←</button><span id="counter"></span><button id="next">→</button></div>
+  </footer>
+  <div id="hint" class="tip" role="tooltip" hidden></div>
+  <dialog id="explain" aria-labelledby="title">
+    <h2 id="title"></h2>
+    <p id="intro"></p><p id="details"></p>
+    <form method="dialog"><button class="action-button" id="close"></button></form>
+  </dialog>
+  <script>
+    // A small snapshot makes the concept usable directly from disk, including offline.
+    // The production feature would resolve the same IDs from the active catalogues.
+    const words = {
+      train: {"id":"vocab-dc7f5fc156cf","term":"電車","reading":"でんしゃ"},
+      ticket: {"id":"vocab-f5d0af9cc8d2","term":"切符","reading":"きっぷ"},
+      buy: {"id":"vocab-1b65a0cb82d2","term":"買う","reading":"かう","surface":"買っ","sound":"かっ"},
+      classroom: {"id":"vocab-fbb71c77ac0e","term":"教室","reading":"きょうしつ"},
+      window: {"id":"vocab-2c2d6564a0bc","term":"窓","reading":"まど"},
+      open: {"id":"vocab-658ff53bc114","term":"開ける","reading":"あける","surface":"開け","sound":"あけ"},
+      brother: {"id":"vocab-7e8dc4d63e82","term":"弟","reading":"おとうと","fr":"petit frère","en":"younger brother"},
+      sing: {"id":"vocab-d8974b42548f","term":"歌う","reading":"うたう","surface":"歌い","sound":"うたい","fr":"chanter","en":"to sing"},
+      sister: {"id":"vocab-735d35e5b1be","term":"妹","reading":"いもうと","fr":"sœur cadette","en":"younger sister (humble)"},
+      cry: {"id":"vocab-fe32ad045449","term":"泣く","reading":"なく","surface":"泣き","sound":"なき","fr":"pleurer","en":"to cry"},
+      this: {"id":"vocab-25acc002a82f","term":"この","reading":"この"},
+      book: {"id":"vocab-0ac038632611","term":"本","reading":"ほん"},
+      read: {"id":"vocab-24f188a06d2c","term":"読む","reading":"よむ","surface":"読み","sound":"よみ"},
+      library: {"id":"vocab-ca8d0efe19a3","term":"図書館","reading":"としょかん"},
+      return: {"id":"vocab-648683b83781","term":"返す","reading":"かえす","surface":"返し","sound":"かえし"},
+      letter: {"id":"vocab-8e7233a38df0","term":"手紙","reading":"てがみ"},
+      write: {"id":"vocab-d34997e828cb","term":"書く","reading":"かく","surface":"書き","sound":"かき"},
+      teacher: {"id":"vocab-497356cf0646","term":"先生","reading":"せんせい"},
+      show: {"id":"vocab-859aec8573b3","term":"見せる","reading":"みせる","surface":"見せ","sound":"みせ"}
+    };
+    const grammar = {
+      "te-oku": {"pattern":"～ておく","en":["Preparation with ておく","Do something in advance or leave something in a useful state."],"fr":["Préparation avec ておく","Faire quelque chose à l'avance ou laisser quelque chose dans un état utile."]},
+      "te-kudasai": {"pattern":"～てください","en":["Polite request","Ask someone politely to do something."],"fr":["Demande polie","Demander poliment à quelqu'un de faire quelque chose."]},
+      "stem-dasu": {"pattern":"verb stem + 出す","en":["Suddenly begin","Express an action beginning suddenly. Lexical compounds whose meaning is physical outward movement remain vocabulary items."],"fr":["Se mettre soudainement à","Exprimer le début soudain d'une action. Les composés lexicaux décrivant un mouvement vers l'extérieur restent du vocabulaire."]},
+      "stem-owaru": {"pattern":"verb stem + 終わる","en":["Finish doing","Mark the completion of an action."],"fr":["Finir de faire","Marquer l'achèvement d'une action."]},
+      "tara-conditional": {"pattern":"～たら","en":["If and when","Express a condition or an event after which another event occurs."],"fr":["Si et quand","Exprimer une condition ou un événement après lequel un autre événement se produit."]}
+    };
+    // Each frame owns the particles, endings and grammar spans. The two
+    // sample responses supply lexical slots and the aligned translations.
+    const examples = [
+      {
+        production: true,
+        frame: ["modifier", "の", "object", "を", "action", "て", "おい", "て", "ください", "。"],
+        targets: [["te-oku", 5, 8], ["te-kudasai", 7, 9]],
+        contexts: [
+          {
+            slots: { modifier: "train", object: "ticket", action: "buy" },
+            fr: [["Achète", "buy"], " les ", ["billets", "ticket"], " de ", ["train", "train"], " à l’avance, s’il te plaît."],
+            en: ["Please ", ["buy", "buy"], " the ", ["train", "train"], " ", ["tickets", "ticket"], " in advance."]
+          },
+          {
+            slots: { modifier: "classroom", object: "window", action: "open" },
+            fr: ["Laisse la ", ["fenêtre", "window"], " de la ", ["salle de classe", "classroom"], " ", ["ouverte", "open"], ", s’il te plaît."],
+            en: ["Please leave the ", ["classroom", "classroom"], " ", ["window", "window"], " ", ["open", "open"], "."]
+          }
+        ]
+      },
+      {
+        production: false,
+        frame: ["person", "が", "action", "出し", "まし", "た", "。"],
+        targets: [["stem-dasu", 3, 6]],
+        contexts: [
+          {
+            slots: { person: "brother", action: "sing" },
+            fr: ["Mon ", ["petit frère", "brother"], " s’est soudain mis à ", ["chanter", "sing"], "."],
+            en: ["My ", ["younger brother", "brother"], " suddenly started ", ["singing", "sing"], "."]
+          },
+          {
+            slots: { person: "sister", action: "cry" },
+            fr: ["Ma ", ["petite sœur", "sister"], " s’est soudain mise à ", ["pleurer", "cry"], "."],
+            en: ["My ", ["younger sister", "sister"], " suddenly started ", ["crying", "cry"], "."]
+          }
+        ]
+      },
+      {
+        production: true,
+        frame: ["which", "object", "を", "action", "終わっ", "たら", "、", "recipient", "に", "request", "て", "ください", "。"],
+        targets: [["stem-owaru", 4, 6], ["tara-conditional", 5, 6], ["te-kudasai", 10, 12]],
+        contexts: [
+          {
+            slots: { which: "this", object: "book", action: "read", recipient: "library", request: "return" },
+            fr: ["Quand tu auras fini de ", ["lire", "read"], " ", ["ce", "this"], " ", ["livre", "book"], ", ", ["rends", "return"], "-le à la ", ["bibliothèque", "library"], ", s’il te plaît."],
+            en: ["When you finish ", ["reading", "read"], " ", ["this", "this"], " ", ["book", "book"], ", please ", ["return", "return"], " it to the ", ["library", "library"], "."]
+          },
+          {
+            slots: { which: "this", object: "letter", action: "write", recipient: "teacher", request: "show" },
+            fr: ["Quand tu auras fini d’", ["écrire", "write"], " ", ["cette", "this"], " ", ["lettre", "letter"], ", ", ["montre", "show"], "-la au ", ["professeur", "teacher"], ", s’il te plaît."],
+            en: ["When you finish ", ["writing", "write"], " ", ["this", "this"], " ", ["letter", "letter"], ", please ", ["show", "show"], " it to the ", ["teacher", "teacher"], "."]
+          }
+        ]
+      }
+    ];
+
+    const $ = id => document.getElementById(id);
+    const make = (tag, style, text) => {
+      const el = document.createElement(tag);
+      el.className = style;
+      if (text) el.textContent = text;
+      return el;
+    };
+    let locale = "fr", index = 0, context = 0, activeHint;
+    const selected = new Map();
+    const tr = (fr, en) => locale === "fr" ? fr : en;
+    const pattern = id => grammar[id].pattern.replace("verb stem + ", "～");
+    const tokens = (example, response) => example.frame.map(part => {
+      const word = words[response.slots[part]];
+      return word
+        ? { word, surface: word.surface || word.term, reading: word.sound || word.reading }
+        : { surface: part, reading: { "出し": "だし", "終わっ": "おわっ" }[part] };
+    });
+
+    function dismiss() {
+      activeHint?.setAttribute("aria-expanded", "false");
+      activeHint?.removeAttribute("aria-describedby");
+      activeHint = null;
+      $("hint").hidden = true;
+    }
+
+    function hintButton(word, gloss) {
+      const button = make("button", "word");
+      button.dataset.vocabularyId = word.id;
+      button.setAttribute("aria-expanded", "false");
+      function show() {
+        dismiss();
+        activeHint = button;
+        button.setAttribute("aria-expanded", "true");
+        button.setAttribute("aria-describedby", "hint");
+        const hint = $("hint");
+        hint.textContent = gloss;
+        hint.hidden = false;
+        const box = button.getBoundingClientRect();
+        const x = box.left + (box.width - hint.offsetWidth) / 2;
+        hint.style.left = Math.max(8, Math.min(x, innerWidth - hint.offsetWidth - 8)) + "px";
+        const top = box.top - hint.offsetHeight - 10;
+        hint.style.top = (top < 8 ? box.bottom + 10 : top) + "px";
+      }
+      button.onclick = show;
+      button.onpointerenter = event => { if (event.pointerType === "mouse") show(); };
+      button.onpointerleave = event => { if (event.pointerType === "mouse") dismiss(); };
+      button.onblur = dismiss;
+      return button;
+    }
+
+    function renderJapanese(parent, pieces, interactive) {
+      parent.lang = "ja";
+      let chunk;
+      for (const { word, surface, reading } of pieces) {
+        if (!chunk || (word && chunk.lastElementChild?.dataset.boundary)) {
+          chunk = make("span", "chunk");
+          parent.append(chunk);
+        }
+        const element = interactive && word ? hintButton(word, word[locale]) : make("span", "");
+        if (["が", "を", "に", "、"].includes(surface)) element.dataset.boundary = "true";
+        if (reading && /\p{Script=Han}/u.test(surface)) {
+          const ruby = make("ruby", "", surface);
+          ruby.append(make("rt", "", reading));
+          element.append(ruby);
+        } else element.textContent = surface;
+        chunk.append(element);
+      }
+    }
+
+    function renderTranslation(parent, segments, interactive) {
+      parent.lang = locale;
+      for (const part of segments) {
+        if (typeof part === "string") { parent.append(part); continue; }
+        const [text, alias] = part;
+        if (!interactive) { parent.append(text); continue; }
+        const word = words[alias];
+        const button = hintButton(word, word.term === word.reading ? word.term : word.term + "（" + word.reading + "）");
+        button.textContent = text;
+        parent.append(button);
+      }
+    }
+
+    function renderRating([id, start, end], pieces) {
+      const item = make("li", "solution-grammar-item");
+      item.dataset.grammarPointId = id;
+      const description = make("div", "solution-grammar-description");
+      const target = make("strong", "solution-grammar-pattern", pattern(id));
+      const stem = pieces.slice(0, start).findLastIndex(piece => piece.word);
+      const excerpt = make("span", "excerpt", pieces.slice(stem, start).map(t => t.surface).join(""));
+      excerpt.append(make("mark", "", pieces.slice(start, end).map(t => t.surface).join("")));
+      target.append(excerpt);
+      target.lang = "ja";
+      const [name, meaning] = grammar[id][locale];
+      description.append(target, make("span", "solution-grammar-name", name), make("span", "solution-grammar-meaning", meaning));
+      const group = make("div", "solution-grammar-rating");
+      group.setAttribute("role", "group");
+      group.setAttribute("aria-label", name);
+      for (const outcome of ["again", "good"]) {
+        const button = make("button", "", outcome === "good" ? tr("Réussi", "Got it") : tr("Pas encore", "Not yet"));
+        button.dataset.grammarRating = outcome;
+        button.setAttribute("aria-pressed", String(selected.get(id) === outcome));
+        button.onclick = () => {
+          selected.set(id, outcome);
+          for (const other of group.children) other.setAttribute("aria-pressed", String(other === button));
+          $("submit").disabled = selected.size !== examples[index].targets.length;
+        };
+        group.append(button);
+      }
+      item.append(description, group);
+      $("ratings").append(item);
+    }
+
+    function render(revealed = false) {
+      dismiss();
+      const example = examples[index];
+      const response = example.contexts[context];
+      const pieces = tokens(example, response);
+      document.documentElement.lang = locale;
+      $("mode").textContent = tr("Phrases IA", "AI sentences");
+      document.title = "ChakuChaku · " + $("mode").textContent;
+      $("direction").textContent = "N4 · " + (example.production
+        ? tr("Français → Japonais", "English → Japanese")
+        : tr("Japonais → Français", "Japanese → English"));
+      for (const button of document.querySelectorAll("[data-locale]")) {
+        button.setAttribute("aria-pressed", String(button.dataset.locale === locale));
+      }
+      $("prompt").replaceChildren();
+      $("reference").replaceChildren();
+      $("targets").replaceChildren();
+      $("ratings").replaceChildren();
+      $("guidance").hidden = !example.production || revealed;
+      $("use").textContent = tr("Grammaire à utiliser", "Grammar to use");
+      $("result").hidden = !revealed;
+      if (example.production) {
+        renderTranslation($("prompt"), response[locale], true);
+        for (const [id] of example.targets) {
+          $("targets").append(make("span", "production-grammar-target", pattern(id)));
+        }
+        if (revealed) renderJapanese($("reference"), pieces, false);
+      } else {
+        renderJapanese($("prompt"), pieces, true);
+        if (revealed) renderTranslation($("reference"), response[locale], false);
+      }
+      if (revealed) for (const target of example.targets) renderRating(target, pieces);
+      $("answer").readOnly = revealed;
+      $("answer").hidden = revealed && !$("answer").value.trim();
+      $("answer").lang = example.production ? "ja" : locale;
+      $("answer").placeholder = example.production
+        ? tr("Écrivez en japonais", "Write in Japanese")
+        : tr("Traduisez en français", "Translate into English");
+      $("answer").setAttribute("aria-label", $("answer").placeholder);
+      $("submit").textContent = revealed ? tr("Suivant", "Next") : tr("Valider", "Submit");
+      $("submit").disabled = revealed && selected.size !== example.targets.length;
+      $("replace").textContent = tr("Autre contexte", "Another context");
+      $("note").textContent = tr("Maquette · Progression non enregistrée", "Prototype · Progress is not saved");
+      $("counter").textContent = (index + 1) + " / " + examples.length;
+      $("previous").setAttribute("aria-label", tr("Exemple précédent", "Previous example"));
+      $("next").setAttribute("aria-label", tr("Exemple suivant", "Next example"));
+      $("title").textContent = tr("Phrases IA", "AI sentences");
+      $("intro").textContent = tr(
+        "Révisez les mêmes points de grammaire dans des situations différentes. Touchez les mots soulignés pour afficher un indice.",
+        "Practise familiar grammar in new situations. Tap the underlined words for dictionary hints.");
+      $("details").textContent = tr(
+        "Cette maquette propose six phrases sans audio. « Autre contexte » change la phrase et garde les mêmes points. Les flèches changent d’exercice. Aucune requête à l’IA.",
+        "This prototype has six silent examples. “Another context” keeps the same grammar. The arrows switch exercises. No AI requests are made.");
+      $("close").textContent = tr("Continuer", "Continue");
+    }
+
+    function change(offset) {
+      index = (index + offset + examples.length) % examples.length;
+      context = offset === 0 ? 1 - context : 0;
+      selected.clear();
+      $("answer").value = "";
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    $("submit").onclick = () => {
+      if (!$("result").hidden) return change(1);
+      render(true);
+      $("result").scrollIntoView({ block: "nearest" });
+    };
+    $("answer").onkeydown = event => {
+      if (event.key === "Enter" && !event.isComposing && !event.shiftKey) {
+        event.preventDefault();
+        $("submit").click();
+      }
+    };
+    $("another").onclick = () => change(0);
+    $("previous").onclick = () => change(-1);
+    $("next").onclick = () => change(1);
+    $("about").onclick = () => $("explain").showModal();
+    for (const button of document.querySelectorAll("[data-locale]")) {
+      button.onclick = () => { locale = button.dataset.locale; render(!$("result").hidden); };
+    }
+    document.addEventListener("pointerdown", event => { if (!event.target.closest(".word")) dismiss(); });
+    window.addEventListener("keydown", event => { if (event.key === "Escape") dismiss(); });
+    window.addEventListener("scroll", dismiss);
+    window.addEventListener("resize", dismiss);
+    render();
+  </script>
+</body>
+</html>

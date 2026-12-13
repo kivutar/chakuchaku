@@ -43,8 +43,8 @@
     const learnerLanguage = getLanguageName(locale);
     const acceptedLanguages = formatLanguageNames(acceptedLocales);
     const taskInstruction = type === "production"
-      ? `Grade a Japanese translation of a prompt written in ${learnerLanguage}, using the supplied JLPT N5 example answer.`
-      : `Grade a translation of a Japanese JLPT N5 sentence written in ${acceptedLanguages}.`;
+      ? `Grade a Japanese translation of a prompt written in ${learnerLanguage}, using the supplied example answer.`
+      : `Grade a translation of a Japanese sentence written in ${acceptedLanguages}.`;
     const variationInstruction = type === "production"
       ? "Accept natural Japanese wording and minor punctuation, spacing, or kana and kanji variations that preserve the meaning and assessed grammar."
       : `Accept any of these answer languages: ${acceptedLanguages}. Ignore minor style, accent, or spelling errors that do not change meaning.`;
@@ -236,33 +236,10 @@
       return createLocalRatings(grammarPoints, "good");
     }
 
-    const response = await fetchImpl(endpoint, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey.trim()}`,
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify(createRequestBody(
-        lesson,
-        grammarPoints,
-        userAnswer,
-        locale,
-        acceptedLocales
-      )),
-      signal
+    const parsed = await requestStructured({
+      apiKey, signal, fetchImpl,
+      body: createRequestBody(lesson, grammarPoints, userAnswer, locale, acceptedLocales)
     });
-
-    if (!response.ok) {
-      throw createRequestError(response.status);
-    }
-
-    const result = await response.json();
-
-    if (result.status !== "completed") {
-      throw createIncompleteError(result);
-    }
-
-    const parsed = JSON.parse(getOutputText(result));
 
     if (
       !Array.isArray(parsed.outcomes) ||
@@ -278,10 +255,35 @@
     }));
   }
 
+  async function requestStructured({ apiKey, body, signal, fetchImpl = global.fetch }) {
+    const response = await fetchImpl(endpoint, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey.trim()}`,
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(body),
+      signal
+    });
+
+    if (!response.ok) {
+      throw createRequestError(response.status);
+    }
+
+    const result = await response.json();
+
+    if (result.status !== "completed") {
+      throw createIncompleteError(result);
+    }
+
+    return JSON.parse(getOutputText(result));
+  }
+
   global.JlptN5AutoCorrect = Object.freeze({
     endpoint,
     model,
     maximumAnswerLength,
+    requestStructured,
     assessGrammarPoints
   });
 })(globalThis);

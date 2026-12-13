@@ -1509,7 +1509,7 @@ test("settings layer loads before the app and exposes every initial control", as
   assert.match(browserCode, /async function handleSettingChange\(event\)/);
   assert.match(
     browserCode,
-    /if \(\["userLanguage", "studyLevel", "newContentPace"\]\.includes\(input\.dataset\.setting\)\) \{\s+if \(await flushLearnerData\(\)\) \{\s+window\.location\.reload\(\);/
+    /if \(\["userLanguage", "studyLevel", "newContentPace"\]\.includes\(input\.dataset\.setting\)\) \{\s+if \(aiSession\) leaveAiGrammar\(\);\s+if \(await flushLearnerData\(\)\) \{\s+window\.location\.reload\(\);/
   );
   assert.match(browserCode, /settingsDialog\.showModal\(\)/);
   assert.match(html, /id="openai-api-key"[^>]*type="password"/);
@@ -2052,6 +2052,7 @@ test("preview serves the committed static application", async () => {
     ["/settings.js", "text/javascript"],
     ["/progress.js", "text/javascript"],
     ["/autocorrect.js", "text/javascript"],
+    ["/ai-grammar.js", "text/javascript"],
     ["/styles.css", "text/css"],
     ["/assets/branding/logo.png", "image/png"],
     ["/assets/branding/icon-192.png", "image/png"],

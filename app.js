@@ -49,6 +49,13 @@ const studyLevelInput = settingsDialog.querySelector('[data-setting="studyLevel"
 const newContentPaceInput = settingsDialog.querySelector('[data-setting="newContentPace"]');
 const adaptiveFuriganaInput = settingsDialog.querySelector('[data-setting="adaptiveFurigana"]');
 const openAiApiKeyInput = document.querySelector("#openai-api-key");
+const aiMode = document.querySelector("#ai-grammar-mode");
+const aiExit = document.querySelector("#ai-grammar-exit");
+const aiAnother = document.querySelector("#ai-grammar-another");
+const aiDialog = document.querySelector("#ai-grammar-dialog");
+const aiStatus = document.querySelector("#ai-grammar-status");
+const aiCancel = document.querySelector("#ai-grammar-cancel");
+const aiConfirm = document.querySelector("#ai-grammar-confirm");
 const aiAutoCorrectInput = settingsDialog.querySelector('[data-setting="aiAutoCorrect"]');
 const progressExportButton = document.querySelector("#progress-export-button");
 const progressImportButton = document.querySelector("#progress-import-button");
@@ -171,6 +178,8 @@ let previousCourseSection;
 let settings = { ...globalThis.JlptN5Settings.defaults };
 let openAiApiKey = globalThis.JlptN5Settings.readOpenAiApiKey();
 let autoCorrectController;
+let aiSession;
+let aiRequest;
 let activeStatKind = [
   "conjugation",
   "hiragana",
@@ -687,6 +696,7 @@ async function handleSettingChange(event) {
 
   if (input === openAiApiKeyInput) {
     openAiApiKey = globalThis.JlptN5Settings.writeOpenAiApiKey(input.value);
+    if (aiSession) leaveAiGrammar();
 
     if (!openAiApiKey && settings.aiAutoCorrect) {
       settings = globalThis.JlptN5Settings.writeSettings({ aiAutoCorrect: false });
@@ -712,6 +722,7 @@ async function handleSettingChange(event) {
   }
 
   if (["userLanguage", "studyLevel", "newContentPace"].includes(input.dataset.setting)) {
+    if (aiSession) leaveAiGrammar();
     if (await flushLearnerData()) {
       window.location.reload();
     }
@@ -1894,6 +1905,7 @@ function createHistoryAttemptItem(attempt, timeFormatter) {
   item.className = "history-attempt";
   time.dateTime = attempt.submittedAt;
   time.textContent = timeFormatter.format(attempt.date);
+  if (attempt.source === "ai") time.textContent += " · " + t("aiGrammar.title");
   sentence.className = "history-sentence";
   sentence.lang = isKanjiAttempt || isConjugationAttempt
     ? "ja"
@@ -2610,7 +2622,7 @@ function createTokenElement(token, newGrammarPointIds = [], {
   }
 
   if (
-    (animate
+    (animate && currentLesson?.source !== "ai"
       ? ["noun", "verb", "adjective", "adverb", "interjection"].includes(token.category)
       : Boolean(token.vocabularyId)) &&
     vocabularyEntry
@@ -2714,7 +2726,7 @@ function renderSentence(text, tokens, grammarHighlights = []) {
 }
 
 function getNewGrammarPointIds(lesson) {
-  if (getExerciseType(lesson) === "production") {
+  if (lesson.source === "ai" || getExerciseType(lesson) === "production") {
     return [];
   }
 
@@ -2823,8 +2835,7 @@ function isPlainWordCharacter(character) {
   return Boolean(character && /[\p{L}\p{N}]/u.test(character));
 }
 
-function splitPlainSentenceWithHints(text, vocabularyHints) {
-  const locale = getUserLocale();
+function splitPlainSentenceWithHints(text, vocabularyHints, locale = getUserLocale()) {
   const hints = vocabularyHints
     .map((hint) => ({ ...hint, normalizedWord: hint.word.toLocaleLowerCase(locale) }))
     .sort((left, right) => right.word.length - left.word.length);
@@ -4383,7 +4394,156 @@ function handleKanjiMeaningHintClick() {
   );
 }
 
-function displayLesson(lesson) {
+function showAiDialog(message, confirm, action, cancel = "cancel") {
+  aiStatus.textContent = t("aiGrammar." + message);
+  aiCancel.textContent = t("aiGrammar." + cancel);
+  aiConfirm.hidden = !confirm;
+  aiConfirm.textContent = confirm ? t(confirm) : "";
+  aiConfirm.onclick = action || null;
+  if (!aiDialog.open) aiDialog.showModal();
+  (confirm ? aiConfirm : aiCancel).focus();
+}
+
+function showGrammarLesson(lesson, draft = "", restoring = false) {
+  ++lessonRequestId;
+  displayLesson(lesson, { restoring });
+  configureAnswerControls(lesson);
+  translationInput.hidden = lesson.id === introductionId;
+  translationInput.value = draft;
+  resizeTranslationInput();
+  actionButton.disabled = false;
+}
+
+function leaveAiGrammar() {
+  aiRequest?.abort();
+  aiRequest = undefined;
+  aiDialog.close();
+  if (aiSession && currentLesson.source === "ai") {
+    const { lesson, draft, revealed } = aiSession.saved;
+    showGrammarLesson(lesson, draft, true);
+    revealedVocabularyIds = revealed;
+  }
+  aiSession = undefined;
+}
+
+function dismissAiDialog() {
+  // A cancelled replacement keeps the current draft or editable ratings intact.
+  if (currentLesson?.source === "ai" && !resultReviewRecorded) {
+    aiRequest?.abort();
+    aiRequest = undefined;
+    aiDialog.close();
+  } else {
+    leaveAiGrammar();
+  }
+}
+
+function offerCatalogue(message, primary) {
+  const replacing = currentLesson.source === "ai" && !resultReviewRecorded;
+  showAiDialog(message, "aiGrammar.catalogue", async () => {
+    aiConfirm.disabled = true;
+    const session = aiSession;
+    try {
+      const exercise = await pickNextExercise(primary);
+      if (aiSession !== session || !aiDialog.open) return;
+      if (isEmptyStudyResult(exercise)) return leaveAiGrammar();
+      aiSession = undefined;
+      aiDialog.close();
+      showGrammarLesson(exercise);
+    } catch {
+      leaveAiGrammar();
+    } finally {
+      aiConfirm.disabled = false;
+    }
+  }, replacing ? "keep" : "leave");
+}
+
+function displayGeneratedLesson(lesson) {
+  aiDialog.close();
+  aiSession.seen.add(globalThis.JlptN5AiGrammar.fingerprint(getJapaneseText(lesson)));
+  showGrammarLesson(lesson);
+}
+
+async function requestAiLesson(replacing = false) {
+  if (aiRequest || !aiSession) return;
+  if (replacing && aiSession.alternative) {
+    displayGeneratedLesson(aiSession.alternative);
+    aiSession.alternative = undefined;
+    return;
+  }
+  const ai = globalThis.JlptN5AiGrammar;
+  const session = aiSession;
+  const { cards, vocabularyCards } = globalThis.JlptN5Srs.readSrsData();
+  const { exerciseHistory } = globalThis.JlptN5Stats.readLearningStats();
+  const plan = ai.selectPlan(session.catalogue, {
+    cards, vocabularyCards, exerciseHistory, forcedExerciseType, seen: session.seen,
+    previous: replacing ? session.plan : undefined
+  });
+  if (!plan) {
+    showAiDialog("none", undefined, undefined, "leave");
+    return;
+  }
+  if (!navigator.onLine || !openAiApiKey) {
+    offerCatalogue(!openAiApiKey ? "key" : "offline", plan.primary);
+    return;
+  }
+  const controller = new AbortController();
+  aiRequest = controller;
+  showAiDialog("loading", undefined, undefined, replacing ? "keep" : "leave");
+  const timer = window.setTimeout(() => controller.abort(), 45000);
+  try {
+    const [lesson, alternative] = await ai.generate({
+      catalogue: session.catalogue, plan, apiKey: openAiApiKey, signal: controller.signal,
+      locale: getUserLocale(), split: splitPlainSentenceWithHints,
+      onReview() {
+        if (aiRequest === controller) aiStatus.textContent = t("aiGrammar.review");
+      }
+    });
+    if (aiRequest !== controller) return;
+    if (!lesson || controller.signal.aborted) {
+      offerCatalogue("failed", plan.primary);
+      return;
+    }
+    session.plan = plan;
+    session.alternative = alternative;
+    displayGeneratedLesson(lesson);
+  } catch (error) {
+    if (aiRequest !== controller) return;
+    const message = error.status === 401 ? "invalidKey" : error.status === 429 ? "limit" : "failed";
+    offerCatalogue(message, plan.primary);
+  } finally {
+    window.clearTimeout(timer);
+    if (aiRequest === controller) aiRequest = undefined;
+  }
+}
+
+function toggleAiGrammar() {
+  if (currentLesson.source === "ai") return leaveAiGrammar();
+  if (exerciseSubmitted || lessonStage.classList.contains("is-leaving")) return;
+  if (!openAiApiKey) {
+    showAiDialog("key", "settings.title", () => {
+      aiDialog.close();
+      openSettings();
+      openAiApiKeyInput.focus();
+    });
+    return;
+  }
+  showAiDialog("intro", "aiGrammar.start", async () => {
+    const exercises = await exerciseDataPromise;
+    if (!aiDialog.open || aiSession) return;
+    const level = getStudyLevel();
+    const catalogue = globalThis.JlptN5AiGrammar.indexCatalogue({
+      exercises, grammarPointById, vocabularyById, kanjiById,
+      available: (introducedAt) => curriculumModel.isAvailable(introducedAt, level)
+    });
+    aiSession = {
+      catalogue, seen: new Set(),
+      saved: { lesson: currentLesson, draft: translationInput.value, revealed: revealedVocabularyIds }
+    };
+    void requestAiLesson();
+  }, "leave");
+}
+
+function displayLesson(lesson, { restoring = false } = {}) {
   document.body.classList.remove("course-page");
   courseOverview.hidden = true;
   lesson.locale = getUserLocale();
@@ -4413,6 +4573,9 @@ function displayLesson(lesson) {
   hideControls();
   resetSpeechAudio();
   currentLesson = lesson;
+  aiMode.hidden = currentStudySection !== "grammar";
+  aiExit.hidden = lesson.source !== "ai";
+  aiAnother.hidden = lesson.source !== "ai";
   renderReviewSectionBadge(lesson.section);
   currentReviewOutcomes = [];
   speechAvailable = false;
@@ -4623,7 +4786,7 @@ function displayLesson(lesson) {
         languages: formatAcceptedTranslationLanguages()
       })
   );
-  speakButton.hidden = isProduction;
+  speakButton.hidden = isProduction || lesson.source === "ai";
 
   if (isProduction) {
     for (const grammarPointId of lesson.grammarPointIds) {
@@ -4654,11 +4817,11 @@ function displayLesson(lesson) {
       })
     );
 
-  if (lesson.id !== introductionId) {
+  if (lesson.id !== introductionId && lesson.source !== "ai" && !restoring) {
     globalThis.JlptN5Stats?.recordExerciseEncounter(lesson);
   }
 
-  if (isProduction) {
+  if (isProduction || lesson.source === "ai") {
     setSpeakButtonState("unavailable");
   } else {
     void updateSpeechAvailability(lesson);
@@ -5864,12 +6027,16 @@ function revealSolution() {
       acceptedLocales: getAcceptedTranslationLocales(),
       excludedVocabularyIds: revealedVocabularyIds
     });
-  const stats = globalThis.JlptN5Stats.recordExerciseAttempt(
-    currentLesson,
-    translationInput.value
-  );
-
-  currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
+  if (currentLesson.source === "ai") {
+    translationInput.disabled = true;
+  } else {
+    aiMode.hidden = true;
+    const stats = globalThis.JlptN5Stats.recordExerciseAttempt(
+      currentLesson,
+      translationInput.value
+    );
+    currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
+  }
   exerciseSubmitted = true;
   const answer = document.createElement("p");
   const answerRow = document.createElement("div");
@@ -5890,7 +6057,7 @@ function revealSolution() {
   answerRow.className = "solution-answer-row";
   answerRow.append(answer);
 
-  if (isProduction) {
+  if (isProduction && currentLesson.audio) {
     const answerSpeakButton = speakButton.cloneNode(true);
 
     answerSpeakButton.removeAttribute("id");
@@ -5934,6 +6101,16 @@ function revealSolution() {
     pattern.className = "solution-grammar-pattern";
     pattern.lang = "ja";
     pattern.textContent = grammarPoint.pattern;
+    if (currentLesson.source === "ai") {
+      const { tokenStart, tokenEnd } = currentLesson.grammarHighlights.find(
+        (range) => range.grammarPointId === grammarPointId
+      );
+      const fragment = document.createElement("span");
+      fragment.className = "ai-grammar-fragment";
+      fragment.textContent = currentLesson.tokens.slice(tokenStart, tokenEnd)
+        .map(({ surface }) => surface).join("");
+      pattern.append(fragment);
+    }
     description.className = "solution-grammar-description";
     name.className = "solution-grammar-name";
     name.textContent = grammarPoint.name;
@@ -6084,6 +6261,11 @@ function handleGrammarRating(event) {
 }
 
 function recordCurrentGrammarReviews() {
+  if (currentLesson.source === "ai") {
+    globalThis.JlptN5Stats.recordExerciseEncounter(currentLesson);
+    const stats = globalThis.JlptN5Stats.recordExerciseAttempt(currentLesson, translationInput.value);
+    currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
+  }
   const reviews = currentLesson.grammarPointIds.map((grammarPointId) => ({
     grammarPointId,
     outcome: grammarRatings.get(grammarPointId)
@@ -6122,6 +6304,7 @@ function advanceToNextExercise() {
 }
 
 function handleAction() {
+  if (aiDialog.open || aiRequest) return;
   if (currentLesson.section === "review") {
     return;
   }
@@ -6176,6 +6359,15 @@ function handleAction() {
   }
 
   if (exerciseSubmitted) {
+    if (currentLesson.source === "ai") {
+      if (resultReviewRecorded || grammarRatings.size !== currentLesson.grammarPointIds.length) return;
+      resultReviewRecorded = true;
+      actionButton.disabled = true;
+      cancelAutoCorrect();
+      recordCurrentGrammarReviews();
+      void requestAiLesson();
+      return;
+    }
     recordCurrentGrammarReviews();
     advanceToNextExercise();
     return;
@@ -6195,7 +6387,8 @@ function handleTranslationInputKeydown(event) {
 }
 
 function handleResultKeydown(event) {
-  if (currentStudySection === "reading") return;
+  if (currentStudySection === "reading" || aiDialog.open ||
+      event.target === aiMode || event.target === aiAnother) return;
   const canSubmitKanjiChoice = !exerciseSubmitted &&
     isKanjiChoiceExercise(currentLesson) && Boolean(selectedKanjiAnswer);
 
@@ -6332,6 +6525,16 @@ document.addEventListener("keydown", handleResultKeydown);
 settingsDialog.addEventListener("click", handleSettingsBackdropClick);
 settingsDialog.addEventListener("close", () => profileMenuButton.focus());
 settingsDialog.addEventListener("change", handleSettingChange);
+aiMode.addEventListener("click", toggleAiGrammar);
+aiAnother.addEventListener("click", () => { void requestAiLesson(true); });
+aiCancel.addEventListener("click", dismissAiDialog);
+aiDialog.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  dismissAiDialog();
+});
+window.addEventListener("pagehide", () => {
+  if (aiDialog.open) dismissAiDialog();
+});
 openAiApiKeyInput.addEventListener("input", handleSettingChange);
 progressExportButton.addEventListener("click", exportProgress);
 progressImportButton.addEventListener("click", chooseProgressImport);
@@ -6417,6 +6620,10 @@ async function configureNativeBehavior() {
   }
 
   await app.addListener("backButton", async ({ canGoBack }) => {
+    if (aiDialog.open) {
+      dismissAiDialog();
+      return;
+    }
     if (settingsDialog.open) {
       settingsDialog.close();
       return;
@@ -6429,6 +6636,11 @@ async function configureNativeBehavior() {
 
     if (!profileMenu.hidden) {
       closeProfileMenu(true);
+      return;
+    }
+
+    if (aiSession) {
+      leaveAiGrammar();
       return;
     }
 

@@ -195,6 +195,7 @@
             ? { solution: attempt.solution }
             : {}),
           ...(attempt.type === "production" ? { type: "production" } : {}),
+          ...(attempt.source === "ai" ? { source: "ai" } : {}),
           ...getLocaleProperty(attempt.locale),
           answer: attempt.answer,
           submittedAt: attempt.submittedAt,
@@ -393,6 +394,7 @@
       text: exercise.text,
       ...(typeof exercise.solution === "string" ? { solution: exercise.solution } : {}),
       ...(exercise.type === "production" ? { type: "production" } : {}),
+      ...(exercise.source === "ai" ? { source: "ai" } : {}),
       ...getLocaleProperty(exercise.locale),
       answer,
       submittedAt,

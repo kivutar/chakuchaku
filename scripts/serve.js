@@ -52,6 +52,7 @@ const publicFiles = new Map([
   ["/feedback.js", ["feedback.js", "text/javascript; charset=utf-8"]],
   ["/progress.js", ["progress.js", "text/javascript; charset=utf-8"]],
   ["/autocorrect.js", ["autocorrect.js", "text/javascript; charset=utf-8"]],
+  ["/ai-grammar.js", ["ai-grammar.js", "text/javascript; charset=utf-8"]],
   ["/styles.css", ["styles.css", "text/css; charset=utf-8"]],
   ["/assets/branding/logo.png", ["assets/branding/logo.png", "image/png"]],
   ["/assets/branding/icon-192.png", ["assets/branding/icon-192.png", "image/png"]],

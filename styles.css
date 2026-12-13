@@ -699,6 +699,98 @@ html[data-native-platform] .loading-screen {
   color: #181818;
 }
 
+main:has(.ai-grammar-mode:not([hidden])) {
+  padding-top: calc(5.5rem + env(safe-area-inset-top));
+}
+
+.ai-grammar-mode:not([hidden]) {
+  position: fixed;
+  top: calc(1.5rem + env(safe-area-inset-top));
+  left: calc(1.5rem + env(safe-area-inset-left));
+  z-index: 19;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.9rem;
+  min-height: 2.75rem;
+  border: 1px solid transparent;
+  border-radius: 2rem;
+  background: var(--feedback-good-soft);
+  color: var(--feedback-good);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.ai-grammar-mode:hover {
+  border-color: currentColor;
+}
+
+#ai-grammar-exit {
+  border-left: 1px solid currentColor;
+  padding-left: 0.6rem;
+  margin-left: 0.2rem;
+  font-weight: 400;
+}
+
+.ai-grammar-dialog {
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+.ai-grammar-dialog h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.ai-grammar-dialog p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.ai-grammar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.ai-grammar-actions .action-button {
+  margin-top: 0;
+}
+
+.ai-grammar-link {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.8rem;
+  border: 0;
+  background: transparent;
+  color: var(--feedback-good);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.ai-grammar-link:hover {
+  text-decoration: underline;
+}
+
+.ai-grammar-fragment {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--feedback-good);
+}
+
+.lesson:has(#ai-grammar-another:not([hidden])) .lesson-sentence {
+  text-wrap: balance;
+}
+
+.lesson:has(#ai-grammar-another:not([hidden])) .lesson-sentence[lang="ja"] .token {
+  white-space: nowrap;
+}
+
 .app-dialog::backdrop {
   background: rgb(0 0 0 / 24%);
 }
@@ -3792,6 +3884,34 @@ html[data-adaptive-furigana="true"] ruby.has-known-kanji > rt {
     margin: 0;
     border: 0;
     border-radius: 0;
+  }
+
+  .app-dialog.ai-grammar-dialog {
+    width: calc(100% - 2rem);
+    height: fit-content;
+    max-height: calc(100dvh - 4rem);
+    margin: auto;
+    padding: 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .ai-grammar-mode:not([hidden]) {
+    top: calc(1rem + env(safe-area-inset-top));
+    left: calc(1rem + env(safe-area-inset-left));
+  }
+
+  #ai-grammar-exit:not([hidden]) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .ai-grammar-mode:has(#ai-grammar-exit:not([hidden]))::after {
+    content: "×";
+    font-size: 1.15rem;
+    line-height: 1;
   }
 
   .settings-list {

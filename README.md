@@ -121,7 +121,11 @@ actually present, not an exhaustive automatic analysis of every construction.
 The deployed app is fully static. By default the browser only loads HTML, CSS,
 JavaScript, JSON, and M4A files. It does not tokenize text, read a project API
 key, run Node.js, or require a backend. Learners may optionally provide their
-own OpenAI key in Settings to enable grammar autocorrection.
+own OpenAI key in Settings for grammar autocorrection or
+[AI sentences](docs/ai-grammar.md). The two features are independent.
+AI sentences use GPT-6.2 Sol with low reasoning effort for composition and
+review. The app builds the Japanese sentence, readings and dictionary links
+locally. Each generation makes at most two paid requests and adds no audio.
 
 The web release is also an installable Progressive Web App. Its versioned
 service worker caches the application shell and lesson data for offline study.
@@ -164,6 +168,7 @@ Development-time generation is split from the browser runtime:
 | `learning-stats.js` | Versioned local encounter history and aggregate counters | Committed |
 | `statistics.js` | Derived SRS progress, result history, streak, and exposure metrics | Committed |
 | `autocorrect.js` | Optional browser-side OpenAI grammar assessment | Committed |
+| `ai-grammar.js` | Grammar patterns, constrained composition and bilingual hint validation | Committed |
 | `hiragana.js` | Hiragana word selection, mora segmentation, and deterministic grading | Committed |
 | `katakana.js` | Katakana selection, IME-safe romanization, and deterministic grading | Committed |
 | `kanji.js` | Contextual Kanji selection, reading normalization, and deterministic grading | Committed |
@@ -654,8 +659,8 @@ For a browser check, run `npm start` and verify:
 4. Hovering, clicking, or tapping colors a revealed token; only one selected token remains active, and selecting elsewhere dismisses it. Nouns, verbs, adjectives, adverbs, and interjections show English tooltips. On a grammar point's first encounter, its unambiguous sentence span stays highlighted and shows a grammar tooltip even when translation tooltips are disabled; reload the page to confirm that it does not appear twice.
 5. `送信` reveals the prepared solution and an always-visible assessed-grammar list. `次へ` remains disabled until every point is marked `できなかった` or `できた`.
 6. With `?type=production`, every exercise shows an English prompt, accepts a Japanese answer, and reveals the Japanese reference solution with furigana and a compact speaker button. The furigana setting applies to the answer, and the speaker is disabled when its local recording is missing.
-7. With AI autocorrect disabled, the browser makes no OpenAI request. With a session key and autocorrect enabled, one request selects the grammar ratings; they remain editable, and any request failure falls back to manual rating.
-8. Displaying an exercise adds one entry to `jlpt-n5.learning-stats.v1`; submitting it does not increment the counts again.
+7. By default, the browser makes no OpenAI request. With a session key and autocorrect enabled, at most one assessment request selects editable grammar ratings. Any assessment failure falls back to manual rating.
+8. Displaying a catalogue exercise adds one encounter to `jlpt-n5.learning-stats.v1`. AI sentences defer the encounter, attempt and ratings until Next.
 9. The top menu switches between `/grammar`, `/conjugation`, `/hiragana`, `/katakana`, `/kanji`, and `/vocabulary`; Statistics and History open their corresponding views, arrow keys move through the entries, and Escape or an outside click closes it.
 10. Settings opens a modal. Display and audio toggles survive reloads; the OpenAI key survives only reloads in the same tab and autocorrect cannot be enabled without it.
 11. Statistics opens on the current section, counts completed Grammar, Conjugation, Hiragana, Katakana, Kanji, and Vocabulary exercises in the global overview, and includes every scheduled-item rating in its recent results and 14-day chart. Every scheduled section has status filters. History groups attempts by local calendar day, shows seven days at a time, and lazily expands one day with at most 50 attempts per page. Each attempt shows its answer plus green successful and red failed item tags.
@@ -736,12 +741,12 @@ generated yet show the normal unavailable speaker state. Vocabulary filenames
 are derived from their stable IDs, and only files present locally are copied and
 listed as available in the artifact.
 
-## Future personalized generation
+## AI sentences
 
-Personalized exercise generation is not implemented yet. The optional learner
-key currently supports only grammar autocorrection; prepared static lessons stay
-the default. Future generated lessons should conform to the same lesson,
-token, and audio shape and reuse the explicit session-only credential policy.
+Open **Grammar → AI sentences** after reviewing a supported grammar point.
+The [implementation notes](docs/ai-grammar.md) cover the available patterns,
+privacy, validation, cost and fallback to the default catalogue.
+Run `node tests/ai-grammar.test.js` for the offline fixtures.
 
 More detail about the curriculum inventory and its sources is in
 [`data/README.md`](data/README.md).

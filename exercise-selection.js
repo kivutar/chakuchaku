@@ -18,20 +18,24 @@
     const recognitionIdsByGrammarPoint = new Map();
 
     for (const attempt of exerciseHistory) {
-      const exercise = exercisesById.get(attempt?.exerciseId);
+      if (!isCompletedAttempt(attempt)) {
+        continue;
+      }
+      const generated = attempt.source === "ai" && attempt.exerciseId?.startsWith("ai-grammar-");
+      const exercise = generated ? attempt : exercisesById.get(attempt.exerciseId);
 
-      if (!exercise || getExerciseType(exercise) !== "recognition" || !isCompletedAttempt(attempt)) {
+      if (!exercise || getExerciseType(exercise) !== "recognition") {
         continue;
       }
 
       for (const { grammarPointId } of attempt.grammarRatings) {
-        if (!exercise.grammarPointIds.includes(grammarPointId)) {
+        if (!generated && !exercise.grammarPointIds.includes(grammarPointId)) {
           continue;
         }
 
         const exerciseIds = recognitionIdsByGrammarPoint.get(grammarPointId) || new Set();
 
-        exerciseIds.add(exercise.id);
+        exerciseIds.add(generated ? attempt.exerciseId : exercise.id);
         recognitionIdsByGrammarPoint.set(grammarPointId, exerciseIds);
       }
     }
