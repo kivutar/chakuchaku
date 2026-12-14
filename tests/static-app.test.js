@@ -100,68 +100,18 @@ function assertPreparedLesson(lesson, vocabularyById, kanjiById, kanjiByCharacte
 }
 
 test("generated lessons match their authored sources", async () => {
-  const [
-    introductionSource,
-    exerciseSources,
-    introduction,
-    exercises,
-    grammarPoints,
-    vocabulary,
-    kanji,
-    curriculum
-  ] =
-    await Promise.all([
-      readJson("data/source/introduction.json"),
-      readJson("data/source/exercises.json"),
-      readJson("data/introduction.json"),
-      readJson("data/exercises.json"),
-      readJson("data/jlpt-n5-grammar.json"),
-      readJson("data/jlpt-n5-vocabulary.json"),
-      readJson("data/jlpt-n5-kanji.json"),
-      readJson("data/curriculum.json")
-    ]);
+  const [exerciseSources, exercises, grammarPoints, vocabulary, kanji] = await Promise.all([
+    readJson("data/source/exercises.json"),
+    readJson("data/exercises.json"),
+    readJson("data/jlpt-n5-grammar.json"),
+    readJson("data/jlpt-n5-vocabulary.json"),
+    readJson("data/jlpt-n5-kanji.json")
+  ]);
   const grammarPointIds = new Set(grammarPoints.map(({ id }) => id));
   const vocabularyById = new Map(vocabulary.map((entry) => [entry.id, entry]));
   const kanjiById = new Map(kanji.map((entry) => [entry.id, entry]));
   const kanjiByCharacter = new Map(kanji.map((entry) => [entry.character, entry]));
 
-  assert.equal(introduction.id, introductionSource.id);
-  assert.equal(introduction.text, introductionSource.text);
-  assert.equal(introductionSource.vocabularyIds, undefined);
-  assert.equal(introductionSource.kanjiIds, undefined);
-  assert.equal(introductionSource.readings, undefined);
-  assert.equal(introductionSource.glosses, undefined);
-  assert.equal(introduction.tokenOverrides, undefined);
-  assert.deepEqual(introduction.grammarPointIds, introductionSource.grammarPointIds);
-  assert.deepEqual(introduction.grammarHighlights, [
-    { grammarPointId: "no-possession", tokenStart: 5, tokenEnd: 6 },
-    { grammarPointId: "e-direction", tokenStart: 7, tokenEnd: 8 },
-    { grammarPointId: "mashou", tokenStart: 13, tokenEnd: 15 }
-  ]);
-  assertPreparedLesson(introduction, vocabularyById, kanjiById, kanjiByCharacter);
-  const baseLevelRank = curriculum.levels.find(({ id }) => {
-    return id === introductionSource.minimumLevel;
-  }).rank;
-  const requiredVariantLevels = curriculum.levels
-    .filter(({ rank }) => rank > baseLevelRank)
-    .map(({ id }) => id);
-
-  assert.deepEqual(Object.keys(introduction.levelVariants), requiredVariantLevels);
-  assert.equal(
-    introduction.levelVariants.n4.text,
-    introductionSource.levelVariants.n4.text
-  );
-  assert.equal(introduction.levelVariants.n4.minimumLevel, "n4");
-  assert.equal(
-    introduction.levelVariants.n4.tokens.find(({ surface }) => surface === "4")?.reading,
-    "よん"
-  );
-  assertPreparedLesson(
-    { id: "introduction-n4", ...introduction.levelVariants.n4 },
-    vocabularyById,
-    kanjiById,
-    kanjiByCharacter
-  );
   assert.equal(exercises.length, exerciseSources.length);
 
   const potentialExercise = exercises.find(({ id }) => {
@@ -181,7 +131,7 @@ test("generated lessons match their authored sources", async () => {
     exerciseSources, await readJson("data/source/readings.json")
   );
   const sourceById = new Map(resolvedSources.map((exercise) => [exercise.id, exercise]));
-  const ids = new Set([introduction.id]);
+  const ids = new Set();
 
   for (const exercise of exercises) {
     const source = sourceById.get(exercise.id);
@@ -358,15 +308,37 @@ test("the learning interface opts out of browser translation", async () => {
   assert.match(html, /<meta name="google" content="notranslate">/);
 });
 
-test("the welcome lesson follows the selected curriculum level", async () => {
-  const browserCode = await readFile(join(rootDirectory, "app.js"), "utf8");
+test("Grammar starts with an answerable exercise or the reviews-only empty state", async () => {
+  const source = await readFile(join(rootDirectory, "app.js"), "utf8");
+  const lesson = { section: "grammar", id: "cat-under-table" };
+  const shown = [];
+  const context = {
+    currentStudySection: "grammar", lessonRequestId: 0,
+    translationInput: { hidden: true, value: "previous", style: {} },
+    kanjiChoiceGrid: {},
+    pickNextExercise: async () => lesson,
+    displayLesson: (exercise) => shown.push(exercise),
+    displayStudyEmpty: (section) => shown.push(section),
+    console: { error(error) { throw error; } }
+  };
+  const helpers = [
+    ["function createEmptyStudyResult(", "function filterVocabularyThroughStudyLevel("],
+    ["function clearTranslationInput(", "function renderKanjiChoices("],
+    ["function pickExerciseForSection(", "async function loadEligibleDailyReviewItems("],
+    ["function pickNextStudyExercise(", "function resetSpeechAudio("],
+    ["async function displayInitialExercise(", "function displayStudyEmpty("]
+  ].map(([start, end]) => source.slice(source.indexOf(start), source.indexOf(end)));
+  runInNewContext(helpers.join("\n"), context);
 
-  assert.match(browserCode, /const targetLevel = getStudyLevel\(curriculum\)/);
-  assert.match(browserCode, /baseIntroduction\.levelVariants\?\.\[targetLevel\]/);
-  assert.match(
-    browserCode,
-    /\{ \.\.\.baseIntroduction, \.\.\.levelVariant, id: baseIntroduction\.id \}/
-  );
+  await context.displayInitialExercise();
+  assert.deepEqual(shown, [lesson]);
+  assert.equal(context.translationInput.hidden, false);
+  assert.equal(context.translationInput.value, "");
+  assert.equal(context.kanjiChoiceGrid.hidden, true);
+
+  context.pickNextExercise = async () => context.createEmptyStudyResult("grammar");
+  await context.displayInitialExercise();
+  assert.deepEqual(shown, [lesson, "grammar"]);
 });
 
 test("vocabulary variants retain the reading of their actual spelling", async () => {
@@ -532,7 +504,7 @@ test("the main menu links every implemented study route", async () => {
   );
   assert.match(
     browserCode,
-    /async function loadEligibleDailyReviewItems\(\)[\s\S]*?vocabularyById \|\|= entriesById;[\s\S]*?kanjiById \|\|= kanjiEntriesById;/
+    /async function loadExerciseData\(\)[\s\S]*?vocabularyById \|\|= entriesById;\s*kanjiById \|\|= kanjiEntriesById;\s*return validExercises;/
   );
   assert.match(
     browserCode,
@@ -1400,7 +1372,7 @@ test("browser records exercise encounters after loading the stats layer", async 
   ]);
 
   assert.ok(html.indexOf('src="learning-stats.js"') < html.indexOf('src="app.js"'));
-  assert.match(browserCode, /lesson\.id !== introductionId/);
+  assert.match(browserCode, /lesson\.source !== "ai" && !restoring/);
   assert.match(browserCode, /recordExerciseEncounter\(lesson\)/);
   assert.match(
     browserCode,
@@ -1449,11 +1421,10 @@ test("touch devices activate one sentence token at a time", async () => {
   assert.match(styles, /\.is-touch-active::after \{\s+display: block;/);
 });
 
-test("user menu exposes accessible navigation placeholders", async () => {
-  const [html, browserCode, styles] = await Promise.all([
+test("user menu provides keyboard navigation and a link back to the website", async () => {
+  const [html, browserCode] = await Promise.all([
     readFile(join(rootDirectory, "index.html"), "utf8"),
-    readFile(join(rootDirectory, "app.js"), "utf8"),
-    readFile(join(rootDirectory, "styles.css"), "utf8")
+    readFile(join(rootDirectory, "app.js"), "utf8")
   ]);
 
   assert.match(html, /id="profile-menu-button"/);
@@ -1462,10 +1433,6 @@ test("user menu exposes accessible navigation placeholders", async () => {
   assert.match(html, />Settings<[^>]*>/);
   assert.match(html, />Statistics<[^>]*>/);
   assert.match(html, /id="history-menu-item"/);
-  assert.equal((html.match(/href="https:\/\/apps\.apple\.com\/app\/id6803144387"/gu) || []).length, 1);
-  assert.equal((html.match(/href="https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.kivutar\.chakuchaku"/gu) || []).length, 1);
-  assert.match(html, /id="app-download-links"[^>]*web-store-only[^>]*hidden/);
-  assert.equal((html.match(/class="app-download-link"/gu) || []).length, 2);
   assert.match(html, /id="about-menu-item"\s+class="profile-menu-item"\s+href="https:\/\/kivutar\.github\.io\/chakuchaku\/"/);
   assert.match(html, /data-i18n="menu\.about">About<\/span> <span aria-hidden="true">↗<\/span>/);
   assert.match(browserCode, /event\.key === "Escape"/);
@@ -1473,11 +1440,6 @@ test("user menu exposes accessible navigation placeholders", async () => {
   assert.match(browserCode, /handleOutsideProfileMenuClick/);
   assert.match(browserCode, /openActivity\("history"\)/);
   assert.match(browserCode, /document\.title = `\$\{label\} · \$\{t\("app\.title"\)\}`/);
-  assert.match(browserCode, /appDownloadLinks\.hidden = lesson\.id !== introductionId/);
-  assert.match(html, /id="web-marketing-summary"[^>]*web-store-only[^>]*hidden/);
-  assert.match(html, /data-i18n="marketing\.title"/);
-  assert.match(browserCode, /webMarketingSummary\.hidden = lesson\.id !== introductionId/);
-  assert.match(styles, /html\[data-native-platform\] \.web-store-only \{\s+display: none !important;/);
 });
 
 test("settings layer loads before the app and exposes every initial control", async () => {
@@ -2059,9 +2021,8 @@ test("preview serves the committed static application", async () => {
     ["/assets/branding/icon-512.png", "image/png"],
     ["/assets/branding/icon-maskable-512.png", "image/png"],
     ["/assets/branding/apple-touch-icon.png", "image/png"],
-    ["/assets/voices/grammar/introduction.m4a", "audio/mp4"],
+    ["/assets/voices/grammar/cat-under-table.m4a", "audio/mp4"],
     ["/assets/voices/vocab/aa.m4a", "audio/mp4"],
-    ["/data/introduction.json", "application/json"],
     ["/data/curriculum.json", "application/json"],
     ["/data/exercises.json", "application/json"],
     ["/data/vocabulary-examples.json", "application/json"],
@@ -2097,18 +2058,22 @@ test("web entry points welcome visitors while study links open practice directly
   assert.equal(home.body.toString(), index.body.toString());
   assert.match(home.body.toString(), /id="hero-title"/);
   assert.match(home.body.toString(), /href="hiragana"/);
+  assert.match(home.body.toString(), /href="grammar"/);
+  assert.match(home.body.toString(), /href="https:\/\/apps\.apple\.com\/app\/id6803144387"/);
+  assert.match(home.body.toString(), /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.kivutar\.chakuchaku"/);
   assert.doesNotMatch(home.body.toString(), /src="app\.js"/);
   for (const page of [grammar, hiragana]) {
     assert.match(page.body.toString(), /src="app\.js"/);
-    assert.doesNotMatch(page.body.toString(), /id="hero-title"/);
+    assert.doesNotMatch(page.body.toString(), /id="hero-title"|app-download-links|web-marketing-summary|レッスンへようこそ/);
   }
+  assert.equal((await requestStatic("/data/introduction.json")).status, 404);
 });
 
 test("preview exposes no private files or runtime endpoints", async () => {
   const privatePaths = [
     "/.key",
-    "/assets/voices/introduction.m4a",
-    "/data/source/introduction.json",
+    "/assets/voices/cat-under-table.m4a",
+    "/data/source/exercises.json",
     "/scripts/generate-voices.js",
     "/node_modules/ts-fsrs/dist/index.umd.js",
     "/node_modules/wanakana/wanakana.min.js",

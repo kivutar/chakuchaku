@@ -1384,7 +1384,6 @@ if (new Set(mnemonicSourceFiles).size !== mnemonicSourceFiles.length) {
 
 const [
   curriculumManifest,
-  introductionSource,
   authoredExerciseSources,
   vocabularyExampleSources,
   kanjiComponentSources,
@@ -1398,7 +1397,6 @@ const [
   localizedCatalogs
 ] = await Promise.all([
   readJson(join(rootDirectory, "data", "curriculum.json")),
-  readJson(join(sourceDirectory, "introduction.json")),
   readJson(join(sourceDirectory, "exercises.json")),
   readJson(join(sourceDirectory, "vocabulary-examples.json")),
   readJson(join(sourceDirectory, "kanji-components.json")),
@@ -1479,10 +1477,9 @@ const readingCoverage = createReadingCoverage(readingSources, grammarPoints);
 const exerciseSources = resolveExerciseAudioSources(
   resolveReadingGrammarExercises(authoredExerciseSources, readingSources)
 );
-const allSources = [introductionSource, ...exerciseSources];
-const lessonIds = new Set(allSources.map(({ id }) => id));
+const lessonIds = new Set(exerciseSources.map(({ id }) => id));
 
-if (lessonIds.size !== allSources.length) {
+if (lessonIds.size !== exerciseSources.length) {
   throw new Error("Lesson ids must be unique.");
 }
 
@@ -1543,138 +1540,8 @@ errors.push(...validateKanjiMnemonics(
   vocabulary,
   kanjiContexts
 ));
-let introduction;
 const exercises = [];
 const vocabularyExamples = [];
-
-try {
-  introduction = prepareLesson(
-    introductionSource,
-    vocabularyIndex,
-    kanjiIndex,
-    curriculum
-  );
-
-  if (
-    !Array.isArray(introductionSource.grammarPointIds) ||
-    new Set(introductionSource.grammarPointIds).size !==
-      introductionSource.grammarPointIds.length ||
-    introductionSource.grammarPointIds.some((id) => !grammarPointById.has(id))
-  ) {
-    throw new Error("introduction: invalid grammar points.");
-  }
-
-  introduction.grammarPointIds = introductionSource.grammarPointIds;
-  introduction.grammarHighlights = createGrammarHighlights(
-    introduction.text,
-    introduction.grammarPointIds,
-    grammarPointById,
-    vocabularyIndex
-  );
-
-  const introductionRequiredLevel = getRequiredLessonLevel(
-    introduction,
-    grammarPointById,
-    vocabularyIndex,
-    curriculum
-  );
-  introduction.minimumLevel ||= introductionRequiredLevel;
-
-  if (
-    introductionSource.levelVariants !== undefined &&
-    (
-      !introductionSource.levelVariants ||
-      typeof introductionSource.levelVariants !== "object" ||
-      Array.isArray(introductionSource.levelVariants)
-    )
-  ) {
-    throw new Error("introduction: levelVariants must be an object.");
-  }
-
-  const levelVariants = {};
-  const requiredVariantLevels = curriculum.levels
-    .map(({ id }) => id)
-    .filter((level) => {
-      return curriculum.compareLevels(level, introduction.minimumLevel) > 0;
-    });
-  const missingVariantLevels = requiredVariantLevels.filter((level) => {
-    return !Object.hasOwn(introductionSource.levelVariants || {}, level);
-  });
-
-  if (missingVariantLevels.length > 0) {
-    throw new Error(
-      `introduction: missing level variants for ${missingVariantLevels.join(", ")}.`
-    );
-  }
-
-  for (const [level, variantSource] of Object.entries(
-    introductionSource.levelVariants || {}
-  )) {
-    if (
-      !curriculum.hasLevel(level) ||
-      level === "foundation" ||
-      !variantSource ||
-      typeof variantSource !== "object" ||
-      Array.isArray(variantSource) ||
-      typeof variantSource.text !== "string" ||
-      !variantSource.text ||
-      (
-        variantSource.speechText !== undefined &&
-        (typeof variantSource.speechText !== "string" || !variantSource.speechText)
-      )
-    ) {
-      throw new Error(`introduction: invalid ${level} level variant.`);
-    }
-
-    const variant = prepareLesson({
-      ...variantSource,
-      id: `${introductionSource.id}-${level}`,
-      minimumLevel: level,
-      text: variantSource.text
-    }, vocabularyIndex, kanjiIndex, curriculum);
-
-    variant.grammarHighlights = createGrammarHighlights(
-      variant.text,
-      introduction.grammarPointIds,
-      grammarPointById,
-      vocabularyIndex
-    );
-
-    const requiredLevel = getRequiredLessonLevel(
-      { ...variant, grammarPointIds: introduction.grammarPointIds },
-      grammarPointById,
-      vocabularyIndex,
-      curriculum
-    );
-
-    if (
-      curriculum.compareLevels(level, introduction.minimumLevel) <= 0 ||
-      curriculum.compareLevels(level, requiredLevel) < 0 ||
-      variant.grammarHighlights.length !== introduction.grammarPointIds.length
-    ) {
-      throw new Error(`introduction: invalid ${level} level variant coverage.`);
-    }
-
-    const preparedVariant = { ...variant };
-
-    delete preparedVariant.id;
-
-    levelVariants[level] = preparedVariant;
-  }
-
-  if (Object.keys(levelVariants).length > 0) {
-    introduction.levelVariants = levelVariants;
-  }
-
-  // The welcome sentence names the JLPT itself. Its incidental vocabulary may
-  // belong to a later study level, but it must remain visible to every learner.
-
-  if (introduction.grammarHighlights.length !== introduction.grammarPointIds.length) {
-    throw new Error("introduction: every grammar point needs an unambiguous highlight.");
-  }
-} catch (error) {
-  errors.push(error.message);
-}
 
 for (const exercise of exerciseSources) {
   try {
@@ -1737,7 +1604,6 @@ await Promise.all([
   writeOrCheckJson(join(rootDirectory, "data", "readings.json"), readings),
   writeOrCheckJson(join(rootDirectory, "data", "reading-coverage.json"), readingCoverage),
   writeOrCheckFile(join(rootDirectory, "data", "reading-coverage.md"), formatReadingCoverage(readingCoverage)),
-  writeOrCheckJson(join(rootDirectory, "data", "introduction.json"), introduction),
   writeOrCheckJson(join(rootDirectory, "data", "exercises.json"), exercises),
   writeOrCheckJson(
     join(rootDirectory, "data", "vocabulary-examples.json"),
@@ -1770,5 +1636,5 @@ await Promise.all([
 ]);
 
 console.log(
-  `${checkOnly ? "Checked" : "Prepared"} ${exercises.length + 1} static lessons.`
+  `${checkOnly ? "Checked" : "Prepared"} ${exercises.length} static lessons.`
 );

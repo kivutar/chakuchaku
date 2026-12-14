@@ -124,7 +124,6 @@ const publicFiles = new Map([
     "/vendor/capacitor-share.js",
     ["node_modules/@capacitor/share/dist/plugin.js", "text/javascript; charset=utf-8"]
   ],
-  ["/data/introduction.json", ["data/introduction.json", "application/json; charset=utf-8"]],
   ["/data/curriculum.json", ["data/curriculum.json", "application/json; charset=utf-8"]],
   ["/data/exercises.json", ["data/exercises.json", "application/json; charset=utf-8"]],
   [

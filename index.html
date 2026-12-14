@@ -98,6 +98,7 @@
         // The default English manifest remains available when storage is blocked.
       }
     </script>
+    <link rel="icon" href="assets/branding/icon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png">
     <link rel="stylesheet" href="styles.css">
     <script src="vendor/capacitor.js"></script>
@@ -835,11 +836,7 @@
             <h2 id="new-grammar-title" class="new-grammar-title"></h2>
             <ul id="new-grammar-points" class="new-grammar-points"></ul>
           </section>
-          <p
-            id="lesson-sentence"
-            class="lesson-sentence"
-            aria-label="日本語能力試験N5のレッスンへようこそ。さあ、始めましょう。"
-          ></p>
+          <p id="lesson-sentence" class="lesson-sentence"></p>
           <div id="kana-guidance" class="kana-guidance" hidden>
             <span id="kana-written-form" class="kana-written-form" lang="ja"></span>
             <span id="kana-guidance-divider" class="kana-guidance-divider" aria-hidden="true">·</span>
@@ -961,48 +958,9 @@
           id="action-button"
           class="action-button lesson-control"
           type="button"
-        >次へ</button>
+        ></button>
         <button id="ai-grammar-another" type="button" class="ai-grammar-link lesson-control"
           data-i18n="aiGrammar.another" hidden>Another context</button>
-        <div
-          id="app-download-links"
-          class="app-download-links web-store-only lesson-control"
-          hidden
-        >
-          <a
-            class="app-download-link"
-            href="https://apps.apple.com/app/id6803144387"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Download ChakuChaku on the App Store (opens in a new tab)"
-            data-i18n-aria-label="marketing.appStoreNewTab"
-          >App Store <span aria-hidden="true">↗</span></a>
-          <a
-            class="app-download-link"
-            href="https://play.google.com/store/apps/details?id=com.kivutar.chakuchaku"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Download ChakuChaku on Google Play (opens in a new tab)"
-            data-i18n-aria-label="marketing.googlePlayNewTab"
-          >
-            Google Play <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-        <section
-          id="web-marketing-summary"
-          class="web-marketing-summary web-store-only lesson-control"
-          aria-labelledby="web-marketing-title"
-          data-user-language
-          hidden
-        >
-          <h1 id="web-marketing-title" data-i18n="marketing.title">
-            Japanese practice for JLPT N5
-          </h1>
-          <p data-i18n="marketing.summary">
-            Study Hiragana, Katakana, Kanji, vocabulary, grammar, and conjugation with adaptive
-            spaced repetition, audio, and progress stored on your device.
-          </p>
-        </section>
       </div>
     </main>
   </body>

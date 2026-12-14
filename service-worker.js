@@ -68,7 +68,6 @@ const shellPaths = [
   "assets/branding/icon-512.png",
   "assets/branding/icon-maskable-512.png",
   "assets/branding/apple-touch-icon.png",
-  "data/introduction.json",
   "data/exercises.json",
   "data/readings.json",
   "data/vocabulary-examples.json",
@@ -132,14 +131,29 @@ async function networkFirst(request) {
 
     return response;
   } catch {
-    const cached = await cache.match(request, { ignoreSearch: true });
+    let cached = await cache.match(request, { ignoreSearch: true });
+
+    if (request.mode === "navigate") {
+      // Pages redirects /grammar to /grammar/. addAll stores the final HTML
+      // under the original key, but navigations reject a followed redirect.
+      const url = new URL(request.url);
+      if (!cached && url.pathname.endsWith("/")) {
+        cached = await cache.match(url.origin + url.pathname.slice(0, -1));
+      }
+      cached ||= await cache.match(scopedUrl("grammar"));
+
+      if (cached?.redirected && cached.url.startsWith(self.registration.scope)) {
+        const destination = new URL(cached.url);
+        if (destination.pathname !== url.pathname) {
+          destination.search = url.search;
+          return Response.redirect(destination);
+        }
+        return new Response(cached.body, cached);
+      }
+    }
 
     if (cached) {
       return cached;
-    }
-
-    if (request.mode === "navigate") {
-      return cache.match(scopedUrl("grammar"));
     }
 
     throw new Error(`No offline response is available for ${request.url}`);

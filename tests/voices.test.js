@@ -38,8 +38,7 @@ async function listM4aFiles(directory, relativeDirectory) {
 }
 
 test("every available AAC/M4A voice is referenced and valid", async () => {
-  const [introduction, exercises, vocabulary, kanjiContexts, conjugationCurriculum, readings] = await Promise.all([
-    readJson("data/introduction.json"),
+  const [exercises, vocabulary, kanjiContexts, conjugationCurriculum, readings] = await Promise.all([
     readJson("data/exercises.json"),
     readJson("data/jlpt-n5-vocabulary.json"),
     readJson("data/kanji-contexts.json"),
@@ -48,8 +47,6 @@ test("every available AAC/M4A voice is referenced and valid", async () => {
   ]);
 
   const lessons = [
-    introduction,
-    ...Object.values(introduction.levelVariants || {}),
     ...exercises,
     ...readings.flatMap(({ sentences }) => sentences)
   ];

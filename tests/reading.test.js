@@ -1005,11 +1005,9 @@ test("borrowed exercises are selected normally and train existing grammar units 
 });
 
 test("borrowed sentences never trigger duplicate lesson voice generation or bypass reading exclusions", async () => {
-  const [introduction, exercises] = await Promise.all([
-    readJson("data/source/introduction.json"), readJson("data/source/exercises.json")
-  ]);
-  const lessons = createLessonVoiceItems(introduction, exercises);
-  assert.equal(lessons.length, 1 + Object.keys(introduction.levelVariants).length +
+  const exercises = await readJson("data/source/exercises.json");
+  const lessons = createLessonVoiceItems(exercises);
+  assert.equal(lessons.length,
     exercises.filter((exercise) => exercise.readingSentenceId === undefined &&
       exercise.audioSourceId === undefined).length);
   assert.ok(lessons.every((item) => item.readingSentenceId === undefined &&

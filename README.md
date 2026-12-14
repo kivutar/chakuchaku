@@ -25,8 +25,9 @@ Filipino and Vietnamese are available through the FIL and VI buttons or
 `?lang=fil` and `?lang=vi`, respectively; the study
 app and its learning content remain available in English and French. Its source is
 `landing.html`, `landing.css`, and `landing.js`. Study routes such as `/grammar`
-and `/hiragana` continue to open the app directly. `npm start` serves the landing
-page at `/`; `npm run build:static` includes it as the published homepage.
+and `/hiragana` open directly on an exercise selected for the learner’s level,
+pace and review history. `npm start` serves the landing page at `/`.
+`npm run build:static` includes it as the published homepage.
 `npm run build:native` (also used by `native:sync` and iOS releases) keeps the
 study app as the native launch screen. The existing `index.html` remains the
 shared source for study routes and native launches.
@@ -140,7 +141,6 @@ Development-time generation is split from the browser runtime:
 
 | Path | Purpose | Git status |
 | --- | --- | --- |
-| `data/source/introduction.json` | Authored introduction and optional ambiguity overrides | Committed |
 | `data/source/exercises.json` | Authored exercises, solutions, grammar references, and optional ambiguity overrides | Committed |
 | `data/jlpt-n5-grammar.json` | Canonical flat grammar inventory, retaining its legacy filename | Committed |
 | `data/jlpt-n5-conjugation.json` | Curated verbs/adjectives and their inflection classes | Committed |
@@ -162,7 +162,6 @@ Development-time generation is split from the browser runtime:
 | `data/source/locales/fr/n4-kanji-mnemonics.json` | Original French mnemonic layer for the N4 kanji delta | Committed |
 | `data/kanji-mnemonics.json` | Generated browser-ready English mnemonic catalogue | Committed |
 | `data/locales/fr/kanji-mnemonics.json` | Generated browser-ready French mnemonic catalogue | Committed |
-| `data/introduction.json` | Generated browser-ready introduction with tokens | Committed |
 | `data/exercises.json` | Generated browser-ready exercises with tokens | Committed |
 | `srs.js` | Local FSRS card persistence and grammar-point scheduling | Committed |
 | `learning-stats.js` | Versioned local encounter history and aggregate counters | Committed |
@@ -485,18 +484,14 @@ conjugation point and every unique vocabulary and curriculum kanji ID referenced
 by that exercise. Submitting records the exercise, answer, and submission
 timestamp in history; advancing after self-assessment adds editable grammar
 outcomes to that same attempt, while mechanical results are recorded on submit.
-The introduction, character reveal, solution rendering, and audio
-playback do not add encounters. Repeating an exercise later adds another
-encounter.
+The first catalogue exercise on opening Grammar counts as an encounter.
+Revealing characters, displaying the solution and playing audio do not add
+encounters. Repeating an exercise later adds another encounter.
 
 Before that first encounter is recorded, a recognition prompt highlights any
-new grammar pattern whose token range could be derived unambiguously. Hovering
-it shows the canonical pattern and short English meaning. The aid is shown only
-for that grammar point's first presentation; later visits use the normal token
-behavior. Abstract structures and ambiguous matches are deliberately left
-unmarked instead of guessing at a sentence span.
-The introduction is the exception: its `の`, `へ`, and `ましょう` grammar aids
-remain highlighted every time it is displayed and never count as encounters.
+new grammar pattern whose token range could be derived unambiguously.
+An explanation above the sentence introduces each new point, including
+abstract patterns with no clear span. Later visits use the normal token behavior.
 
 The data is stored under `jlpt-n5.learning-stats.v1` in browser local storage:
 
@@ -662,11 +657,11 @@ word-length checks used during generation.
 
 For a browser check, run `npm start` and verify:
 
-1. The introduction draws character by character; furigana follows its kanji.
+1. Open `/grammar` with a fresh profile. A Japanese exercise appears immediately, with notes above the sentence for new grammar.
 2. The speaker button appears after the sentence and plays the same recording on repeated clicks; it is disabled and grey when that lesson has no local narration.
-3. `次へ` fades to an exercise, then the translation field and `送信` appear and the field receives focus.
-4. Hovering, clicking, or tapping colors a revealed token; only one selected token remains active, and selecting elsewhere dismisses it. Nouns, verbs, adjectives, adverbs, and interjections show English tooltips. On a grammar point's first encounter, its unambiguous sentence span stays highlighted and shows a grammar tooltip even when translation tooltips are disabled; reload the page to confirm that it does not appear twice.
-5. `送信` reveals the prepared solution and an always-visible assessed-grammar list. `次へ` remains disabled until every point is marked `できなかった` or `できた`.
+3. The translation field receives focus and the first action is Submit.
+4. Hovering, clicking, or tapping colors a revealed token. Only one selected token stays active, and selecting elsewhere dismisses it. New grammar explanations remain available even with translation tooltips disabled.
+5. Submit reveals the prepared solution and assessed grammar points. Next remains disabled until every point has a rating.
 6. With `?type=production`, every exercise shows an English prompt, accepts a Japanese answer, and reveals the Japanese reference solution with furigana and a compact speaker button. The furigana setting applies to the answer, and the speaker is disabled when its local recording is missing.
 7. By default, the browser makes no OpenAI request. With a session key and autocorrect enabled, at most one assessment request selects editable grammar ratings. Any assessment failure falls back to manual rating.
 8. Displaying a catalogue exercise adds one encounter to `jlpt-n5.learning-stats.v1`. AI sentences defer the encounter, attempt and ratings until Next.

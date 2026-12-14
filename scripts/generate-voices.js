@@ -496,29 +496,17 @@ async function requestSpeech(apiKey, speechRequest) {
 }
 
 async function readLessonSources() {
-  const [introduction, exercises] = await Promise.all([
-    readFile(join(sourceDirectory, "introduction.json"), "utf8"),
-    readFile(join(sourceDirectory, "exercises.json"), "utf8")
-  ]);
+  const exercises = await readFile(join(sourceDirectory, "exercises.json"), "utf8");
 
-  return createLessonVoiceItems(JSON.parse(introduction), JSON.parse(exercises));
+  return createLessonVoiceItems(JSON.parse(exercises));
 }
 
-export function createLessonVoiceItems(introductionSource, exercises) {
-  const introductionVariants = Object.entries(
-    introductionSource.levelVariants || {}
-  ).map(([level, variant]) => ({
-    ...variant,
-    id: `${introductionSource.id}-${level}`,
-    minimumLevel: level
-  }));
-
+export function createLessonVoiceItems(exercises) {
   // Shared grammar voices are generated only through their audio owner.
   // Reading voices retain their own generation target and retry exclusions.
-  return [introductionSource, ...introductionVariants,
-    ...resolveExerciseAudioSources(exercises).filter((exercise) => (
-      exercise.readingSentenceId === undefined && exercise.audioSourceId === undefined
-    ))];
+  return resolveExerciseAudioSources(exercises).filter((exercise) => (
+    exercise.readingSentenceId === undefined && exercise.audioSourceId === undefined
+  ));
 }
 
 export function createReadingVoiceItems(passages) {

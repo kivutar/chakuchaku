@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import { runInNewContext } from "node:vm";
 
 const rootDirectory = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -125,8 +126,46 @@ test("service worker pre-caches the app shell but loads voices on demand", async
   assert.match(source, /request\.headers\.has\("range"\)/);
   assert.match(source, /request\.method === "HEAD"/);
   assert.match(buildSource, /"available-voices\.json"/);
-  assert.match(buildSource, /Object\.values\(introduction\.levelVariants \|\| \{\}\)/);
+  assert.ok(!shellPaths.includes("data/introduction.json"));
+  assert.doesNotMatch(buildSource, /introduction\.json/);
   assert.match(buildSource, /"assets\/store\/google-play\/feature-graphic\.png"/);
   assert.match(buildSource, /getVocabularyVoicePath\(entry, wanakana\)/);
   assert.match(buildSource, /JSON\.stringify\(copiedVoicePaths\.sort\(\), null, 2\)/);
+});
+
+test("offline Grammar opens the cached Pages route with or without a trailing slash", async () => {
+  const source = await readFile(join(rootDirectory, "service-worker.js"), "utf8");
+  const scope = "https://example.org/chakuchaku/";
+  const cache = {
+    async match(request, { ignoreSearch } = {}) {
+      const url = new URL(request.url || request);
+      if (ignoreSearch) url.search = "";
+      if (url.href !== scope + "grammar") return;
+      const html = new Response("<main>Grammar</main>", {
+        headers: { "Content-Type": "text/html" }
+      });
+      return Object.defineProperties(html, {
+        redirected: { value: true },
+        url: { value: scope + "grammar/" }
+      });
+    }
+  };
+  const context = {
+    URL, Response,
+    self: { registration: { scope }, addEventListener() {} },
+    caches: { open: async () => cache },
+    fetch: async () => { throw new Error("offline"); }
+  };
+  runInNewContext(source, context);
+
+  const redirect = await context.networkFirst({
+    url: scope + "grammar?type=production", mode: "navigate"
+  });
+  assert.equal(redirect.status, 302);
+  const url = redirect.headers.get("location");
+  assert.equal(url, scope + "grammar/?type=production");
+  const page = await context.networkFirst({ url, mode: "navigate" });
+  assert.equal(page.redirected, false);
+  assert.equal(page.headers.get("content-type"), "text/html");
+  assert.equal(await page.text(), "<main>Grammar</main>");
 });

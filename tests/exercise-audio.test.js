@@ -85,12 +85,11 @@ test("every shared grammar card uses its owner's existing recording and preserve
 
 test("every grammar and reading sentence has a nonempty local recording", async () => {
   const readJson = path => readFile(new URL(`../${path}`, import.meta.url), "utf8").then(JSON.parse);
-  const [introduction, exercises, readings] = await Promise.all([
-    readJson("data/introduction.json"), readJson("data/exercises.json"),
+  const [exercises, readings] = await Promise.all([
+    readJson("data/exercises.json"),
     readJson("data/readings.json")
   ]);
   const sentences = [
-    introduction, ...Object.values(introduction.levelVariants || {}),
     ...exercises, ...readings.flatMap(passage => passage.sentences)
   ];
   for (const audio of new Set(sentences.map(sentence => sentence.audio))) {

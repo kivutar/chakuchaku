@@ -14,13 +14,12 @@ function getLessonText(lesson) {
   return lesson.speechText || (lesson.type === "production" ? lesson.solution : lesson.text);
 }
 
-const [introduction, exercises, voiceFiles] = await Promise.all([
-  readJson("data/source/introduction.json"),
+const [exercises, voiceFiles] = await Promise.all([
   readJson("data/source/exercises.json"),
   readdir(voiceDirectory)
 ]);
 const textById = new Map(
-  [introduction, ...exercises.filter((exercise) => exercise.readingSentenceId === undefined)]
+  exercises.filter((exercise) => exercise.readingSentenceId === undefined)
     .map((lesson) => [lesson.id, getLessonText(lesson)])
 );
 const wavFiles = voiceFiles.filter((file) => file.endsWith(".wav")).sort();

@@ -68,7 +68,6 @@ const staticFiles = [
   "licenses/KANJIDIC2-NOTICE.txt",
   "licenses/KanjiVG-CC-BY-SA-3.0.txt",
   "licenses/KanjiVG-NOTICE.txt",
-  "data/introduction.json",
   "data/exercises.json",
   "data/readings.json",
   "data/vocabulary-examples.json",
@@ -160,8 +159,7 @@ for (const route of [
   await writeFile(join(routeDirectory, "index.html"), routeHtml);
 }
 
-const [introduction, exercises, vocabulary, kanjiContexts, conjugationCurriculum, readings] = await Promise.all([
-  readFile(join(rootDirectory, "data", "introduction.json"), "utf8").then(JSON.parse),
+const [exercises, vocabulary, kanjiContexts, conjugationCurriculum, readings] = await Promise.all([
   readFile(join(rootDirectory, "data", "exercises.json"), "utf8").then(JSON.parse),
   readFile(join(rootDirectory, "data", "jlpt-n5-vocabulary.json"), "utf8").then(JSON.parse),
   readFile(join(rootDirectory, "data", "kanji-contexts.json"), "utf8").then(JSON.parse),
@@ -179,11 +177,7 @@ const conjugationExercises = globalThis.JlptN5Conjugation.createExercisePool(
 validateConjugationVoicePaths(conjugationExercises, wanakana);
 
 const voicePaths = [...new Set([
-  ...[
-    introduction,
-    ...Object.values(introduction.levelVariants || {}),
-    ...exercises
-  ].map(({ audio }) => audio),
+  ...exercises.map(({ audio }) => audio),
   ...readings.flatMap(({ sentences }) => sentences.map(({ audio }) => audio)),
   ...vocabularyVoiceEntries.map((entry) => getVocabularyVoicePath(entry, wanakana)),
   ...conjugationExercises.map((exercise) => getConjugationVoicePath(exercise, wanakana))

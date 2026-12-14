@@ -1,4 +1,3 @@
-const introductionId = "introduction";
 const studySections = new Set([
   "course",
   "review",
@@ -121,8 +120,6 @@ const productionGuidance = document.querySelector("#production-guidance");
 const productionGrammarTargets = document.querySelector("#production-grammar-targets");
 const speakButton = document.querySelector("#speak-button");
 const actionButton = document.querySelector("#action-button");
-const appDownloadLinks = document.querySelector("#app-download-links");
-const webMarketingSummary = document.querySelector("#web-marketing-summary");
 const translationInput = document.querySelector("#translation-input");
 const kanjiChoiceGrid = document.querySelector("#kanji-choice-grid");
 const solutionElement = document.querySelector("#solution");
@@ -2734,10 +2731,6 @@ function getNewGrammarPointIds(lesson) {
     return [];
   }
 
-  if (lesson.id === introductionId) {
-    return lesson.grammarPointIds;
-  }
-
   const encounteredGrammarPoints = globalThis.JlptN5Stats.readLearningStats().grammarPoints;
 
   return lesson.grammarPointIds.filter((id) => {
@@ -3378,6 +3371,7 @@ async function loadExerciseData() {
   grammarPointById = new Map(
     grammarPoints.map((grammarPoint) => [grammarPoint.id, grammarPoint])
   );
+  vocabularyById ||= entriesById;
   kanjiById ||= kanjiEntriesById;
   return validExercises;
 }
@@ -3876,12 +3870,6 @@ async function loadEligibleDailyReviewItems() {
     conjugationDataPromise
   ]);
 
-  // Grammar renderers resolve vocabulary hints and token metadata through
-  // these shared maps. Unlike the grammar route, Review has no introduction
-  // screen that would initialize them before its first exercise.
-  vocabularyById ||= entriesById;
-  kanjiById ||= kanjiEntriesById;
-
   const hiraganaPool = prepareHiraganaWords(entriesById);
   const katakanaPool = prepareKatakanaWords(entriesById);
   const vocabularyPool = prepareVocabularyItems(entriesById);
@@ -4005,8 +3993,7 @@ async function displayCourseOverview() {
   for (const element of [
     sentenceElement, newGrammarGuidance, reviewComplete, studyEmpty, exerciseKindLabel, kanaGuidance,
     kanjiGuidance, vocabularyGuidance, conjugationGuidance, productionGuidance,
-    translationInput, kanjiChoiceGrid, speakButton, actionButton,
-    appDownloadLinks, webMarketingSummary
+    translationInput, kanjiChoiceGrid, speakButton, actionButton
   ]) {
     element.hidden = true;
   }
@@ -4429,7 +4416,6 @@ function showGrammarLesson(lesson, draft = "", restoring = false) {
   ++lessonRequestId;
   displayLesson(lesson, { restoring });
   configureAnswerControls(lesson);
-  translationInput.hidden = lesson.id === introductionId;
   translationInput.value = draft;
   resizeTranslationInput();
   actionButton.disabled = false;
@@ -4622,11 +4608,7 @@ function displayLesson(lesson, { restoring = false } = {}) {
   solutionElement.classList.remove("is-visible");
   solutionElement.textContent = "";
   sentenceElement.classList.toggle("is-single-kana", isSingleKatakana);
-  actionButton.textContent = lesson.id === introductionId
-    ? t("common.next")
-    : t("common.submit");
-  appDownloadLinks.hidden = lesson.id !== introductionId;
-  webMarketingSummary.hidden = lesson.id !== introductionId;
+  actionButton.textContent = t("common.submit");
   setKanaInputMode(
     isKanjiToReading
       ? "hiragana"
@@ -4839,7 +4821,7 @@ function displayLesson(lesson, { restoring = false } = {}) {
       })
     );
 
-  if (lesson.id !== introductionId && lesson.source !== "ai" && !restoring) {
+  if (lesson.source !== "ai" && !restoring) {
     globalThis.JlptN5Stats?.recordExerciseEncounter(lesson);
   }
 
@@ -4851,121 +4833,23 @@ function displayLesson(lesson, { restoring = false } = {}) {
   revealControlsAfter(sentenceDrawDuration);
 }
 
-async function displayInitialLesson() {
+async function displayInitialExercise() {
   const requestId = ++lessonRequestId;
 
   try {
-    const [curriculum, baseIntroduction, entriesById] = await Promise.all([
-      curriculumDataPromise,
-      fetchJson("data/introduction.json"),
-      vocabularyDataPromise,
-      exerciseDataPromise
-    ]);
-    const targetLevel = getStudyLevel(curriculum);
-    const levelVariant = baseIntroduction.levelVariants?.[targetLevel];
-    const introduction = levelVariant
-      ? { ...baseIntroduction, ...levelVariant, id: baseIntroduction.id }
-      : baseIntroduction;
+    const exercise = await pickNextStudyExercise();
 
-    if (
-      !curriculum.isAvailable(introduction.minimumLevel, targetLevel) ||
-      !Array.isArray(introduction.tokens) ||
-      introduction.tokens.map(({ surface }) => surface).join("") !== introduction.text ||
-      !Array.isArray(introduction.grammarHighlights)
-    ) {
-      throw new Error("The introduction has invalid prepared tokens.");
+    if (requestId !== lessonRequestId) {
+      return;
     }
-
-    if (requestId === lessonRequestId) {
-      vocabularyById = entriesById;
-      displayLesson(introduction);
-    }
-  } catch (error) {
-    console.error(error);
-  }
-}
-
-async function displayInitialHiraganaExercise() {
-  const requestId = ++lessonRequestId;
-
-  try {
-    const exercise = await pickNextHiraganaExercise();
-
-    if (requestId === lessonRequestId) {
-      displayLesson(exercise);
-      clearTranslationInput();
-      configureAnswerControls(exercise);
-    }
-  } catch (error) {
-    console.error(error);
-  }
-}
-
-async function displayInitialKatakanaExercise() {
-  const requestId = ++lessonRequestId;
-
-  try {
-    const exercise = await pickNextKatakanaExercise();
-
-    if (requestId === lessonRequestId) {
-      displayLesson(exercise);
-      clearTranslationInput();
-      configureAnswerControls(exercise);
-    }
-  } catch (error) {
-    console.error(error);
-  }
-}
-
-async function displayInitialKanjiExercise() {
-  const requestId = ++lessonRequestId;
-
-  try {
-    const exercise = await pickNextKanjiExercise();
-
-    if (requestId === lessonRequestId && isEmptyStudyResult(exercise)) {
+    if (isEmptyStudyResult(exercise)) {
       displayStudyEmpty(exercise.section);
-    } else if (requestId === lessonRequestId) {
-      displayLesson(exercise);
-      clearTranslationInput();
-      configureAnswerControls(exercise);
+      return;
     }
-  } catch (error) {
-    console.error(error);
-  }
-}
 
-async function displayInitialVocabularyExercise() {
-  const requestId = ++lessonRequestId;
-
-  try {
-    const exercise = await pickNextVocabularyExercise();
-
-    if (requestId === lessonRequestId && isEmptyStudyResult(exercise)) {
-      displayStudyEmpty(exercise.section);
-    } else if (requestId === lessonRequestId) {
-      displayLesson(exercise);
-      clearTranslationInput();
-      configureAnswerControls(exercise);
-    }
-  } catch (error) {
-    console.error(error);
-  }
-}
-
-async function displayInitialConjugationExercise() {
-  const requestId = ++lessonRequestId;
-
-  try {
-    const exercise = await pickNextConjugationExercise();
-
-    if (requestId === lessonRequestId && isEmptyStudyResult(exercise)) {
-      displayStudyEmpty(exercise.section);
-    } else if (requestId === lessonRequestId) {
-      displayLesson(exercise);
-      clearTranslationInput();
-      configureAnswerControls(exercise);
-    }
+    displayLesson(exercise);
+    clearTranslationInput();
+    configureAnswerControls(exercise);
   } catch (error) {
     console.error(error);
   }
@@ -4995,8 +4879,6 @@ function displayStudyEmpty(section) {
   kanjiChoiceGrid.hidden = true;
   speakButton.hidden = true;
   actionButton.hidden = true;
-  appDownloadLinks.hidden = true;
-  webMarketingSummary.hidden = true;
   solutionElement.classList.remove("is-visible");
   solutionElement.replaceChildren();
   setSpeakButtonState("unavailable");
@@ -6375,11 +6257,6 @@ function handleAction() {
     return;
   }
 
-  if (currentLesson.id === introductionId) {
-    void showNextExercise();
-    return;
-  }
-
   if (exerciseSubmitted) {
     if (currentLesson.source === "ai") {
       if (resultReviewRecorded || grammarRatings.size !== currentLesson.grammarPointIds.length) return;
@@ -6804,18 +6681,8 @@ async function startApp() {
       await displayCourseOverview();
     } else if (currentStudySection === "review") {
       await displayInitialReviewExercise();
-    } else if (currentStudySection === "hiragana") {
-      await displayInitialHiraganaExercise();
-    } else if (currentStudySection === "katakana") {
-      await displayInitialKatakanaExercise();
-    } else if (currentStudySection === "kanji") {
-      await displayInitialKanjiExercise();
-    } else if (currentStudySection === "vocabulary") {
-      await displayInitialVocabularyExercise();
-    } else if (currentStudySection === "conjugation") {
-      await displayInitialConjugationExercise();
     } else {
-      await displayInitialLesson();
+      await displayInitialExercise();
     }
   } finally {
     await dismissLoadingScreen();

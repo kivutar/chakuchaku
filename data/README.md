@@ -555,7 +555,7 @@ Sources and licences:
 
 ## Static lesson assets
 
-Authored introduction and exercise data lives in `source/`. Lessons do not
+Authored exercises live in `source/`. Lessons do not
 contain local vocabulary lists, readings, or gloss maps. Run `npm run content`
 after editing them. This tokenizes every sentence, searches the full dictionary,
 narrows candidates by part of speech, and writes the discovered vocabulary IDs
