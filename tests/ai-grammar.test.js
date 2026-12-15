@@ -322,6 +322,57 @@ for (const [ids, candidates, japanese] of examples) {
   });
 }
 
+test("overlapping targets can start inside a conjugation without changing readings or grading", async () => {
+  const plan = select(["te-oku", "te-kudasai"]);
+  const candidate = structuredClone(prepare[0]);
+  candidate.tokens = tokens("電車/でんしゃ/電車 の 切符/きっぷ/切符 を 買って/かって/買う おいて ください 。");
+  const calls = [];
+  const [lesson] = await generate(plan, [candidate], { calls });
+  assert.equal(calls.length, 2);
+  assert.equal(lesson.text, "電車の切符を買っておいてください。");
+  assert.equal(lesson.tokens[4].reading, "かって");
+  assert.deepEqual(lesson.grammarHighlights.map((span) => span.fragment), ["ておいて", "てください"]);
+  const grammarPoints = lesson.grammarPointIds.map((id) => data.grammarPointById.get(id));
+  await globalThis.JlptN5AutoCorrect.assessGrammarPoints({
+    apiKey: "test-key", lesson, grammarPoints, userAnswer: "Je ne sais pas.", locale: "fr",
+    fetchImpl: async (url, options) => {
+      const { grammar } = JSON.parse(JSON.parse(options.body).input);
+      assert.deepEqual(grammar.map((p) => p.expression), ["ておいて", "てください"]);
+      return { ok: true, json: async () => ({
+        status: "completed", output: [{ type: "message", content: [
+          { type: "output_text", text: JSON.stringify({ outcomes: ["again", "again"] }) }
+        ] }]
+      }) };
+    }
+  });
+  candidate.highlights[0].fragment = "て";
+  assert.deepEqual(await generate(plan, [candidate]), []);
+  candidate.highlights[0].fragment = "車";
+  assert.deepEqual(await generate(plan, [candidate]), []);
+});
+
+test("derive omitted kana readings and match French hint typography without changing the displayed text", async () => {
+  const plan = select(["te-oku", "te-kudasai"], { forcedExerciseType: "production" });
+  const candidate = structuredClone(prepare[1]);
+  candidate.tokens[1].reading = "";
+  candidate.tokens.at(-1).surface = "!";
+  candidate.fr.text = "Laisse la fenêtre de la salle de classe ouverte, s’il te plaît !";
+  const [lesson] = await generate(plan, [candidate]);
+  assert.equal(lesson.solution, "教室の窓を開けておいてください！");
+  assert.equal(lesson.tokens[1].reading, "の");
+  assert.equal(lesson.text, candidate.fr.text);
+  assert.equal(lesson.promptVocabularyHints[0].word, "salle de classe");
+  assert.equal(split(lesson.text, lesson.promptVocabularyHints, "fr").filter((p) => p.hint).length, 3);
+  candidate.tokens[0].reading = "";
+  assert.deepEqual(await generate(plan, [candidate]), []);
+  const letter = structuredClone(finish[1]);
+  letter.fr.hints.find((h) => h.word === "écrire").word = "d'écrire";
+  const advanced = select(examples[2][0], { forcedExerciseType: "production",
+    exerciseHistory: practice("wa-topic", 10, "good", "production") });
+  const [production] = await generate(advanced, [letter]);
+  assert.equal(production.promptVocabularyHints[2].word, "d’écrire");
+});
+
 test("unusable candidates never trigger a second request", async () => {
   const plan = select(["te-oku", "te-kudasai"]);
   for (const mutate of [
@@ -379,6 +430,108 @@ test("deduplicate against catalogue and recent history in either direction, fail
     signal: controller.signal, onReview: () => controller.abort(), calls
   }), { name: "AbortError" });
   assert.equal(calls.length, 1);
+});
+
+function practiceSession() {
+  const button = () => ({ focus() {} });
+  const context = {
+    AbortController, window: { setTimeout, clearTimeout }, navigator: { onLine: true },
+    t: (key) => key, getUserLocale: () => "fr", splitPlainSentenceWithHints: split,
+    aiSession: { catalogue, seen: new Map() }, openAiApiKey: "test", forcedExerciseType: "recognition",
+    currentLesson: { section: "grammar" }, resultReviewRecorded: false, aiRequest: undefined,
+    aiDialog: { open: true, close() { this.open = false; }, showModal() { this.open = true; } },
+    aiCancel: button(), aiStatus: {}, aiRetry: button(), aiConfirm: button(),
+    mainElement: {}, profileMenuContainer: {}, aiLoader: { hidden: true },
+    aiProgress: button(), aiAnother: button(), actionButton: button(),
+    cancelAutoCorrect() {}, recorded: 0, exerciseSubmitted: false,
+    JlptN5Srs: { readSrsData: () => ({ cards: { "stem-dasu": due }, vocabularyCards }) },
+    JlptN5Stats: { readLearningStats: () => ({ exerciseHistory: [] }) },
+    JlptN5AiGrammar: { ...ai, generate: async () => [] },
+    getJapaneseText: (l) => l.text
+  };
+  runInNewContext(source.slice(source.indexOf("function showAiDialog("), source.indexOf("function toggleAiGrammar("))
+    + source.slice(source.indexOf("function handleAction("), source.indexOf("function handleTranslationInputKeydown(")), context);
+  context.recordCurrentGrammarReviews = () => context.recorded++;
+  context.showGrammarLesson = (lesson) => {
+    context.currentLesson = lesson;
+    context.resultReviewRecorded = false;
+  };
+  return context;
+}
+
+test("after Next a failed generation can use the unused reviewed alternative exactly once", async () => {
+  const ctx = practiceSession();
+  const lessons = await generate(select(["stem-dasu"]), sudden);
+  let requests = 0;
+  ctx.JlptN5AiGrammar.generate = async () => ++requests === 1 ? lessons : [];
+  await ctx.requestAiLesson();
+  assert.equal(ctx.currentLesson.id, lessons[0].id);
+  ctx.exerciseSubmitted = true;
+  ctx.grammarRatings = new Map([["stem-dasu", "good"]]);
+  ctx.handleAction();
+  ctx.handleAction();
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(ctx.recorded, 1);
+  assert.equal(requests, 2);
+  assert.equal(ctx.currentLesson.id, lessons[1].id);
+  assert.equal(ctx.aiSession.seen.size, 2);
+  assert.equal(ctx.aiSession.alternative, undefined);
+  assert.equal(ctx.aiDialog.open, false);
+  ctx.handleAction();
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(ctx.recorded, 2);
+  assert.equal(requests, 3);
+  assert.equal(ctx.aiDialog.open, true);
+  assert.match(ctx.aiStatus.textContent, /aiGrammar.failed/);
+  assert.equal(ctx.aiRetry.hidden, false);
+});
+
+test("retry keeps the primary target and direction without resubmitting the previous review", async () => {
+  const ctx = practiceSession();
+  const [first, second] = await generate(select(["stem-dasu"]), sudden);
+  const plans = [];
+  ctx.JlptN5AiGrammar.generate = async ({ plan, onReview }) => {
+    plans.push(plan);
+    onReview();
+    return plans.length === 1 ? [first] : plans.length === 2 ? [] : [second];
+  };
+  await ctx.requestAiLesson();
+  ctx.exerciseSubmitted = true;
+  ctx.grammarRatings = new Map([["stem-dasu", "again"]]);
+  ctx.handleAction();
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(plans.length, 2);
+  assert.match(ctx.aiStatus.textContent, /aiGrammar.rejected/);
+  assert.match(ctx.aiStatus.textContent, /aiGrammar.retryCost/);
+  assert.equal(ctx.aiRetry.hidden, false);
+  await ctx.aiRetry.onclick();
+  assert.equal(ctx.recorded, 1);
+  assert.equal(ctx.currentLesson.id, second.id);
+  assert.equal(ctx.aiDialog.open, false);
+  assert.equal(plans.length, 3);
+  assert.equal(plans[2].primary, plans[1].primary);
+  assert.equal(plans[2].production, plans[1].production);
+  assert.equal(plans[2].excluded.has(ai.fingerprint(first.text)), true);
+});
+
+test("timeout and API failures have distinct feedback and never start another paid call", async () => {
+  const ctx = practiceSession();
+  for (const [error, message, canRetry] of [
+    [{ code: "max_output_tokens" }, "incomplete", true], [{ status: 503 }, "unavailable", true],
+    [{ status: 429 }, "limit", false], [{ status: 401 }, "invalidKey", false]
+  ]) {
+    let count = 0;
+    ctx.JlptN5AiGrammar.generate = async () => { count++; throw error; };
+    await ctx.requestAiLesson();
+    assert.equal(count, 1);
+    assert.ok(ctx.aiStatus.textContent.startsWith("aiGrammar." + message));
+    assert.equal(ctx.aiRetry.hidden, !canRetry);
+  }
+  ctx.window.setTimeout = (callback) => callback();
+  ctx.JlptN5AiGrammar.generate = async ({ signal }) => signal.throwIfAborted();
+  await ctx.requestAiLesson();
+  assert.match(ctx.aiStatus.textContent, /aiGrammar.timeout/);
+  assert.equal(ctx.aiRetry.hidden, false);
 });
 
 test("the full-screen loader ignores late responses after cancelling a replacement", async () => {

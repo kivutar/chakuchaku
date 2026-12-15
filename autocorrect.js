@@ -74,12 +74,12 @@
 
   function describePoint(lesson, { id, kind, pattern, meaning }) {
     const point = { kind, pattern, meaning };
-    // Generated exercises have exact token ranges supplied by their construction.
+    // A verified expression can start inside a conjugated word.
     // Catalogue highlights are inferred and can be ambiguous.
     if (lesson.source === "ai" && getExerciseType(lesson) === "recognition") {
       const span = lesson.grammarHighlights?.find(({ grammarPointId }) => grammarPointId === id);
       if (span && lesson.tokens) {
-        point.expression = lesson.tokens.slice(span.tokenStart, span.tokenEnd)
+        point.expression = span.fragment || lesson.tokens.slice(span.tokenStart, span.tokenEnd)
           .map(({ surface }) => surface).join("");
       }
     }

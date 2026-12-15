@@ -802,6 +802,13 @@ main:has(.ai-grammar-mode:not([hidden])) {
   font-size: 1.2rem;
 }
 
+.ai-grammar-dialog .dialog-close-button {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  font-size: 1.5rem;
+}
+
 .ai-grammar-dialog p {
   font-size: 0.95rem;
   line-height: 1.65;

@@ -59,6 +59,7 @@ const aiDialog = document.querySelector("#ai-grammar-dialog");
 const aiStatus = document.querySelector("#ai-grammar-status");
 const aiCancel = document.querySelector("#ai-grammar-cancel");
 const aiConfirm = document.querySelector("#ai-grammar-confirm");
+const aiRetry = document.querySelector("#ai-grammar-retry");
 const aiAutoCorrectInput = settingsDialog.querySelector('[data-setting="aiAutoCorrect"]');
 const progressExportButton = document.querySelector("#progress-export-button");
 const progressImportButton = document.querySelector("#progress-import-button");
@@ -4385,9 +4386,16 @@ function handleKanjiMeaningHintClick() {
   );
 }
 
-function showAiDialog(message, confirm, action, cancel = "cancel") {
-  aiStatus.textContent = t("aiGrammar." + message);
-  aiCancel.textContent = t("aiGrammar." + cancel);
+function showAiDialog(message, confirm, action, cancel = "cancel", retry) {
+  aiStatus.textContent = t("aiGrammar." + message) + (retry ? "\n\n" + t("aiGrammar.retryCost") : "");
+  const cancelLabel = t("aiGrammar." + cancel);
+  aiCancel.className = retry ? "dialog-close-button" : "ai-grammar-link";
+  aiCancel.textContent = retry ? "×" : cancelLabel;
+  aiCancel.ariaLabel = cancelLabel;
+  aiCancel.title = retry ? cancelLabel : "";
+  aiRetry.hidden = !retry;
+  aiRetry.onclick = retry || null;
+  aiConfirm.className = retry ? "ai-grammar-link" : "action-button";
   aiConfirm.hidden = !confirm;
   aiConfirm.textContent = confirm ? t(confirm) : "";
   aiConfirm.onclick = action || null;
@@ -4446,10 +4454,10 @@ function cancelAiPrompt() {
   }
 }
 
-function offerCatalogue(message, primary) {
+function offerCatalogue(message, primary, retry) {
   const replacing = currentLesson.source === "ai" && !resultReviewRecorded;
-  showAiDialog(message, "aiGrammar.catalogue", async () => {
-    aiConfirm.disabled = true;
+  showAiDialog(message, retry ? "aiGrammar.catalogueShort" : "aiGrammar.catalogue", async () => {
+    aiConfirm.disabled = aiRetry.disabled = true;
     const session = aiSession;
     try {
       const exercise = await pickNextExercise(primary);
@@ -4461,9 +4469,9 @@ function offerCatalogue(message, primary) {
     } catch {
       leaveAiGrammar();
     } finally {
-      aiConfirm.disabled = false;
+      aiConfirm.disabled = aiRetry.disabled = false;
     }
-  }, replacing ? "keep" : "leave");
+  }, replacing ? "keep" : "leave", retry);
 }
 
 function displayGeneratedLesson(lesson) {
@@ -4471,7 +4479,7 @@ function displayGeneratedLesson(lesson) {
   showGrammarLesson(lesson);
 }
 
-async function requestAiLesson(replacing = false) {
+async function requestAiLesson(replacing = false, retryPlan) {
   if (aiRequest || !aiSession) return;
   if (replacing && aiSession.alternative) {
     displayGeneratedLesson(aiSession.alternative);
@@ -4484,7 +4492,7 @@ async function requestAiLesson(replacing = false) {
   const { exerciseHistory } = globalThis.JlptN5Stats.readLearningStats();
   const plan = ai.selectPlan(session.catalogue, {
     cards, vocabularyCards, conjugationCards, exerciseHistory, forcedExerciseType, seen: session.seen,
-    previous: replacing ? session.plan : undefined
+    previous: replacing ? session.plan : retryPlan
   });
   if (!plan) {
     showAiDialog("none", undefined, undefined, "leave");
@@ -4495,6 +4503,11 @@ async function requestAiLesson(replacing = false) {
     return;
   }
   const controller = new AbortController();
+  // Retry only on an explicit click. The completed exercise is already saved.
+  const retry = () => requestAiLesson(replacing, {
+    primary: plan.primary, production: plan.production, required: plan.required
+  });
+  let reviewing = false;
   aiRequest = controller;
   showAiLoader();
   const timer = window.setTimeout(() => controller.abort(), 45000);
@@ -4503,12 +4516,25 @@ async function requestAiLesson(replacing = false) {
       catalogue: session.catalogue, plan, apiKey: openAiApiKey, signal: controller.signal,
       locale: getUserLocale(), split: splitPlainSentenceWithHints,
       onReview() {
+        reviewing = true;
         if (aiRequest === controller) aiProgress.textContent = t("aiGrammar.review");
       }
     });
     if (aiRequest !== controller) return;
-    if (!lesson || controller.signal.aborted) {
-      offerCatalogue("failed", plan.primary);
+    if (controller.signal.aborted) {
+      offerCatalogue("timeout", plan.primary, retry);
+      return;
+    }
+    if (!lesson) {
+      // On Next we may still have a second, fully reviewed context in this direction.
+      if (!replacing && resultReviewRecorded && session.alternative &&
+          session.plan.production === plan.production) {
+        const spare = session.alternative;
+        session.alternative = undefined;
+        displayGeneratedLesson(spare);
+        return;
+      }
+      offerCatalogue(reviewing ? "rejected" : "failed", plan.primary, retry);
       return;
     }
     session.plan = { primary: plan.primary, production: plan.production, required: lesson.grammarPointIds };
@@ -4516,8 +4542,13 @@ async function requestAiLesson(replacing = false) {
     displayGeneratedLesson(lesson);
   } catch (error) {
     if (aiRequest !== controller) return;
-    const message = error.status === 401 ? "invalidKey" : error.status === 429 ? "limit" : "failed";
-    offerCatalogue(message, plan.primary);
+    if (error.status === 401 || error.status === 429 || !navigator.onLine) {
+      offerCatalogue(!navigator.onLine ? "offline" : error.status === 401 ? "invalidKey" : "limit", plan.primary);
+    } else {
+      const message = controller.signal.aborted ? "timeout" :
+        error.code === "max_output_tokens" ? "incomplete" : "unavailable";
+      offerCatalogue(message, plan.primary, retry);
+    }
   } finally {
     window.clearTimeout(timer);
     if (aiRequest === controller) finishAiRequest();
@@ -6006,13 +6037,12 @@ function revealSolution() {
     pattern.lang = "ja";
     pattern.textContent = grammarPoint.pattern;
     if (currentLesson.source === "ai") {
-      const { tokenStart, tokenEnd } = currentLesson.grammarHighlights.find(
+      const { fragment: expression } = currentLesson.grammarHighlights.find(
         (range) => range.grammarPointId === grammarPointId
       );
       const fragment = document.createElement("span");
       fragment.className = "ai-grammar-fragment";
-      fragment.textContent = currentLesson.tokens.slice(tokenStart, tokenEnd)
-        .map(({ surface }) => surface).join("");
+      fragment.textContent = expression;
       pattern.append(fragment);
     }
     description.className = "solution-grammar-description";

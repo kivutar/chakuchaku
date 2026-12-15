@@ -102,17 +102,23 @@ Neither model request receives catalogue examples or sentence templates.
 ## Validation and review
 
 - The model supplies Japanese tokens, readings, dictionary forms, exact
-  target fragments and both translations with hints. A fragment must match
-  a unique sequence of tokens. Overlapping spans are allowed. Each target
-  must be on the local shortlist and the primary target is mandatory.
+  target fragments and both translations with hints. Match each fragment
+  verbatim, preferring an unambiguous whole-token match. Overlapping targets
+  can start inside a conjugation. For example, in 買っておいてください the
+  fragments ておいて and てください share a て. Keep the whole word for
+  furigana and use the exact fragment in feedback and answer correction.
+  Each target must be on the local shortlist and the primary is mandatory.
 - Reject Japanese over 28 characters including punctuation, translations
   over 20 words, unresolved dictionary forms, ambiguous readings and exact
   duplicates against the catalogue, current session or AI sentences among
   the last 500 attempts. Dictionary readings, variants and inflected forms
-  are checked locally. Grammar readings and usage receive a second review.
+  are checked locally. Kana can provide their own reading if omitted.
+  Grammar readings and usage receive a second review.
 - Require each dictionary term exactly once in hints for each language.
   Grouped hints are allowed. Both translations pass through the actual
   prompt splitter to check boundaries, repeated words and overlapping phrases.
+  Equivalent apostrophes, hyphens and nonbreaking spaces are matched while
+  preserving the original text for display.
 - Send only structurally valid candidates, relevant dictionary meanings and
   the task to a separate review request. The reviewer checks naturalness,
   difficulty, readings, meaning, hint coverage and whether each highlighted
@@ -121,8 +127,9 @@ Neither model request receives catalogue examples or sentence templates.
   to the same model. Mistakes can still get through.
 - Keep an unused accepted alternative in memory only if it tests the same
   points. Further replacements require exactly the displayed points and
-  preserve direction. No speculative requests, automatic retries or new
-  sentence cards.
+  preserve direction. If no new sentence passes validation after **Next**,
+  an unused reviewed alternative in the same direction can give the learner
+  another context for the last points. Each alternative can be shown once.
 
 ## Cost, privacy and failure
 
@@ -138,9 +145,13 @@ the level and difficulty, target definitions, dictionary choices, suggested
 situations and an optional conjugation focus. Generation and review exclude
 learner answers, ratings, dates and saved history. See [Privacy](../privacy.html).
 
-The app cancels stale requests and times out after 45 seconds. On failure it
-offers a catalogue exercise for the primary point when available. Dismissing a
-failed replacement preserves the previous exercise. Leaving the session
+The app cancels stale requests and times out after 45 seconds. The failure
+dialog distinguishes local validation, AI review and request errors. It
+offers the catalogue and, for recoverable failures, **Try again**. Each
+explicit retry can make up to two paid calls. There are no automatic paid
+retries. A retry focuses on the primary point or keeps all the displayed
+points for **Another context**. It never saves the previous attempt again.
+Dismissing a failed replacement preserves the previous exercise. Leaving the session
 restores the original catalogue draft. Only **Next** saves the attempt,
 ratings, encounters and eligible unhinted vocabulary reviews. Backups preserve
 the source, direction, question, reference, answer, ratings and local context
