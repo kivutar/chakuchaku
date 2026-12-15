@@ -125,8 +125,9 @@ key, run Node.js, or require a backend. Learners may optionally provide their
 own OpenAI key in Settings for grammar autocorrection or
 [AI sentences](docs/ai-grammar.md). The two features are independent.
 AI sentences use GPT-6.2 Sol with low reasoning effort for composition and
-review. The app builds the Japanese sentence, readings and dictionary links
-locally. Each generation makes at most two paid requests and adds no audio.
+review. The app selects practice goals locally and checks generated tokens,
+readings, grammar spans and dictionary links. Each generation makes at most
+two paid requests and adds no audio.
 
 The web release is also an installable Progressive Web App. Its versioned
 service worker caches the application shell and lesson data for offline study.
@@ -167,7 +168,7 @@ Development-time generation is split from the browser runtime:
 | `learning-stats.js` | Versioned local encounter history and aggregate counters | Committed |
 | `statistics.js` | Derived SRS progress, result history, streak, and exposure metrics | Committed |
 | `autocorrect.js` | Optional browser-side OpenAI grammar assessment | Committed |
-| `ai-grammar.js` | Grammar patterns, constrained composition and bilingual hint validation | Committed |
+| `ai-grammar.js` | Personalized grammar practice, generation and bilingual hint validation | Committed |
 | `hiragana.js` | Hiragana word selection, mora segmentation, and deterministic grading | Committed |
 | `katakana.js` | Katakana selection, IME-safe romanization, and deterministic grading | Committed |
 | `kanji.js` | Contextual Kanji selection, reading normalization, and deterministic grading | Committed |
@@ -747,8 +748,10 @@ listed as available in the artifact.
 
 ## AI sentences
 
-Open **Grammar → AI sentences** after reviewing a supported grammar point.
-The [implementation notes](docs/ai-grammar.md) cover the available patterns,
+Open **Grammar → AI sentences** after studying a grammar point. The app
+chooses a focus based on your recent ratings and review schedule. The model
+invents the situation without seeing any catalogue sentences.
+The [implementation notes](docs/ai-grammar.md) cover personalization,
 privacy, validation, cost and fallback to the default catalogue.
 Run `node tests/ai-grammar.test.js` for the offline fixtures.
 

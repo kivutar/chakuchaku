@@ -39,14 +39,15 @@ calls and does not read or change learner data.
    discarded exercise earns no ratings, history entry or review credit.
    Keep the previous sentence and draft available if replacement fails.
 
-For the first release, this is a session inside Grammar. The daily course and
+AI practice is a session inside Grammar. The daily course and
 the review queue continue to use authored exercises. Exiting returns to the
 previous catalogue exercise and draft. No generation runs on app launch.
 
 ## One exercise, end to end
 
-For example, the scheduler selects `te-oku` and `te-kudasai`. An authored example is
-[窓を開けておいてください。](../data/source/exercises.json) The new context is travel.
+Suppose the learner is practising `te-oku`. The model picks a compatible
+request pattern, `te-kudasai`, for a travel situation. This illustration
+appears only here in the documentation.
 
 > **Achète** les **billets** de **train** à l’avance, s’il te plaît.
 >
@@ -66,64 +67,62 @@ writes 電車の切符を買ってください。, they can mark the request **G
 preparation **Not yet**. A hint on “billets” excludes 切符 from incidental
 vocabulary credit.
 
-## What runs locally
+## How practice adapts
 
-[The generator](../ai-grammar.js) defines 43 short constructions covering
-47 distinct N5 and N4 grammar points. This first set includes requests,
-preparation, particles, continuations, conditions and more. Each construction
-has one to three explicit targets. Expanding it requires choosing appropriate
-grammar spans and a bank of dictionary forms or inflected surfaces for each
-slot. The prototype is a separate demonstration of three of these constructions.
+[The planner](../ai-grammar.js) runs on the device before each new exercise.
+All studied grammar points up to the selected level are eligible. With no
+studied N4 points the brief stays at N5. The app uses the catalogue to check
+recognition prerequisites, exclude exact duplicates and offer a fallback.
+Neither model request receives catalogue examples or sentence templates.
 
-1. Filter by level and existing SRS cards. Use the existing scheduler to
-   choose a due point first, or a studied point for extra practice. Give
-   preference to pairs and other due points. Apply the standard production
-   cadence and prerequisite of two distinct completed recognitions per point.
-2. Build the word choices from the active vocabulary and attested verb
-   surfaces in the bundled exercise tokens. Exclude ambiguous forms. Rank
-   due and studied words first. N5 vocabulary can fill gaps when the learner
-   has practised grammar ahead of vocabulary. N4 words require prior study.
-3. Ask the model for up to two combinations with aligned translations. For
-   example, the ticket sentence uses the following slot values and French hints.
-
-```json
-{
-  "slots": { "modifier": "電車", "object": "切符", "prepare": "買っ" },
-  "fr": {
-    "text": "Achète les billets de train à l’avance, s’il te plaît.",
-    "hints": [
-      { "word": "Achète", "slots": ["prepare"] },
-      { "word": "billets", "slots": ["object"] },
-      { "word": "train", "slots": ["modifier"] }
-    ]
-  }
-}
-```
-
-The response also requires an English translation with the same coverage.
-The app resolves each slot against its own shortlist. The frame supplies
-`電車 | の | 切符 | を | 買っ | て | おい | て | ください | 。`.
-The half-open spans `te-oku [5,8)` and `te-kudasai [7,9)` share a token.
-The app derives the readings, vocabulary IDs and kanji IDs from its local data.
-There is no tokenizer or speech synthesis request.
+1. Choose the translation direction. The normal fifth turn is a writing
+   opportunity. On the third turn, a recent writing difficulty or at least
+   85% successful recognition ratings can create another one. Writing still
+   requires two distinct completed recognition exercises per point.
+2. Choose a primary point. Recent misses in this direction carry more
+   weight than older ones. A due date, low estimated recall, lapses and the
+   current level also matter. Points from the last three attempts get a
+   penalty to encourage rotation. This leaves the review schedule unchanged.
+3. Adjust the challenge using the last 20 individual ratings in this
+   direction, with at least eight ratings before using percentages. Below
+   80%, or after repeated misses on the primary point, ask for a single
+   clear idea. At 85% and above, allow up to three targets. Otherwise allow
+   two. The 80–85% band is an initial heuristic. The model can leave out
+   optional points to keep the sentence natural.
+4. Suggest one or two weak words when available, a rotating selection of
+   familiar words, and optionally a conjugation form to revisit. Basic N5
+   words are available even if the learner studies grammar first. N4 words
+   require a vocabulary card. These suggestions never issue extra ratings.
+5. Rotate topic and purpose suggestions. Prefer candidates that practise
+   target words and use a different structure, topic, purpose and vocabulary
+   from the last six generated contexts. Masking content words before
+   comparing structures helps detect simple noun swaps. This is a ranking
+   preference. Exact duplicates are always discarded.
 
 ## Validation and review
 
-- Aim for 12–24 characters. Reject Japanese longer than 28 Unicode code
-  points including punctuation, translations over 20 words, missing readings,
-  unknown choices and duplicates against the catalogue, current session or
-  generated sentences among the last 500 attempts.
-- Require every slot exactly once in hints for each language. Grouped hints
-  are allowed. Run both translations through the actual prompt splitter to
-  check boundaries, apostrophes, repeated words and overlapping phrases.
-- Send only structurally valid candidates, their dictionary meanings and the
-  targets to a separate review request. The reviewer can accept or reject a
-  sentence. It checks naturalness, meaning, hints, length in clauses and
-  whether each target is genuinely demonstrated. This is a second call to
-  the same model. Mistakes can still get through.
-- Keep one unused accepted alternative in memory for **Another context**.
-  The next replacement after that asks for a fresh pair. No speculative
-  generation, automatic retries or new sentence cards.
+- The model supplies Japanese tokens, readings, dictionary forms, exact
+  target fragments and both translations with hints. A fragment must match
+  a unique sequence of tokens. Overlapping spans are allowed. Each target
+  must be on the local shortlist and the primary target is mandatory.
+- Reject Japanese over 28 characters including punctuation, translations
+  over 20 words, unresolved dictionary forms, ambiguous readings and exact
+  duplicates against the catalogue, current session or AI sentences among
+  the last 500 attempts. Dictionary readings, variants and inflected forms
+  are checked locally. Grammar readings and usage receive a second review.
+- Require each dictionary term exactly once in hints for each language.
+  Grouped hints are allowed. Both translations pass through the actual
+  prompt splitter to check boundaries, repeated words and overlapping phrases.
+- Send only structurally valid candidates, relevant dictionary meanings and
+  the task to a separate review request. The reviewer checks naturalness,
+  difficulty, readings, meaning, hint coverage and whether each highlighted
+  fragment demonstrates the intended point. It also checks for obvious
+  statements with no plausible communicative purpose. This is a second call
+  to the same model. Mistakes can still get through.
+- Keep an unused accepted alternative in memory only if it tests the same
+  points. Further replacements require exactly the displayed points and
+  preserve direction. No speculative requests, automatic retries or new
+  sentence cards.
 
 ## Cost, privacy and failure
 
@@ -135,22 +134,23 @@ and reasoning effort with a separate 1,024-token cap. This can incur one
 additional charge. Blank answers and reference matches are graded locally.
 
 Use the session key from Settings with `store: false`. Composition receives
-patterns, shortlists and up to four generated examples to avoid from the
-current session. Generation and review exclude learner answers, ratings,
-dates and saved history. See [Privacy](../privacy.html).
+the level and difficulty, target definitions, dictionary choices, suggested
+situations and an optional conjugation focus. Generation and review exclude
+learner answers, ratings, dates and saved history. See [Privacy](../privacy.html).
 
 The app cancels stale requests and times out after 45 seconds. On failure it
 offers a catalogue exercise for the primary point when available. Dismissing a
 failed replacement preserves the previous exercise. Leaving the session
 restores the original catalogue draft. Only **Next** saves the attempt,
 ratings, encounters and eligible unhinted vocabulary reviews. Backups preserve
-the source, direction, question, reference, answer and ratings. The normalized
+the source, direction, question, reference, answer, ratings and local context
+metadata for future variety. The normalized
 Japanese sentence gives each generated exercise a stable ID.
 
 ## Verification
 
 Run `node tests/ai-grammar.test.js` for the six offline examples in both
-directions and languages, invalid responses, selection, deduplication and
-history import. Use `npm test` for the full suite. Before expanding coverage,
+directions and languages, learner profiles, validation failures, selection,
+deduplication and history import. Use `npm test` for the full suite. Before release,
 review a live pilot for naturalness, rejection rate, latency and cost per
 accepted exercise. The offline fixtures cannot establish these measures.

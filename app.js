@@ -4467,7 +4467,7 @@ function offerCatalogue(message, primary) {
 }
 
 function displayGeneratedLesson(lesson) {
-  aiSession.seen.add(globalThis.JlptN5AiGrammar.fingerprint(getJapaneseText(lesson)));
+  aiSession.seen.set(globalThis.JlptN5AiGrammar.fingerprint(getJapaneseText(lesson)), lesson.aiContext);
   showGrammarLesson(lesson);
 }
 
@@ -4480,10 +4480,10 @@ async function requestAiLesson(replacing = false) {
   }
   const ai = globalThis.JlptN5AiGrammar;
   const session = aiSession;
-  const { cards, vocabularyCards } = globalThis.JlptN5Srs.readSrsData();
+  const { cards, vocabularyCards, conjugationCards } = globalThis.JlptN5Srs.readSrsData();
   const { exerciseHistory } = globalThis.JlptN5Stats.readLearningStats();
   const plan = ai.selectPlan(session.catalogue, {
-    cards, vocabularyCards, exerciseHistory, forcedExerciseType, seen: session.seen,
+    cards, vocabularyCards, conjugationCards, exerciseHistory, forcedExerciseType, seen: session.seen,
     previous: replacing ? session.plan : undefined
   });
   if (!plan) {
@@ -4511,7 +4511,7 @@ async function requestAiLesson(replacing = false) {
       offerCatalogue("failed", plan.primary);
       return;
     }
-    session.plan = plan;
+    session.plan = { primary: plan.primary, production: plan.production, required: lesson.grammarPointIds };
     session.alternative = alternative;
     displayGeneratedLesson(lesson);
   } catch (error) {
@@ -4544,7 +4544,7 @@ function toggleAiGrammar() {
       available: (introducedAt) => curriculumModel.isAvailable(introducedAt, level)
     });
     aiSession = {
-      catalogue, seen: new Set(),
+      catalogue, seen: new Map(),
       saved: { lesson: currentLesson, draft: translationInput.value, revealed: revealedVocabularyIds }
     };
     void requestAiLesson();

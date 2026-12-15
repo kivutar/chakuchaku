@@ -134,6 +134,7 @@
     newGrammarPointLimit,
     productionInterval,
     recognitionThreshold,
+    createRecognitionIndex,
     selectExerciseTypePool,
     selectTargetExercisePool
   });

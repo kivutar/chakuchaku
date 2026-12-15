@@ -68,6 +68,19 @@
     return normalized;
   }
 
+  function aiMetadata(exercise) {
+    if (exercise.source !== "ai") return {};
+    const { shape, purpose, topic, vocabularyIds } = exercise.aiContext || {};
+    if (typeof shape !== "string" || shape.length > 56 ||
+        typeof purpose !== "string" || purpose.length > 24 ||
+        typeof topic !== "string" || topic.length > 24 ||
+        !Array.isArray(vocabularyIds) || vocabularyIds.length > 28 ||
+        vocabularyIds.some((id) => typeof id !== "string" || !/^vocab-[a-z0-9-]+$/u.test(id))) {
+      return { source: "ai" };
+    }
+    return { source: "ai", aiContext: { shape, purpose, topic, vocabularyIds } };
+  }
+
   function normalizeExerciseHistory(history) {
     if (!Array.isArray(history)) {
       return [];
@@ -195,7 +208,7 @@
             ? { solution: attempt.solution }
             : {}),
           ...(attempt.type === "production" ? { type: "production" } : {}),
-          ...(attempt.source === "ai" ? { source: "ai" } : {}),
+          ...aiMetadata(attempt),
           ...getLocaleProperty(attempt.locale),
           answer: attempt.answer,
           submittedAt: attempt.submittedAt,
@@ -394,7 +407,7 @@
       text: exercise.text,
       ...(typeof exercise.solution === "string" ? { solution: exercise.solution } : {}),
       ...(exercise.type === "production" ? { type: "production" } : {}),
-      ...(exercise.source === "ai" ? { source: "ai" } : {}),
+      ...aiMetadata(exercise),
       ...getLocaleProperty(exercise.locale),
       answer,
       submittedAt,
