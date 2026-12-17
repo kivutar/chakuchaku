@@ -9293,6 +9293,12 @@
     "translation": "Actually, tomorrow is my birthday."
   },
   {
+    "vocabularyId": "vocab-54b87b1f98c1",
+    "text": "店は駅の前です。ちなみに、今日は休みです。",
+    "targetSurface": "ちなみに",
+    "translation": "The shop is in front of the station. By the way, it’s closed today."
+  },
+  {
     "vocabularyId": "kanji-context-washitsu",
     "text": "和室で休みます。",
     "targetSurface": "和室",

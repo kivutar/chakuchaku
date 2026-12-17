@@ -18130,5 +18130,25 @@
     "scope": "supplemental",
     "introducedAt": "n4",
     "source": "curated-n4-frequency-review"
+  },
+  {
+    "id": "vocab-54b87b1f98c1",
+    "term": "ちなみに",
+    "reading": "ちなみに",
+    "meaning": "by the way (adding a related detail)",
+    "acceptedAnswers": [
+      "by the way",
+      "incidentally",
+      "as a side note",
+      "on a related note"
+    ],
+    "variants": [
+      "因みに"
+    ],
+    "partOfSpeech": "conjunction",
+    "topic": "conversation",
+    "scope": "supplemental",
+    "introducedAt": "n4",
+    "source": "curated-n4-vocabulary"
   }
 ]

@@ -300,8 +300,8 @@ publishing vocabulary, kanji, and grammar specifications after the 2010 revision
 because the test is intended to measure communicative use rather than memorized
 lists.
 
-The inventory currently contains 1,546 entries: 879 introduced at N5 and 667
-introduced at N4.
+The inventory currently contains 1,547 entries, with 879 introduced at N5 and
+668 at N4.
 
 - 725 N5 `core` entries adapted from the MIT-licensed Open Anki decks at commit
   `1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0`. This includes `日（ひ）`, which
@@ -352,6 +352,8 @@ introduced at N4.
   The third batch adds `父親`, `冗談`, and `実は`, with explicit A2 or publisher
   N4 teaching evidence. `父親` targets the parental role, `冗談` is distinct from
   a lie (`嘘`), and `実は` introduces previously undisclosed information.
+- One additional N4 `supplemental` entry, `ちなみに`, introduces a related
+  detail in conversation. The card also accepts `因みに`.
 
 The `core` label means "exam-oriented consensus candidate," not "officially
 required." The `supplemental` label keeps useful lesson vocabulary without
