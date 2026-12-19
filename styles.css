@@ -700,10 +700,11 @@ html[data-native-platform] .loading-screen {
   color: #181818;
 }
 
-main:has(.ai-grammar-mode:not([hidden])) {
+main:has(.ai-grammar-mode:not([hidden]), .counter-mode:not([hidden])) {
   padding-top: calc(5.5rem + env(safe-area-inset-top));
 }
 
+.counter-mode:not([hidden]),
 .ai-grammar-mode:not([hidden]) {
   position: fixed;
   top: calc(1.5rem + env(safe-area-inset-top));
@@ -724,8 +725,104 @@ main:has(.ai-grammar-mode:not([hidden])) {
   font-weight: 600;
 }
 
+.counter-mode:hover,
 .ai-grammar-mode:hover {
   border-color: currentColor;
+}
+
+.counter-mode-icon {
+  font-size: 1.08rem;
+  line-height: 1;
+}
+
+.counter-options:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  width: min(100%, 30rem);
+  margin-bottom: 0.75rem;
+}
+
+main:has(.lesson.is-counting) {
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: calc(5.5rem + env(safe-area-inset-top));
+}
+
+.lesson.is-counting .vocabulary-guidance {
+  text-align: center;
+  text-wrap: balance;
+}
+
+.lesson.is-counting .lesson-sentence {
+  max-width: min(100%, 48rem);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.counter-options select {
+  min-width: 0;
+  max-width: 58%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #8886;
+  border-radius: 0.65rem;
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.87rem;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
+.counter-options select:disabled {
+  cursor: default;
+}
+
+.counter-solution {
+  display: grid;
+  gap: 0.18rem;
+  margin-bottom: 0.65rem;
+  overflow-wrap: anywhere;
+}
+
+.counter-solution strong {
+  font-size: 1.45rem;
+}
+
+.counter-solution span:last-child,
+.counter-note {
+  font-size: 0.84rem;
+  opacity: 0.88;
+}
+
+.counter-note {
+  margin: 0.75rem 0 0;
+}
+
+.counter-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+
+.counter-results .solution-kana-item {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.3rem 0.55rem;
+  padding: 0.65rem;
+  border-radius: 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+.counter-results .solution-kana-item strong {
+  line-height: 1.35;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.counter-results .solution-kana-item > span:last-child {
+  font-size: 0.8rem;
 }
 
 .ai-grammar-loader {
@@ -3870,6 +3967,27 @@ html[data-adaptive-furigana="true"] ruby.has-known-kanji > rt {
 }
 
 @media (max-width: 32rem) {
+  body:has(.counter-mode:not([hidden])) #current-study-label {
+    display: none;
+  }
+
+  .counter-options:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 0;
+  }
+
+  .counter-options select {
+    max-width: 100%;
+    padding-inline: 0.3rem;
+    font-size: 0.8rem;
+  }
+
+  .counter-results .solution-kana-item {
+    padding: 0.5rem;
+    gap: 0.25rem 0.38rem;
+  }
+
   .app-dialog {
     inset: 0;
     width: 100%;
@@ -3892,6 +4010,7 @@ html[data-adaptive-furigana="true"] ruby.has-known-kanji > rt {
     border-radius: 1rem;
   }
 
+  .counter-mode:not([hidden]),
   .ai-grammar-mode:not([hidden]) {
     top: calc(1rem + env(safe-area-inset-top));
     left: calc(1rem + env(safe-area-inset-left));

@@ -33,6 +33,7 @@ const shellPaths = [
   "katakana.js",
   "kanji.js",
   "vocabulary.js",
+  "counters.js",
   "conjugation.js",
   "exercise-selection.js",
   "review.js",

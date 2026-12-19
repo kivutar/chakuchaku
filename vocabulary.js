@@ -768,6 +768,8 @@
   }
 
   function gradeAnswer(exercise, answer) {
+    if (exercise?.quantity) return global.JlptN5Counters.gradeAnswer(exercise, answer);
+
     if (exercise?.direction === directions.japaneseToEnglish) {
       const normalizedAnswer = normalizeTranslation(answer, exercise.locale || "en");
       const correct = Object.entries(exercise.acceptedAnswersByLocale || {}).some(([

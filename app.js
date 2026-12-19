@@ -50,6 +50,10 @@ const newContentPaceInput = settingsDialog.querySelector('[data-setting="newCont
 const adaptiveFuriganaInput = settingsDialog.querySelector('[data-setting="adaptiveFurigana"]');
 const openAiApiKeyInput = document.querySelector("#openai-api-key");
 const aiMode = document.querySelector("#ai-grammar-mode");
+const counterMode = document.querySelector("#counter-mode");
+const counterOptions = document.querySelector("#counter-options");
+const counterRange = document.querySelector("#counter-range");
+const counterUnit = document.querySelector("#counter-unit");
 const aiLoader = document.querySelector("#ai-grammar-loader");
 const aiProgress = document.querySelector("#ai-grammar-progress");
 const aiStop = document.querySelector("#ai-grammar-stop");
@@ -163,6 +167,8 @@ let exerciseSubmitted = false;
 let answerFeedbackShown = false;
 let grammarRatings = new Map();
 let vocabularyRating;
+let countingRatings;
+let counterSession;
 let kanjiRating;
 let kanaPartResults = [];
 let conjugationRatings = [];
@@ -350,7 +356,7 @@ function showAnswerFeedback(outcome) {
   const firstFeedback = !answerFeedbackShown;
   const label = outcome === "good"
     ? t("feedback.correct")
-    : ["grammar", "hiragana", "katakana"].includes(currentLesson.section)
+    : currentLesson.quantity || ["grammar", "hiragana", "katakana"].includes(currentLesson.section)
       ? t("common.checkEachPart")
       : t("common.referenceAnswer");
 
@@ -2049,15 +2055,25 @@ function createHistoryAttemptItem(attempt, timeFormatter) {
     ratingList.append(tag);
   }
 
+  if (attempt.counting) {
+    const tag = document.createElement("li");
+    const { number, value } = attempt.counting;
+    tag.className = "history-grammar-tag";
+    tag.dataset.outcome = number;
+    tag.textContent = (number === "good" ? "✓ " : "× ") + value.toLocaleString(getUserLocale());
+    ratingList.append(tag);
+  }
+
   if (assessesVocabulary && ["again", "good"].includes(attempt.outcome)) {
     const metadata = vocabularyById.get(attempt.vocabularyId);
     const tag = document.createElement("li");
     const mark = document.createElement("span");
-    const succeeded = attempt.outcome === "good";
+    const outcome = attempt.counting?.counter || attempt.outcome;
+    const succeeded = outcome === "good";
     const term = metadata?.term || attempt.term || attempt.vocabularyId;
 
     tag.className = "history-grammar-tag history-vocabulary-tag";
-    tag.dataset.outcome = attempt.outcome;
+    tag.dataset.outcome = outcome;
     tag.lang = "ja";
     tag.setAttribute(
       "aria-label",
@@ -2557,7 +2573,9 @@ function getCharacterRevealDelay(index, includeRevealDuration = false) {
     return 0;
   }
 
-  return index * characterDelay + (includeRevealDuration ? characterRevealDuration : 0);
+  const delay = index * characterDelay;
+  return (currentLesson?.quantity ? Math.min(delay, 360) : delay) +
+    (includeRevealDuration ? characterRevealDuration : 0);
 }
 
 function getSentenceDrawDuration() {
@@ -3565,6 +3583,81 @@ async function pickNextKatakanaExercise(requestedKana) {
   return exercise;
 }
 
+function pickCounterExercise(cards, history) {
+  const { vocabularyCards } = globalThis.JlptN5Srs.readSrsData();
+  const lesson = globalThis.JlptN5Counters.generate(cards, {
+    history, vocabularyCards, locale: getUserLocale(),
+    previous: currentLesson,
+    maxStage: getStudyLevel() === "n5" ? 4 : 5,
+    stage: counterSession && counterRange.value !== "" ? Number(counterRange.value) : undefined
+  });
+  if (lesson && counterSession) {
+    // Unlimited drills shouldn't repeatedly reschedule the same card or
+    // introduce more cards than the learner's daily allowance.
+    const card = vocabularyCards[lesson.vocabularyId];
+    lesson.practiceOnly = card ? Date.parse(card.due) > Date.now() :
+      !selectProgressiveEntries([vocabularyById.get(lesson.vocabularyId)], "vocabulary").length;
+  }
+  return lesson;
+}
+
+function toggleCounterPractice() {
+  if (lessonStage.classList.contains("is-leaving")) return;
+  if (counterSession) {
+    if (exerciseSubmitted) recordCurrentVocabularyReview();
+    const { lesson, draft } = counterSession;
+    counterSession = undefined;
+    counterOptions.hidden = true;
+    if (lesson.id === "study-empty") {
+      displayStudyEmpty("vocabulary");
+    } else {
+      // The drills may have taken the last new-card slot. Always preserve
+      // the draft, even when it can now only count as extra practice.
+      const entry = vocabularyById.get(lesson.vocabularyId);
+      if (!selectProgressiveEntries([entry], "vocabulary").length) lesson.practiceOnly = true;
+      ++lessonRequestId;
+      displayLesson(lesson, { restoring: true });
+      configureAnswerControls(lesson);
+      translationInput.value = draft;
+      resizeTranslationInput();
+      actionButton.disabled = false;
+    }
+    return;
+  }
+  const cards = prepareVocabularyItems(vocabularyById).filter((entry) =>
+    entry.partOfSpeech === "counter" && curriculumModel.isAvailable(entry.introducedAt, getStudyLevel())
+  );
+  const byName = (a, b) => a.text.localeCompare(b.text, getUserLocale());
+  counterUnit.replaceChildren(new Option(t("counters.all"), ""), ...cards.map(({ term }) =>
+    new Option(t("counters.unit." + term.slice(1)), term)
+  ).sort(byName));
+  counterRange.replaceChildren(new Option(t("counters.auto"), ""),
+    ...globalThis.JlptN5Counters.ranges.map(([min, max], index) =>
+      new Option(index >= 4 ? t("counters.range." + index)
+        : min.toLocaleString(getUserLocale()) + "–" + max.toLocaleString(getUserLocale()), String(index))
+    ));
+  counterSession = { cards, lesson: currentLesson, draft: translationInput.value };
+  void showNextExercise();
+}
+
+function changeCounterOptions() {
+  if (!counterSession || exerciseSubmitted) return;
+  for (const option of counterRange.options) {
+    option.disabled = Boolean(counterUnit.value && option.value &&
+      !globalThis.JlptN5Counters.fits(counterUnit.value.slice(1), Number(option.value), true));
+    if (option.disabled && option.selected) counterRange.value = "";
+  }
+  void showNextExercise();
+}
+
+function updateCounterMode() {
+  counterMode.hidden = currentStudySection !== "vocabulary";
+  counterMode.querySelector(".counter-mode-icon").textContent = counterSession ? "←" : "数";
+  counterMode.querySelector(".counter-mode-label").textContent = t(counterSession ? "counters.leave" : "counters.title");
+  counterOptions.hidden = !counterSession;
+  counterRange.disabled = counterUnit.disabled = false;
+}
+
 async function pickNextVocabularyExercise(requestedVocabularyId) {
   const [entriesById, kanjiEntriesById, examplesByVocabularyId, curriculum] = await Promise.all([
     vocabularyDataPromise,
@@ -3573,6 +3666,13 @@ async function pickNextVocabularyExercise(requestedVocabularyId) {
     curriculumDataPromise
   ]);
   const items = prepareVocabularyItems(entriesById);
+  vocabularyById ||= entriesById;
+  kanjiById ||= kanjiEntriesById;
+  const exerciseHistory = globalThis.JlptN5Stats.readLearningStats().exerciseHistory;
+  if (counterSession) {
+    const cards = counterSession.cards.filter((card) => !counterUnit.value || card.term === counterUnit.value);
+    return pickCounterExercise(cards, exerciseHistory);
+  }
   const eligibleVocabularyIds = new Set(selectProgressiveEntries(
     [...entriesById.values()],
     "vocabulary",
@@ -3586,7 +3686,6 @@ async function pickNextVocabularyExercise(requestedVocabularyId) {
   const studyItems = items.filter(({ vocabularyId }) => {
     return eligibleVocabularyIds.has(vocabularyId);
   });
-  const exerciseHistory = globalThis.JlptN5Stats.readLearningStats().exerciseHistory;
   const direction = globalThis.JlptN5Vocabulary.getNextDirection(exerciseHistory);
   const targetVocabularyId = requestedVocabularyId ||
     globalThis.JlptN5Srs.pickNextVocabulary(
@@ -3600,6 +3699,15 @@ async function pickNextVocabularyExercise(requestedVocabularyId) {
 
   if (!exercise) {
     throw new Error(`No vocabulary exercise is available for ${targetVocabularyId}.`);
+  }
+
+  // Give the original card (including audio and example) on introduction.
+  if (exercise.partOfSpeech === "counter" && exerciseHistory.some((attempt) =>
+    attempt.section === "vocabulary" && attempt.vocabularyId === targetVocabularyId &&
+    !attempt.counting && attempt.outcome
+  )) {
+    const generated = pickCounterExercise([exercise], exerciseHistory);
+    if (generated) return generated;
   }
 
   const example = examplesByVocabularyId.get(exercise.vocabularyId);
@@ -3631,8 +3739,6 @@ async function pickNextVocabularyExercise(requestedVocabularyId) {
         .filter(Boolean)
     };
   }
-  vocabularyById ||= entriesById;
-  kanjiById ||= kanjiEntriesById;
   return exercise;
 }
 
@@ -4612,7 +4718,9 @@ function displayLesson(lesson, { restoring = false } = {}) {
   hideControls();
   resetSpeechAudio();
   currentLesson = lesson;
+  lessonElement.classList.toggle("is-counting", Boolean(lesson.quantity));
   aiMode.hidden = currentStudySection !== "grammar";
+  updateCounterMode();
   aiExit.hidden = lesson.source !== "ai";
   aiAnother.hidden = lesson.source !== "ai";
   renderReviewSectionBadge(lesson.section);
@@ -4622,6 +4730,7 @@ function displayLesson(lesson, { restoring = false } = {}) {
   exerciseSubmitted = false;
   grammarRatings = new Map();
   vocabularyRating = undefined;
+  countingRatings = undefined;
   kanjiRating = undefined;
   kanaPartResults = [];
   conjugationRatings = [];
@@ -4641,7 +4750,7 @@ function displayLesson(lesson, { restoring = false } = {}) {
   sentenceElement.classList.toggle("is-single-kana", isSingleKatakana);
   actionButton.textContent = t("common.submit");
   setKanaInputMode(
-    isKanjiToReading
+    isKanjiToReading || (lesson.quantity && isEnglishToJapanese)
       ? "hiragana"
       : isConjugation || isProduction || isEnglishToJapanese
       ? "mixed"
@@ -4716,7 +4825,7 @@ function displayLesson(lesson, { restoring = false } = {}) {
 
   if (isVocabulary) {
     const readingLabel = getVocabularyReadingLabel(lesson);
-    const showReading = !isEnglishToJapanese && readingLabel !== lesson.term;
+    const showReading = !lesson.quantity && !isEnglishToJapanese && readingLabel !== lesson.term;
 
     exerciseKindLabel.textContent = isEnglishToJapanese
       ? t(`exercise.vocabularyToJapanese.${getUserLocale()}`)
@@ -4741,9 +4850,17 @@ function displayLesson(lesson, { restoring = false } = {}) {
         })
     );
     speakButton.hidden = isEnglishToJapanese || !lesson.audio;
+    if (lesson.quantity) {
+      exerciseKindLabel.textContent = t("counters.title");
+      const instruction = isEnglishToJapanese ? t("counters.writeReading") :
+        t(lesson.quantity.unit === "月" ? "counters.writeMonth" : "counters.translate");
+      vocabularyPartOfSpeech.textContent = [lesson.quantity.cue, instruction].filter(Boolean).join(" · ");
+      translationInput.placeholder = t(isEnglishToJapanese ? "exercise.writeHiragana" : "counters.answer");
+      translationInput.setAttribute("aria-label", vocabularyPartOfSpeech.textContent);
+    }
     const sentenceDrawDuration = renderPlainSentence(lesson.prompt);
 
-    globalThis.JlptN5Stats.recordVocabularyEncounter(lesson);
+    if (!restoring) globalThis.JlptN5Stats.recordVocabularyEncounter(lesson);
 
     if (!isEnglishToJapanese && lesson.audio) {
       void updateSpeechAvailability(lesson);
@@ -4887,6 +5004,8 @@ async function displayInitialExercise() {
 }
 
 function displayStudyEmpty(section) {
+  lessonElement.classList.remove("is-counting");
+  updateCounterMode();
   cancelAutoCorrect();
   hideControls();
   resetSpeechAudio();
@@ -4919,6 +5038,7 @@ function displayStudyEmpty(section) {
 }
 
 function displayReviewComplete() {
+  lessonElement.classList.remove("is-counting");
   cancelAutoCorrect();
   hideControls();
   resetSpeechAudio();
@@ -5234,7 +5354,16 @@ function handleResultRating(event) {
   const outcome = button.dataset.outcome === "good" ? "again" : "good";
   let allCorrect;
 
-  if (button.dataset.resultRating === "kana" && ["hiragana", "katakana"].includes(currentLesson.section)) {
+  if (button.dataset.resultRating === "counting" && countingRatings) {
+    const field = button.dataset.field;
+    if (!["number", "counter"].includes(field)) return;
+    countingRatings[field] = outcome;
+    vocabularyRating = countingRatings.counter;
+    allCorrect = countingRatings.number === "good" && vocabularyRating === "good";
+    globalThis.JlptN5Stats.recordVocabularyAttemptOutcome(
+      currentLesson.id, currentAttemptSubmittedAt, allCorrect ? "good" : "again", { counting: countingRatings }
+    );
+  } else if (button.dataset.resultRating === "kana" && ["hiragana", "katakana"].includes(currentLesson.section)) {
     const part = kanaPartResults[Number(button.dataset.partIndex)];
     if (!part) return;
     part.outcome = outcome;
@@ -5438,6 +5567,63 @@ function createKanjiComponentsElement(componentEntries, extraClass = "") {
   return components;
 }
 
+function showExtraPracticeNote() {
+  if (!currentLesson.practiceOnly) return;
+  const note = document.createElement("p");
+  note.className = "counter-note";
+  note.textContent = t("counters.extra");
+  solutionElement.append(note);
+}
+
+function revealCountingSolution(result) {
+  const { quantity, meaning } = currentLesson;
+  countingRatings = result.counting;
+  vocabularyRating = countingRatings.counter;
+  counterRange.disabled = counterUnit.disabled = true;
+  const solution = document.createElement("div");
+  solution.className = "counter-solution";
+  const written = document.createElement("strong");
+  written.lang = "ja";
+  written.textContent = quantity.written;
+  const kana = document.createElement("span");
+  kana.lang = "ja";
+  kana.textContent = result.form.reading;
+  const translation = document.createElement("span");
+  translation.textContent = meaning;
+  solution.append(written, kana, translation);
+  const summary = document.createElement("p");
+  summary.className = "solution-kana-summary";
+  const parts = document.createElement("div");
+  parts.className = "counter-results";
+  const { stem, ending } = result.form;
+  for (const [field, text, sound] of [
+    ["number", quantity.value.toLocaleString(getUserLocale()), ending ? stem : ""],
+    ["counter", currentLesson.term, ending]
+  ]) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "solution-kana-item";
+    button.dataset.resultRating = "counting";
+    button.dataset.field = field;
+    const mark = document.createElement("span");
+    mark.className = "solution-kana-mark";
+    mark.setAttribute("aria-hidden", "true");
+    const value = document.createElement("strong");
+    value.textContent = sound || text;
+    if (sound || field === "counter") value.lang = "ja";
+    const label = document.createElement("span");
+    label.textContent = t("counters." + field) + (sound ? " · " + text : "");
+    button.append(mark, value, label);
+    updateResultRatingButton(button, label.textContent + " " + value.textContent, countingRatings[field]);
+    parts.append(button);
+  }
+  solutionElement.replaceChildren(solution, summary, parts);
+  showExtraPracticeNote();
+  actionButton.textContent = t("common.next");
+  actionButton.disabled = false;
+  revealSolutionPanel(result.outcome);
+}
+
 function revealVocabularySolution() {
   const result = globalThis.JlptN5Vocabulary.gradeAnswer(
     currentLesson,
@@ -5454,11 +5640,14 @@ function revealVocabularySolution() {
   const stats = globalThis.JlptN5Stats.recordVocabularyAttempt(
     currentLesson,
     translationInput.value,
-    result.outcome
+    result.outcome,
+    { counting: result.counting }
   );
   currentAttemptSubmittedAt = stats.exerciseHistory.at(-1)?.submittedAt;
   exerciseSubmitted = true;
   translationInput.disabled = true;
+  if (!counterSession) counterMode.hidden = true;
+  if (result.counting) return revealCountingSolution(result);
   answerRow.className = "solution-answer-row";
   answer.className = "solution-answer";
   answer.lang = isEnglishToJapanese ? "ja" : getUserLocale();
@@ -5529,6 +5718,7 @@ function revealVocabularySolution() {
     ...(wholeWordReading ? [wholeWordReading] : []),
     createVocabularyExampleElement(currentLesson.example)
   );
+  showExtraPracticeNote();
   selectVocabularyRating(result.outcome, false);
   actionButton.textContent = t("common.next");
   actionButton.disabled = false;
@@ -5579,7 +5769,7 @@ function handleVocabularyRating(event) {
 }
 
 function recordCurrentVocabularyReview() {
-  if (!["again", "good"].includes(vocabularyRating)) {
+  if (currentLesson.practiceOnly || !["again", "good"].includes(vocabularyRating)) {
     return;
   }
 
@@ -5587,11 +5777,18 @@ function recordCurrentVocabularyReview() {
     vocabularyId: currentLesson.vocabularyId,
     outcome: vocabularyRating
   }]);
+  // A drill can target the same card that is waiting behind it.
+  if (counterSession?.lesson?.vocabularyId === currentLesson.vocabularyId) {
+    counterSession.lesson.practiceOnly = true;
+  }
   currentReviewOutcomes = [{
     kind: "vocabulary",
     itemId: currentLesson.vocabularyId,
     outcome: vocabularyRating
   }];
+  // Counting history stores both scores and overall correctness. Only the
+  // counter score belongs to the existing vocabulary card.
+  if (countingRatings) return;
   globalThis.JlptN5Stats.recordVocabularyAttemptOutcome(
     currentLesson.id,
     currentAttemptSubmittedAt,
@@ -6324,7 +6521,7 @@ function handleResultKeydown(event) {
     return;
   }
   if (currentStudySection === "reading" || aiDialog.open ||
-      event.target === aiMode || event.target === aiAnother) return;
+      event.target === aiMode || event.target === aiAnother || event.target === counterMode) return;
   const canSubmitKanjiChoice = !exerciseSubmitted &&
     isKanjiChoiceExercise(currentLesson) && Boolean(selectedKanjiAnswer);
 
@@ -6462,6 +6659,8 @@ settingsDialog.addEventListener("click", handleSettingsBackdropClick);
 settingsDialog.addEventListener("close", () => profileMenuButton.focus());
 settingsDialog.addEventListener("change", handleSettingChange);
 aiMode.addEventListener("click", toggleAiGrammar);
+counterMode.addEventListener("click", toggleCounterPractice);
+counterOptions.addEventListener("change", changeCounterOptions);
 aiAnother.addEventListener("click", () => { void requestAiLesson(true); });
 aiStop.addEventListener("click", cancelAiPrompt);
 aiCancel.addEventListener("click", cancelAiPrompt);

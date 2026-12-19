@@ -43,6 +43,7 @@ const publicFiles = new Map([
   ["/katakana.js", ["katakana.js", "text/javascript; charset=utf-8"]],
   ["/kanji.js", ["kanji.js", "text/javascript; charset=utf-8"]],
   ["/vocabulary.js", ["vocabulary.js", "text/javascript; charset=utf-8"]],
+  ["/counters.js", ["counters.js", "text/javascript; charset=utf-8"]],
   ["/conjugation.js", ["conjugation.js", "text/javascript; charset=utf-8"]],
   ["/exercise-selection.js", ["exercise-selection.js", "text/javascript; charset=utf-8"]],
   ["/review.js", ["review.js", "text/javascript; charset=utf-8"]],

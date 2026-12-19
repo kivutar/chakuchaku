@@ -37,6 +37,33 @@ across all six study sections. Its progress bar counts individual SRS knowledge
 units, so one word or sentence can clear several units; failed units are mixed
 back into the same session until answered successfully.
 
+### Numbers & counters
+
+Open **Vocabulary → Numbers & counters** for unlimited practice, or
+**Vocabulaire → Nombres et compteurs** in French. After the introductory
+vocabulary card, ordinary reviews also generate fresh quantities for each
+of the 22 N5 and 3 N4 counters. The generator runs offline without AI or audio.
+
+- Translate a quantity into its full kana reading, or translate kana into
+  digits and a unit in English or French. Calendar months accept names.
+- Choose a counter and a range, or leave both on automatic. The range grows
+  as you get numbers right. The largest band includes 億 and 兆. Clock times,
+  dates and ages stay within realistic limits.
+- Tap either part of the correction to change its grade. Number accuracy
+  guides the range. The counter grade updates the original vocabulary card.
+  Extra drills on cards scheduled for later or beyond the daily new-card
+  allowance stay in history without changing their schedule.
+
+The reading tests include examples from the Japan Foundation’s
+[Irodori materials](https://www.irodori.jpf.go.jp/assets/data/elementary01/pdf/Y_L01.pdf)
+and cover pronunciation changes such as those in the guides to
+[匹](https://www.tofugu.com/japanese/japanese-counter-hiki/),
+[本](https://www.tofugu.com/japanese/japanese-counter-hon/),
+[分](https://www.tofugu.com/japanese/japanese-counter-fun/) and
+[日](https://www.tofugu.com/japanese/japanese-counter-ka-nichi/).
+
+### Daily course
+
 The `/course` route introduces new knowledge units deliberately, using the
 selected study level and daily learning pace. Its overview shows today's
 actual introductions per category and an approximate remaining goal; contextual
@@ -173,6 +200,7 @@ Development-time generation is split from the browser runtime:
 | `katakana.js` | Katakana selection, IME-safe romanization, and deterministic grading | Committed |
 | `kanji.js` | Contextual Kanji selection, reading normalization, and deterministic grading | Committed |
 | `vocabulary.js` | Bidirectional vocabulary selection, normalization, and deterministic grading | Committed |
+| `counters.js` | Number readings, randomized counter exercises and grading by component | Committed |
 | `conjugation.js` | Polite/て-form generation, reusable point mapping, and deterministic grading | Committed |
 | `assets/voices/{grammar,vocab}/*.m4a` | Generated AAC narration used directly by the browser | Committed when available |
 

@@ -94,7 +94,7 @@
       })
       .map((attempt) => ({
         itemId: attempt.vocabularyId,
-        outcome: attempt.outcome,
+        outcome: attempt.counting?.counter || attempt.outcome,
         reviewedAt: attempt.submittedAt
       }))
       .sort((left, right) => {

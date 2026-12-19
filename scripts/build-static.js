@@ -37,6 +37,7 @@ const staticFiles = [
   "katakana.js",
   "kanji.js",
   "vocabulary.js",
+  "counters.js",
   "conjugation.js",
   "exercise-selection.js",
   "review.js",

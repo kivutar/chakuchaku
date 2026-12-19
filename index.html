@@ -130,6 +130,7 @@
     <script src="katakana.js" defer></script>
     <script src="kanji.js" defer></script>
     <script src="vocabulary.js" defer></script>
+    <script src="counters.js" defer></script>
     <script src="conjugation.js" defer></script>
     <script src="exercise-selection.js" defer></script>
     <script src="review.js" defer></script>
@@ -690,6 +691,10 @@
     <main>
       <section id="reading-view" class="reading-view" aria-labelledby="reading-title" hidden></section>
       <div class="lesson">
+        <button id="counter-mode" class="counter-mode" type="button" hidden>
+          <span class="counter-mode-icon" aria-hidden="true">数</span>
+          <span class="counter-mode-label" data-i18n="counters.title">Numbers &amp; counters</span>
+        </button>
         <button class="ai-grammar-mode" type="button" id="ai-grammar-mode" hidden>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
@@ -827,6 +832,10 @@
               >Change learning pace</button>
             </div>
           </section>
+          <div class="counter-options" id="counter-options" hidden>
+            <select id="counter-unit" data-i18n-aria-label="counters.counter" aria-label="Counter"></select>
+            <select id="counter-range" data-i18n-aria-label="counters.range" aria-label="Number range"></select>
+          </div>
           <p id="exercise-kind-label" class="exercise-kind-label" data-user-language hidden></p>
           <section
             id="new-grammar-guidance"

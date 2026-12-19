@@ -81,6 +81,15 @@
     return { source: "ai", aiContext: { shape, purpose, topic, vocabularyIds } };
   }
 
+  function countingMetadata(counting) {
+    if (!Number.isSafeInteger(counting?.value) || counting.value <= 0 ||
+        !["good", "again"].includes(counting.number) || !["good", "again"].includes(counting.counter)) {
+      return {};
+    }
+    const { value, number, counter } = counting;
+    return { counting: { value, number, counter } };
+  }
+
   function normalizeExerciseHistory(history) {
     if (!Array.isArray(history)) {
       return [];
@@ -165,6 +174,7 @@
         if (attempt.section === "vocabulary") {
           return {
             section: "vocabulary",
+            ...countingMetadata(attempt.counting),
             exerciseId: attempt.exerciseId,
             vocabularyId: typeof attempt.vocabularyId === "string"
               ? attempt.vocabularyId
@@ -522,7 +532,7 @@
     exercise,
     answer,
     outcome,
-    { storage, now = new Date() } = {}
+    { storage, now = new Date(), counting } = {}
   ) {
     const resolvedStorage = getStorage(storage);
     const stats = readLearningStats({ storage: resolvedStorage });
@@ -543,6 +553,7 @@
 
     stats.exerciseHistory.push({
       section: "vocabulary",
+      ...countingMetadata(counting),
       exerciseId: exercise.id,
       vocabularyId: exercise.vocabularyId,
       text: exercise.prompt,
@@ -566,7 +577,7 @@
     exerciseId,
     submittedAt,
     outcome,
-    { storage, now = new Date() } = {}
+    { storage, now = new Date(), counting } = {}
   ) {
     const resolvedStorage = getStorage(storage);
     const stats = readLearningStats({ storage: resolvedStorage });
@@ -596,6 +607,7 @@
     const updatedAt = new Date(now).toISOString();
 
     attempt.outcome = outcome;
+    if (attempt.counting) Object.assign(attempt, countingMetadata(counting));
     stats.updatedAt = updatedAt;
     writeLearningStats(stats, resolvedStorage);
     return stats;
