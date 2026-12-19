@@ -42,7 +42,8 @@ back into the same session until answered successfully.
 Open **Vocabulary → Numbers & counters** for unlimited practice, or
 **Vocabulaire → Nombres et compteurs** in French. After the introductory
 vocabulary card, ordinary reviews also generate fresh quantities for each
-of the 22 N5 and 3 N4 counters. The generator runs offline without AI or audio.
+of the 22 N5 and 2 N4 counters that take a single quantity. Ages use 歳.
+Age groups (～代) stay in regular vocabulary. The generator runs offline without AI or audio.
 
 - Translate a quantity into its full kana reading, or translate kana into
   digits and a unit in English or French. Calendar months accept names.

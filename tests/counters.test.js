@@ -36,7 +36,7 @@ test("numerals use four-digit groups and irregular hundreds, thousands and trill
   for (const n of [0, -1, 0.1, 10000000000000000n]) assert.throws(() => counters.numeral(n));
 });
 
-test("curated readings cover all 25 counters and both meanings of 一日", () => {
+test("curated readings cover all 24 generated counters and both meanings of 一日", () => {
   const cases = {
     冊: { 1: "いっさつ", 6: "ろくさつ", 8: "はっさつ", 1200: "せんにひゃくさつ" },
     匹: { 1: "いっぴき", 3: "さんびき", 6: "ろっぴき", 30: "さんじゅっぴき", 100: "ひゃっぴき", 1000: "せんびき" },
@@ -53,9 +53,9 @@ test("curated readings cover all 25 counters and both meanings of 一日", () =>
     建て: { 2: "にかいだて", 3: "さんがいだて" }, 番: { 1: "いちばん" },
     日: { 1: "いちにち", 2: "ふつか", 7: "なのか", 14: "じゅうよっか", 19: "じゅうくにち", 20: "はつか", 24: "にじゅうよっか" },
     週間: { 1: "いっしゅうかん" }, か月: { 6: "ろっかげつ" }, 月: { 4: "しがつ", 7: "しちがつ", 9: "くがつ" },
-    年: { 4: "よねん" }, 代: { 20: "にじゅうだい" }
+    年: { 4: "よねん" }
   };
-  assert.deepEqual(new Set(Object.keys(cases)), new Set(cards.map((c) => c.term.slice(1))));
+  assert.deepEqual(new Set(Object.keys(cases)), new Set(cards.filter(counters.supports).map((c) => c.term.slice(1))));
   for (const [unit, readings] of Object.entries(cases)) {
     for (const [n, reading] of Object.entries(readings)) {
       assert.equal(exercise(unit, Number(n)).solution, reading, n + unit);
@@ -64,7 +64,23 @@ test("curated readings cover all 25 counters and both meanings of 一日", () =>
   assert.equal(exercise("日", 1, write, "fr", true).solution, "ついたち");
   assert.equal(exercise("建て", 3).quantity.written, "三階建て");
   assert.notEqual(exercise("回", 2, read).quantity.cue, exercise("階", 2, read).quantity.cue);
-  assert.notEqual(exercise("台", 20, read).quantity.cue, exercise("代", 20, read).quantity.cue);
+});
+
+test("drills only ask for exact ages, even when age groups are due", () => {
+  const group = card("代");
+  assert.equal(group.partOfSpeech, "counter");
+  assert.equal(counters.supports(group), false);
+  assert.equal(counters.generate([group]), undefined);
+  for (const stage of counters.ranges.keys()) {
+    assert.equal(counters.fits("代", stage, true), false);
+    assert.equal(counters.generate([group], { stage }), undefined);
+  }
+  const vocabularyCards = { [group.id]: { due: "2020-01-01" } };
+  const age = counters.generate([group, card("歳")], { vocabularyCards, random: () => 0.5 });
+  assert.equal(age.term, "～歳");
+  assert.equal(exercise("歳", 12, write, "fr").solution, "じゅうにさい");
+  assert.equal(grade(exercise("歳", 12, read, "fr"), "12 ans").correct, true);
+  assert.equal(grade(exercise("歳", 12, read, "fr"), "de 10 à 19 ans").correct, false);
 });
 
 test("production requires the full reading and accepts sound variants without the normal prefix shortcut", () => {
@@ -108,7 +124,6 @@ test("number errors and counter errors are independent", () => {
     [exercise("時", 9, read), "8:27", "again", "again"],
     [exercise("月", 4, read), "mars", "again", "good"],
     [exercise("月", 4, read), "month 13", "again", "again"],
-    [exercise("代", 30, read), "la vingtaine", "again", "good"],
     [exercise("度", 3, read), "twice", "again", "good"],
     [exercise("冊", 1200, read), "", "again", "again"]
   ]) {
@@ -126,17 +141,14 @@ test("recognition accepts both languages, punctuation, ordinal suffixes and digi
     ["度", 3, "3 fois"], ["度", 3, "3 times"], ["度", 3, "3 degrés"], ["度", 3, "3 degrees"],
     ["度", 1, "once"], ["度", 2, "twice"], ["番", 2, "2nd"], ["番", 2, "le 2ème"],
     ["番", 2, "2e"], ["番", 2, "the 2nd"], ["番", 2, "numéro 2"], ["番", 1, "1re"],
-    ["代", 20, "la vingtaine"], ["代", 10, "l’adolescence"], ["代", 30, "la trentaine"],
-    ["代", 20, "in my twenties"], ["代", 20, "in their twenties"],
     ["階", 3, "3ème étage"], ["階", 3, "3rd floor"], ["円", 100000000, "¥100,000,000"],
     ["月", 4, "April"], ["月", 7, "juillet"], ["日", 1, "1er", true], ["日", 4, "le 4 du mois", true],
     ["時", 9, "9:00"], ["時", 4, "4h"], ["時間", 9, "9 heures"], ["年", 2, "2 ans"],
-    ["代", 30, "trentaine"], ["建て", 3, "3-story building"]
+    ["建て", 3, "3-story building"]
   ]) assert.equal(grade(exercise(unit, n, read, "fr", calendar), answer).correct, true, answer);
   assert.equal(exercise("度", 3, write, "fr").prompt, "3 degrés");
   assert.equal(exercise("度", 3, read, "fr").meaning, "3 degrés / 3 fois");
   assert.equal(exercise("番", 2, read).meaning, "number 2 / 2nd");
-  assert.equal(grade(exercise("代", 80, read), "undefined").correct, false);
 });
 
 test("drills adapt the numeric range independently of the counter rating", () => {
@@ -174,7 +186,7 @@ test("sample every counter and band and round-trip both languages and directions
   const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   for (const locale of ["fr", "en"]) {
     const strings = JSON.parse(await source("locales/" + locale + ".json"));
-    for (const item of cards) {
+    for (const item of cards.filter(counters.supports)) {
       const unit = item.term.slice(1);
       assert.ok(strings["counters.unit." + unit]);
       for (const [stage, [min, max]] of counters.ranges.entries()) {
@@ -187,8 +199,7 @@ test("sample every counter and band and round-trip both languages and directions
           assert.match(lesson.reading, /^[ぁ-ゖ]+$/u);
           assert.equal(grade(lesson, lesson.solution).correct, true, lesson.solution);
           assert.equal(grade(lesson, "").correct, false);
-          const first = unit === "代" ? 10 : 1;
-          const other = lesson.quantity.value === first ? 2 * first : first;
+          const other = lesson.quantity.value === 1 ? 2 : 1;
           const different = exercise(unit, other, lesson.direction, locale, lesson.quantity.calendar);
           const answers = lesson.direction === write ? lesson.quantity.variants.map((v) => v.reading) : [lesson.solution];
           for (const answer of answers) {
@@ -266,8 +277,18 @@ test("standard introduction keeps its example, then a different quantity reviews
   assert.equal(ctx.currentLesson.direction, read);
   ctx.recordCurrentVocabularyReview();
   assert.equal(reviews.length, 1);
+  ctx.counterSession = undefined;
+  const group = card("代");
+  ctx.vocabularyDataPromise.set(group.id, catalogue.find((word) => word.id === group.id));
+  ctx.vocabularyExampleDataPromise.set(group.id, "私は十代です。");
+  const groupIntro = await ctx.pickNextVocabularyExercise(group.id);
+  stats.recordVocabularyAttempt(groupIntro, groupIntro.solution, "good", { storage });
+  const groupReview = await ctx.pickNextVocabularyExercise(group.id);
+  assert.equal(groupReview.term, "～代");
+  assert.equal(groupReview.example, "私は十代です。");
+  assert.equal(groupReview.quantity, undefined);
   ctx.selectProgressiveEntries = () => [];
-  ctx.counterSession.cards = [card("匹")];
+  ctx.counterSession = { cards: [card("匹")] };
   assert.equal((await ctx.pickNextVocabularyExercise()).practiceOnly, true);
 });
 

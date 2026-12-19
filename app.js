@@ -3625,7 +3625,7 @@ function toggleCounterPractice() {
     return;
   }
   const cards = prepareVocabularyItems(vocabularyById).filter((entry) =>
-    entry.partOfSpeech === "counter" && curriculumModel.isAvailable(entry.introducedAt, getStudyLevel())
+    globalThis.JlptN5Counters.supports(entry) && curriculumModel.isAvailable(entry.introducedAt, getStudyLevel())
   );
   const byName = (a, b) => a.text.localeCompare(b.text, getUserLocale());
   counterUnit.replaceChildren(new Option(t("counters.all"), ""), ...cards.map(({ term }) =>
@@ -3702,7 +3702,7 @@ async function pickNextVocabularyExercise(requestedVocabularyId) {
   }
 
   // Give the original card (including audio and example) on introduction.
-  if (exercise.partOfSpeech === "counter" && exerciseHistory.some((attempt) =>
+  if (globalThis.JlptN5Counters.supports(exercise) && exerciseHistory.some((attempt) =>
     attempt.section === "vocabulary" && attempt.vocabularyId === targetVocabularyId &&
     !attempt.counting && attempt.outcome
   )) {

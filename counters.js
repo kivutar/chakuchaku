@@ -66,9 +66,14 @@
     週間: ["しゅうかん", 52, "week|weeks", "semaine|semaines"],
     か月: ["かげつ", 36, "month|months", "mois|mois"],
     月: ["がつ", 12, "month|months", "mois|mois"],
-    年: ["ねん", 99, "year|years|yr|yrs", "an|ans|année|années"],
-    代: ["だい", 90, "age group|age groups", "tranche d’âge|tranches d’âge"]
+    年: ["ねん", 99, "year|years|yr|yrs", "an|ans|année|années"]
   };
+
+  // Only counters for a single quantity belong in generated exercises.
+  function supports(card) {
+    return card.partOfSpeech === "counter" && Object.hasOwn(units, card.term.slice(1));
+  }
+
   const dayNames = ["", "ついたち", "ふつか", "みっか", "よっか", "いつか", "むいか", "なのか", "ようか",
     "ここのか", "とおか"];
   const dates = { 14: "じゅうよっか", 20: "はつか", 24: "にじゅうよっか" };
@@ -227,19 +232,6 @@
         alternatives.push((fr ? "mois " : "month ") + count,
           ordinal(n, fr) + (fr ? " mois" : " month"), "mois de " + primary);
         break;
-      case "代": {
-        cue = fr ? "Âge" : "Age";
-        primary = fr ? "de " + n + " à " + (n + 9) + " ans" : "in one’s " + n + "s";
-        alternatives.length = 0;
-        alternatives.push(n + "s", n + "-" + (n + 9) + " ans", n + " à " + (n + 9) + " ans",
-          n + "-" + (n + 9), "in my " + n + "s", "in their " + n + "s");
-        const decade = fr
-          ? ["", "adolescence", "vingtaine", "trentaine", "quarantaine", "cinquantaine", "soixantaine"][n / 10]
-          : ["", "teens", "twenties", "thirties", "forties", "fifties", "sixties", "seventies", "eighties", "nineties"][n / 10];
-        if (decade && fr) alternatives.push(decade, (n === 10 ? "l’" : "la ") + decade);
-        if (decade && !fr) alternatives.push(decade, "in my " + decade, "in their " + decade, "in one’s " + decade);
-        break;
-      }
       case "台":
         cue = "Transport";
         break;
@@ -265,18 +257,16 @@
     const numbers = input.match(/\d+/gu) || [];
     if (numbers.length === 1 && numbers[0] === String(value)) return [true, false];
     // Counter credit requires a complete translation of another quantity.
-    // Named months, decades and repetitions can have no digits at all.
+    // Named months and repetitions can have no digits at all.
     if (!numbers.length) {
-      const max = { 月: 12, 代: 90, 回: 2, 度: 2 }[unit] || 0;
-      const step = unit === "代" ? 10 : 1;
-      for (let n = step; n <= max; n += step) {
+      const max = { 月: 12, 回: 2, 度: 2 }[unit] || 0;
+      for (let n = 1; n <= max; n++) {
         if (matches(n)) return [false, true];
       }
       return [false, false];
     }
     const n = Number(numbers[0]);
-    const valid = Number.isSafeInteger(n) && n > 0 && (scalable.has(unit) || n <= units[unit][1]) &&
-      (unit !== "代" || n % 10 === 0);
+    const valid = Number.isSafeInteger(n) && n > 0 && (scalable.has(unit) || n <= units[unit][1]);
     return [false, valid && matches(n)];
   }
 
@@ -329,9 +319,8 @@
     // Native readings such as ふたり and はたち have no regular numeral stem.
     if (unit === "人" && (matches(1) || matches(2))) return true;
     if (unit === "歳" && matches(20)) return true;
-    if (unit === "日" || unit === "月" || unit === "代") {
-      const step = unit === "代" ? 10 : 1;
-      for (let n = step; n <= units[unit][1]; n += step) {
+    if (unit === "日" || unit === "月") {
+      for (let n = 1; n <= units[unit][1]; n++) {
         if (matches(n)) return true;
       }
       return false;
@@ -389,7 +378,7 @@
   const scalable = new Set(["冊", "匹", "本", "個", "枚", "杯", "台", "軒", "回", "番", "人", "円"]);
 
   function fits(unit, stage, manual = false) {
-    return (manual && scalable.has(unit)) || ranges[stage][0] <= units[unit][1];
+    return Object.hasOwn(units, unit) && ((manual && scalable.has(unit)) || ranges[stage][0] <= units[unit][1]);
   }
 
   function adaptiveStage(attempts, maxStage = ranges.length - 1) {
@@ -415,7 +404,6 @@
     const [min, limit] = ranges[stage];
     const max = manual && scalable.has(unit) ? limit : Math.min(limit, units[unit][1]);
     const pick = (list) => list[Math.floor(random() * list.length)];
-    if (unit === "代") return stage === 0 ? 10 : 10 * (2 + Math.floor(random() * 8));
     const special = tricky.filter((n) => n >= min && n <= max);
     if (special.length && random() < 0.35) return pick(special);
     if (stage === 0) return 1 + Math.floor(random() * max);
@@ -435,6 +423,7 @@
   }
 
   function compose(card, value, direction, locale, calendar = false) {
+    if (!supports(card)) return;
     const unit = card.term.slice(1);
     const forms = readings(unit, value, calendar);
     const { primary, secondary, cue } = labels(unit, value, calendar, locale);
@@ -457,7 +446,7 @@
     vocabularyCards = {}, maxStage = ranges.length - 1, previous } = {}) {
     const attempts = history.filter((a) => a.counting && a.section === "vocabulary");
     const auto = stage === undefined;
-    const candidates = cards.filter((card) => card.partOfSpeech === "counter" && units[card.term.slice(1)]);
+    const candidates = cards.filter(supports);
     if (!candidates.length) return;
     // Apply the ceiling while replaying ratings, otherwise a hidden higher
     // stage ignores every mistake at the highest available level.
@@ -480,7 +469,6 @@
     const card = scored.sort((a, b) => b.score - a.score)[0].card;
     const unit = card.term.slice(1);
     const last = attempts.findLast((a) => a.vocabularyId === card.vocabularyId);
-    if (auto && unit === "代" && target === 0 && last?.counting.value === 10) target = 1;
     let value = sample(unit, target, random, manual);
     for (let i = 0; i < 6 && (value === last?.counting.value || value === previous?.quantity?.value); i++) {
       value = sample(unit, target, random, manual);
@@ -492,5 +480,5 @@
     return compose(card, value, direction, locale, unit === "日" && random() < 0.5);
   }
 
-  global.JlptN5Counters = Object.freeze({ numeral, readings, ranges, fits, compose, generate, gradeAnswer, adaptiveStage });
+  global.JlptN5Counters = Object.freeze({ numeral, readings, ranges, supports, fits, compose, generate, gradeAnswer, adaptiveStage });
 })(globalThis);
