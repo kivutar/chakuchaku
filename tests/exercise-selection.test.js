@@ -72,7 +72,7 @@ test("recognition exercises introduce at most one new grammar point when possibl
     { id: "two-new", grammarPointIds: ["new-b", "new-c"] }
   ];
   const history = [{
-    exerciseId: "known",
+    exerciseId: "earlier-introduction",
     grammarRatings: [
       { grammarPointId: "known-a", outcome: "good" },
       { grammarPointId: "known-b", outcome: "again" }
@@ -82,6 +82,60 @@ test("recognition exercises introduce at most one new grammar point when possibl
   assert.deepEqual(selectTarget(history, "known-a", {
     candidates: mixedExercises
   }), ["known", "one-new"]);
+});
+
+test("unseen contexts win only after targeting and limiting new points", () => {
+  const candidates = [
+    { id: "seen", grammarPointIds: ["target"] },
+    { id: "fresh-a", grammarPointIds: ["target", "new-a"] },
+    { id: "fresh-b", grammarPointIds: ["target", "new-b"] },
+    { id: "too-many", grammarPointIds: ["target", "new-a", "new-b"] },
+    { id: "unrelated", grammarPointIds: ["other"] }
+  ];
+  const history = [{ exerciseId: "seen", grammarRatings: [{ grammarPointId: "target", outcome: "again" }] }];
+  assert.deepEqual(selectTarget(history, "target", { candidates }), ["fresh-a", "fresh-b"]);
+  assert.deepEqual(selectTarget(history, "target", {
+    candidates: candidates.filter(({ id }) => !id.startsWith("fresh"))
+  }), ["seen"]);
+});
+
+test("a submitted grammar sentence counts across directions and translations", () => {
+  const recognition = [
+    { id: "a", text: "朝です。", solution: "It is morning.", grammarPointIds: ["target"] },
+    { id: "b", text: "夜です。", solution: "It is night.", grammarPointIds: ["target"] }
+  ];
+  const production = recognition.map(({ id, text, grammarPointIds }) => ({
+    id: "produce-" + id, type: "production", text: "Translate", solution: text, grammarPointIds
+  }));
+  const history = [
+    { ...completedAttempt("produce-a", ["target"]), type: "production", text: "C’est le matin.", solution: "朝です。" },
+    { exerciseId: "vocab-b", section: "vocabulary", text: "夜です。" }
+  ];
+  assert.deepEqual(selectTarget(history, "target", { candidates: recognition }), ["b"]);
+  const submitted = [{ exerciseId: "a", text: "朝です。", grammarRatings: [] }];
+  assert.deepEqual(selectTarget(submitted, "target", { candidates: production }), ["produce-b"]);
+  assert.deepEqual(selectTarget(submitted, "target", {
+    candidates: production, forcedExerciseType: "production"
+  }), ["produce-b"]);
+});
+
+test("familiar contexts skip the last matching sentence across sessions and unrelated reviews", () => {
+  const candidates = curriculumExercises.filter((exercise) =>
+    exercise.type !== "production" && exercise.grammarPointIds.includes("koto-ni-shiteiru")
+  );
+  const repeated = "story-red-box-keep-on-every-move";
+  assert.ok(candidates.some(({ id }) => id === repeated));
+  const history = [
+    ...candidates.map(({ id, grammarPointIds }) => completedAttempt(id, grammarPointIds)),
+    completedAttempt(repeated, ["te-iku"]),
+    completedAttempt("other")
+  ];
+  const pool = selectTarget(history, "koto-ni-shiteiru", { candidates });
+  assert.ok(pool.length > 0);
+  assert.deepEqual(pool, candidates.map(({ id }) => id).filter((id) => id !== repeated));
+  assert.deepEqual(selectTarget(history, "koto-ni-shiteiru", {
+    candidates: candidates.filter(({ id }) => id === repeated)
+  }), [repeated]);
 });
 
 test("target selection prefers the fewest new points for a fresh learner", () => {

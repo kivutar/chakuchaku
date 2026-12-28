@@ -616,8 +616,10 @@ Vocabulary attempt.
 Exercise selection first targets the oldest due item, then an unseen item. Once
 all available items are scheduled and none are due, it switches to uniformly
 random practice instead of repeatedly pulling the nearest future review forward.
-It randomly chooses an exercise that assesses the target while avoiding an
-immediate exercise repeat.
+For a selected grammar point and direction, the picker randomly chooses among
+eligible Japanese sentences the learner has never submitted in either direction.
+Once all are familiar, it skips the most recently practised matching sentence
+when alternatives exist. This uses saved history across sessions.
 Recognition selection prefers exercises containing no more than one grammar
 point that has never been rated. If none are available, it uses the smallest
 new-point count present so fresh learners and curriculum gaps cannot deadlock.

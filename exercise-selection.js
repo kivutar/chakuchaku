@@ -107,6 +107,40 @@
     return productionExercises.length > 0 ? productionExercises : recognitionExercises;
   }
 
+  function japaneseSentence(exercise) {
+    return getExerciseType(exercise) === "production" ? exercise.solution : exercise.text;
+  }
+
+  function preferUnseenSentences(candidates, exerciseHistory) {
+    if (candidates.length < 2) return candidates;
+
+    // Recognition and production can share the same Japanese sentence.
+    // Keep an ID fallback for history without the original reference answer.
+    const sentences = new Map(candidates.map((exercise) => [
+      exercise.id, japaneseSentence(exercise) || exercise.id
+    ]));
+    const unseen = new Set(sentences.values());
+    if (unseen.size < 2) return candidates;
+
+    let lastSeen;
+    for (let i = exerciseHistory.length - 1; i >= 0; i--) {
+      const attempt = exerciseHistory[i];
+      if (!Array.isArray(attempt?.grammarRatings)) continue;
+
+      const sentence = sentences.get(attempt.exerciseId) ?? japaneseSentence(attempt);
+      if (!unseen.delete(sentence)) continue;
+      lastSeen ??= sentence;
+
+      // When all contexts are familiar, avoid repeating the last matching
+      // one even if other exercises or a page reload intervened.
+      if (unseen.size === 0) {
+        return candidates.filter(({ id }) => sentences.get(id) !== lastSeen);
+      }
+    }
+
+    return candidates.filter(({ id }) => unseen.has(sentences.get(id)));
+  }
+
   function selectTargetExercisePool({
     candidates,
     exerciseHistory,
@@ -117,17 +151,14 @@
       return grammarPointIds.includes(targetGrammarPointId);
     });
 
-    if (
-      targetedExercises.length === 0 ||
-      forcedExerciseType ||
-      targetedExercises.every((exercise) => getExerciseType(exercise) === "production")
-    ) {
-      return targetedExercises;
-    }
-
     // Limit introductions only after the SRS target is known. This keeps the
     // one-new-point preference without hiding points that only occur together.
-    return limitNewGrammarPoints(targetedExercises, exerciseHistory);
+    const limitIntroductions = !forcedExerciseType &&
+      targetedExercises.some((exercise) => getExerciseType(exercise) === "recognition");
+    const eligible = limitIntroductions
+      ? limitNewGrammarPoints(targetedExercises, exerciseHistory)
+      : targetedExercises;
+    return preferUnseenSentences(eligible, exerciseHistory);
   }
 
   global.JlptN5ExerciseSelection = Object.freeze({
