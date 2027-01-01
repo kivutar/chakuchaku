@@ -74,6 +74,26 @@ test("the N4 curry story uses context-appropriate food and clock readings", () =
   }
 });
 
+test("the N4 fairy tale distinguishes the three flashes from the request for one more song", () => {
+  const story = prepared.find(({ id }) => id === "a-star-in-her-pocket");
+  assert.equal(story.level, "n4");
+  const reading = (number) => story.sentences[number - 1].tokens
+    .map(({ reading, surface }) => reading || surface).join("");
+  assert.match(reading(6), /もりをひとりでとおる/u);
+  assert.match(reading(8), /きていたこーとのぽけっとにはいりました/u);
+  for (const number of [9, 11, 13, 19]) assert.match(reading(number), /さんかいひか/u);
+  assert.match(reading(15), /もういっかいききたい/u);
+  const voice = createReadingVoiceItems(sources).find(({ id }) => id === story.sentences[14].id);
+  assert.match(voice.speechText, /もういっかい/u);
+  const answers = {
+    "garden-voice": "little-star", path: "together", signal: "sing",
+    "another-song": "again", return: "all-stars"
+  };
+  assert.equal(gradeAnswers(story, answers).correct, 5);
+  const encore = story.questions.find(({ id }) => id === "another-song");
+  assert.ok(encore.evidenceSentenceIds.includes(story.sentences[14].id));
+});
+
 test("comparative preference highlights the preferred side after both verbs and nouns", async () => {
   const exercises = await readJson("data/exercises.json");
   for (const prefix of ["story-", "production-story-"]) {

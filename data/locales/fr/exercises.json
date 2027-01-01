@@ -25120,5 +25120,1025 @@
         ]
       }
     ]
+  },
+  "story-pocket-star-village": {
+    "translation": "Il y a longtemps, dans un petit village près d’une montagne, vivait une petite fille qui aimait les chansons."
+  },
+  "production-story-pocket-star-village": {
+    "translation": "Il y a longtemps, dans un petit village près d’une montagne, vivait une petite fille qui aimait les chansons.",
+    "promptVocabularyHints": [
+      {
+        "word": "Il y a longtemps",
+        "vocabularyIds": [
+          "vocab-5ce8c72581d4"
+        ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "près",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "petit",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "village",
+        "vocabularyIds": [
+          "vocab-92bebda5ac98"
+        ]
+      },
+      {
+        "word": "chansons",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "aimait",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
+      },
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "vivait",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-dark": {
+    "translation": "La petite fille avait peur des endroits sombres, alors elle ne pouvait pas sortir seule la nuit."
+  },
+  "production-story-pocket-star-dark": {
+    "translation": "La petite fille avait peur des endroits sombres, alors elle ne pouvait pas sortir seule la nuit.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "sombres",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "endroits",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "nuit",
+        "vocabularyIds": [
+          "vocab-ba0c8a160c33"
+        ]
+      },
+      {
+        "word": "seule",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "sortir",
+        "vocabularyIds": [
+          "vocab-6109638dac53",
+          "vocab-b2a9df4d0301"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-voice": {
+    "translation": "Un soir de neige, au moment où la petite fille allait se coucher, elle entendit une toute petite voix qui venait du jardin."
+  },
+  "production-story-pocket-star-voice": {
+    "translation": "Un soir de neige, au moment où la petite fille allait se coucher, elle entendit une toute petite voix qui venait du jardin.",
+    "promptVocabularyHints": [
+      {
+        "word": "neige",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "soir",
+        "vocabularyIds": [
+          "vocab-42964aea18cf"
+        ]
+      },
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "se coucher",
+        "vocabularyIds": [
+          "vocab-50eb0e80c367"
+        ]
+      },
+      {
+        "word": "au moment où",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "jardin",
+        "vocabularyIds": [
+          "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "toute petite",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "voix",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "entendit",
+        "vocabularyIds": [
+          "vocab-905b4023e5c3"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-window": {
+    "translation": "Quand elle ouvrit la fenêtre pour voir, une petite étoile tombée du ciel pleurait sur la neige."
+  },
+  "production-story-pocket-star-window": {
+    "translation": "Quand elle ouvrit la fenêtre pour voir, une petite étoile tombée du ciel pleurait sur la neige.",
+    "promptVocabularyHints": [
+      {
+        "word": "fenêtre",
+        "vocabularyIds": [
+          "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "ouvrit",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "ciel",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "tombée",
+        "vocabularyIds": [
+          "vocab-ef6041e086e8"
+        ]
+      },
+      {
+        "word": "petite",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "sur la neige",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-c0f58bfab324"
+        ]
+      },
+      {
+        "word": "pleurait",
+        "vocabularyIds": [
+          "vocab-fe32ad045449"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-mountain": {
+    "translation": "« Si je grimpe sur cette montagne-là, je pourrai retourner dans le ciel », dit l’étoile."
+  },
+  "production-story-pocket-star-mountain": {
+    "translation": "« Si je grimpe sur cette montagne-là, je pourrai retourner dans le ciel », dit l’étoile.",
+    "promptVocabularyHints": [
+      {
+        "word": "cette montagne-là",
+        "vocabularyIds": [
+          "vocab-1cca7d20a36c",
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "grimpe",
+        "vocabularyIds": [
+          "vocab-ec13a01a495e"
+        ]
+      },
+      {
+        "word": "ciel",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "retourner",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-forest": {
+    "translation": "« Mais j’ai peur de traverser la forêt sombre toute seule. »"
+  },
+  "production-story-pocket-star-forest": {
+    "translation": "« Mais j’ai peur de traverser la forêt sombre toute seule. »",
+    "promptVocabularyHints": [
+      {
+        "word": "Mais",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
+        ]
+      },
+      {
+        "word": "sombre",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "forêt",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "toute seule",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "traverser",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-together": {
+    "translation": "« Moi aussi, j’ai peur, alors allons-y ensemble », dit la petite fille."
+  },
+  "production-story-pocket-star-together": {
+    "translation": "« Moi aussi, j’ai peur, alors allons-y ensemble », dit la petite fille.",
+    "promptVocabularyHints": [
+      {
+        "word": "Moi",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "ensemble",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "allons",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-pocket": {
+    "translation": "La petite étoile se glissa dans la poche du manteau que portait la fillette."
+  },
+  "production-story-pocket-star-pocket": {
+    "translation": "La petite étoile se glissa dans la poche du manteau que portait la fillette.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "fillette",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "portait",
+        "vocabularyIds": [
+          "vocab-8298c6a732a7"
+        ]
+      },
+      {
+        "word": "manteau",
+        "vocabularyIds": [
+          "vocab-138ed7cda1de"
+        ]
+      },
+      {
+        "word": "poche",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "se glissa",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-signal": {
+    "translation": "« Si tu prends peur, brille trois fois », dit la petite fille à l’étoile."
+  },
+  "production-story-pocket-star-signal": {
+    "translation": "« Si tu prends peur, brille trois fois », dit la petite fille à l’étoile.",
+    "promptVocabularyHints": [
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "prends",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "trois",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "fois",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "brille",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      },
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-promise": {
+    "translation": "« Pour que tu saches que tu n’es pas seule, je chanterai pour toi. »"
+  },
+  "production-story-pocket-star-promise": {
+    "translation": "« Pour que tu saches que tu n’es pas seule, je chanterai pour toi. »",
+    "promptVocabularyHints": [
+      {
+        "word": "seule",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "saches",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "je",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "chanterai",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-first-flashes": {
+    "translation": "Dès qu’elles entrèrent dans la forêt, l’étoile brilla trois fois à l’intérieur de la poche."
+  },
+  "production-story-pocket-star-first-flashes": {
+    "translation": "Dès qu’elles entrèrent dans la forêt, l’étoile brilla trois fois à l’intérieur de la poche.",
+    "promptVocabularyHints": [
+      {
+        "word": "forêt",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "entrèrent",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "poche",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "à l’intérieur",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "trois",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "fois",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "brilla",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-song": {
+    "translation": "La petite fille se mit à chanter une chanson que sa mère lui avait apprise."
+  },
+  "production-story-pocket-star-song": {
+    "translation": "La petite fille se mit à chanter une chanson que sa mère lui avait apprise.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "mère",
+        "vocabularyIds": [
+          "vocab-b27125f41e7c"
+        ]
+      },
+      {
+        "word": "apprise",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "chanson",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "chanter",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-second-flashes": {
+    "translation": "Alors que la petite fille venait à peine de finir de chanter, l’étoile brilla de nouveau trois fois."
+  },
+  "production-story-pocket-star-second-flashes": {
+    "translation": "Alors que la petite fille venait à peine de finir de chanter, l’étoile brilla de nouveau trois fois.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "chanter",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "de nouveau",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "trois",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "fois",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "brilla",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-question": {
+    "translation": "« Tu as encore peur ? » demanda la petite fille."
+  },
+  "production-story-pocket-star-question": {
+    "translation": "« Tu as encore peur ? » demanda la petite fille.",
+    "promptVocabularyHints": [
+      {
+        "word": "encore",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "demanda",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-encore": {
+    "translation": "« Je n’ai plus peur, mais j’ai envie d’entendre cette chanson encore une fois », répondit l’étoile."
+  },
+  "production-story-pocket-star-encore": {
+    "translation": "« Je n’ai plus peur, mais j’ai envie d’entendre cette chanson encore une fois », répondit l’étoile.",
+    "promptVocabularyHints": [
+      {
+        "word": "plus",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "encore une fois",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1",
+          "vocab-5d8047464c5d",
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "entendre",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "cette",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "chanson",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "répondit",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-summit": {
+    "translation": "La petite fille rit et continua de chanter jusqu’à ce qu’elles arrivent au point le plus haut de la montagne."
+  },
+  "production-story-pocket-star-summit": {
+    "translation": "La petite fille rit et continua de chanter jusqu’à ce qu’elles arrivent au point le plus haut de la montagne.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "rit",
+        "vocabularyIds": [
+          "vocab-4f4fa5bb1705"
+        ]
+      },
+      {
+        "word": "montagne",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "le plus haut",
+        "vocabularyIds": [
+          "vocab-8a98a8e471f7",
+          "vocab-775979a197ea"
+        ]
+      },
+      {
+        "word": "point",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "arrivent",
+        "vocabularyIds": [
+          "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "chanter",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-goodbye": {
+    "translation": "« Merci de m’avoir amenée jusqu’ici », dit l’étoile, puis elle remonta dans le ciel."
+  },
+  "production-story-pocket-star-goodbye": {
+    "translation": "« Merci de m’avoir amenée jusqu’ici », dit l’étoile, puis elle remonta dans le ciel.",
+    "promptVocabularyHints": [
+      {
+        "word": "jusqu’ici",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
+      },
+      {
+        "word": "amenée",
+        "vocabularyIds": [
+          "vocab-f97da654d8fa"
+        ]
+      },
+      {
+        "word": "Merci",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
+        ]
+      },
+      {
+        "word": "dit",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "étoile",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "ciel",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "remonta",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-alone": {
+    "translation": "Au moment où la petite fille allait entrer seule dans la forêt, elle eut de nouveau peur."
+  },
+  "production-story-pocket-star-alone": {
+    "translation": "Au moment où la petite fille allait entrer seule dans la forêt, elle eut de nouveau peur.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "seule",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forêt",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "entrer",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "Au moment où",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "de nouveau",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "eut",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "peur",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-sky": {
+    "translation": "À cet instant, toutes les étoiles du ciel brillèrent trois fois en même temps."
+  },
+  "production-story-pocket-star-sky": {
+    "translation": "À cet instant, toutes les étoiles du ciel brillèrent trois fois en même temps.",
+    "promptVocabularyHints": [
+      {
+        "word": "cet",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "instant",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "ciel",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "étoiles",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "toutes",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "en même temps",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "trois",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "fois",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "brillèrent",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  "story-pocket-star-home": {
+    "translation": "La petite fille rentra seule chez elle en traversant la forêt et en chantant un peu plus fort que d’habitude."
+  },
+  "production-story-pocket-star-home": {
+    "translation": "La petite fille rentra seule chez elle en traversant la forêt et en chantant un peu plus fort que d’habitude.",
+    "promptVocabularyHints": [
+      {
+        "word": "petite fille",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "habitude",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
+      },
+      {
+        "word": "un peu",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "plus fort",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "chantant",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "seule",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forêt",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "traversant",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "rentra",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ]
   }
 }

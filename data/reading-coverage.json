@@ -1,11 +1,11 @@
 {
-  "totalPassages": 11,
-  "totalSentences": 220,
+  "totalPassages": 12,
+  "totalSentences": 240,
   "levels": [
     {
       "level": "n5",
       "totalPoints": 206,
-      "coveredPoints": 136,
+      "coveredPoints": 139,
       "uncoveredPointIds": [
         "predicate-final-order",
         "topic-comment-structure",
@@ -14,13 +14,11 @@
         "plain-polite-register",
         "nonpast-tense",
         "predicate-types",
-        "copula-negative-plain",
         "copula-negative-polite",
         "copula-past-negative",
         "noun-connective-de",
         "ni-frequency",
         "mo-emphasis",
-        "kedo-contrast",
         "shikashi-connector",
         "soshite-connector",
         "shi-additive-reason",
@@ -47,7 +45,6 @@
         "ta-koto-ga-aru",
         "nakute-wa-ikenai",
         "nakya-nakucha",
-        "you-ni-purpose",
         "i-adjective-class",
         "ii-irregular",
         "na-adjective-class",
@@ -82,7 +79,7 @@
     {
       "level": "n4",
       "totalPoints": 97,
-      "coveredPoints": 30,
+      "coveredPoints": 35,
       "uncoveredPointIds": [
         "koto-ni-naru",
         "hazu-ga-nai",
@@ -91,21 +88,16 @@
         "causative-form",
         "causative-passive-form",
         "imperative-form",
-        "ba-conditional",
         "ba-yokatta",
         "transitive-intransitive",
         "hitsuyou-ga-aru",
         "nasai-command",
         "you-ni-naru",
-        "stem-hajimeru",
-        "stem-owaru",
-        "stem-tsuzukeru",
         "stem-dasu",
         "tagaru",
         "garu",
         "gari",
         "te-hoshii",
-        "te-kurete-arigatou",
         "te-sumimasen",
         "te-itadakemasen-ka",
         "te-yaru",
@@ -719,6 +711,64 @@
         "yotei-da",
         "you-ni-suru"
       ]
+    },
+    {
+      "id": "a-star-in-her-pocket",
+      "level": "n4",
+      "title": {
+        "en": "A star in her pocket",
+        "fr": "Une étoile dans sa poche"
+      },
+      "sentences": 20,
+      "grammarPointIds": [
+        "ba-conditional",
+        "common-counters",
+        "copula-negative-plain",
+        "de-action-location",
+        "demo-connector",
+        "ga-subject",
+        "i-adjective-negative",
+        "ichiban-superlative",
+        "kara-reason",
+        "kedo-contrast",
+        "koto-ga-dekiru",
+        "mada",
+        "made-end",
+        "mieru-kikoeru",
+        "mo-addition",
+        "nagara",
+        "naru-ku-change",
+        "ni-destination",
+        "no-desu",
+        "no-nominalizer",
+        "no-question",
+        "noni-concession",
+        "o-route",
+        "plain-volitional",
+        "potential-form",
+        "relative-clause",
+        "stem-hajimeru",
+        "stem-owaru",
+        "stem-tsuzukeru",
+        "suki-kirai",
+        "ta-bakari",
+        "tai-desire",
+        "tara-conditional",
+        "te-ageru",
+        "te-iku",
+        "te-iru-progressive",
+        "te-iru-result-state",
+        "te-kurete-arigatou",
+        "te-miru",
+        "te-morau",
+        "to-conditional",
+        "to-quotation",
+        "toki",
+        "verb-masen-deshita",
+        "yori-comparison",
+        "you-ni-purpose",
+        "you-to-suru"
+      ]
     }
   ],
   "points": [
@@ -763,8 +813,8 @@
       "level": "n5",
       "name": "Relative clauses",
       "pattern": "plain clause + noun",
-      "sentences": 10,
-      "passages": 8,
+      "sentences": 13,
+      "passages": 9,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -805,6 +855,18 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-18"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-01"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-08"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-12"
         }
       ]
     },
@@ -854,9 +916,14 @@
       "level": "n5",
       "name": "Plain negative copula",
       "pattern": "じゃない / ではない",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-10"
+        }
+      ]
     },
     {
       "id": "copula-negative-polite",
@@ -940,8 +1007,8 @@
       "level": "n5",
       "name": "Subject marker",
       "pattern": "が",
-      "sentences": 6,
-      "passages": 5,
+      "sentences": 7,
+      "passages": 6,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -966,6 +1033,10 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-06"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-19"
         }
       ]
     },
@@ -1074,8 +1145,8 @@
       "level": "n5",
       "name": "Route marker",
       "pattern": "を",
-      "sentences": 4,
-      "passages": 3,
+      "sentences": 6,
+      "passages": 4,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -1092,6 +1163,14 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-10"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-06"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-20"
         }
       ]
     },
@@ -1126,8 +1205,8 @@
       "level": "n5",
       "name": "Destination marker",
       "pattern": "に",
-      "sentences": 10,
-      "passages": 6,
+      "sentences": 11,
+      "passages": 7,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -1168,6 +1247,10 @@
         {
           "passageId": "the-wrong-train",
           "sentenceId": "reading-wrong-train-18"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-08"
         }
       ]
     },
@@ -1369,8 +1452,8 @@
       "level": "n5",
       "name": "Action location marker",
       "pattern": "で",
-      "sentences": 17,
-      "passages": 6,
+      "sentences": 18,
+      "passages": 7,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -1439,6 +1522,10 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-16"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-11"
         }
       ]
     },
@@ -1533,8 +1620,8 @@
       "level": "n5",
       "name": "Quotation marker",
       "pattern": "clause と",
-      "sentences": 23,
-      "passages": 10,
+      "sentences": 25,
+      "passages": 11,
       "references": [
         {
           "passageId": "my-first-library-card",
@@ -1627,6 +1714,14 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-14"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-14"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-17"
         }
       ]
     },
@@ -1733,8 +1828,8 @@
       "level": "n5",
       "name": "Also and too",
       "pattern": "も",
-      "sentences": 16,
-      "passages": 9,
+      "sentences": 17,
+      "passages": 10,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -1799,6 +1894,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-17"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-07"
         }
       ]
     },
@@ -1994,8 +2093,8 @@
       "level": "n5",
       "name": "End point and limit",
       "pattern": "まで",
-      "sentences": 3,
-      "passages": 3,
+      "sentences": 4,
+      "passages": 4,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -2008,6 +2107,10 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-15"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-16"
         }
       ]
     },
@@ -2016,8 +2119,8 @@
       "level": "n5",
       "name": "Reason with から",
       "pattern": "plain clause + から",
-      "sentences": 3,
-      "passages": 3,
+      "sentences": 4,
+      "passages": 4,
       "references": [
         {
           "passageId": "the-wrong-train",
@@ -2030,6 +2133,10 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-08"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-07"
         }
       ]
     },
@@ -2126,17 +2233,22 @@
       "level": "n5",
       "name": "Contrast with けど",
       "pattern": "けど / けれど / けれども",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-15"
+        }
+      ]
     },
     {
       "id": "demo-connector",
       "level": "n5",
       "name": "However",
       "pattern": "でも",
-      "sentences": 10,
-      "passages": 9,
+      "sentences": 11,
+      "passages": 10,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -2177,6 +2289,10 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-18"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-06"
         }
       ]
     },
@@ -2575,12 +2691,16 @@
       "level": "n5",
       "name": "Polite past-negative verbs",
       "pattern": "～ませんでした",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "the-wrong-train",
           "sentenceId": "reading-wrong-train-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-02"
         }
       ]
     },
@@ -2676,8 +2796,8 @@
       "level": "n5",
       "name": "Ongoing action",
       "pattern": "～ている",
-      "sentences": 4,
-      "passages": 4,
+      "sentences": 5,
+      "passages": 5,
       "references": [
         {
           "passageId": "my-first-library-card",
@@ -2694,6 +2814,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-12"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-04"
         }
       ]
     },
@@ -2702,8 +2826,8 @@
       "level": "n5",
       "name": "Resulting state and repeated action",
       "pattern": "～ている",
-      "sentences": 5,
-      "passages": 4,
+      "sentences": 7,
+      "passages": 5,
       "references": [
         {
           "passageId": "a-voice-in-the-classroom",
@@ -2724,6 +2848,14 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-17"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-01"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-08"
         }
       ]
     },
@@ -2962,8 +3094,8 @@
       "level": "n5",
       "name": "Want to do",
       "pattern": "verb stem + たい",
-      "sentences": 16,
-      "passages": 9,
+      "sentences": 17,
+      "passages": 10,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -3028,6 +3160,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-19"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-15"
         }
       ]
     },
@@ -3125,8 +3261,8 @@
       "level": "n5",
       "name": "Nominalization with の",
       "pattern": "plain verb + の",
-      "sentences": 4,
-      "passages": 3,
+      "sentences": 5,
+      "passages": 4,
       "references": [
         {
           "passageId": "a-cake-for-mum",
@@ -3143,6 +3279,10 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-14"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-06"
         }
       ]
     },
@@ -3151,8 +3291,8 @@
       "level": "n5",
       "name": "Ability",
       "pattern": "dictionary form + ことができる",
-      "sentences": 3,
-      "passages": 2,
+      "sentences": 4,
+      "passages": 3,
       "references": [
         {
           "passageId": "grandpas-first-email",
@@ -3165,6 +3305,10 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-08"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-05"
         }
       ]
     },
@@ -3273,8 +3417,8 @@
       "level": "n5",
       "name": "If and when",
       "pattern": "～たら",
-      "sentences": 3,
-      "passages": 3,
+      "sentences": 4,
+      "passages": 4,
       "references": [
         {
           "passageId": "a-hungry-student",
@@ -3287,6 +3431,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-15"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-09"
         }
       ]
     },
@@ -3295,8 +3443,8 @@
       "level": "n5",
       "name": "When",
       "pattern": "plain form + とき",
-      "sentences": 8,
-      "passages": 7,
+      "sentences": 10,
+      "passages": 8,
       "references": [
         {
           "passageId": "my-first-library-card",
@@ -3329,6 +3477,14 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-11"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-03"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-18"
         }
       ]
     },
@@ -3393,8 +3549,8 @@
       "level": "n5",
       "name": "Try doing",
       "pattern": "～てみる",
-      "sentences": 5,
-      "passages": 4,
+      "sentences": 6,
+      "passages": 5,
       "references": [
         {
           "passageId": "grandpas-first-email",
@@ -3415,6 +3571,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-12"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-04"
         }
       ]
     },
@@ -3441,12 +3601,16 @@
       "level": "n5",
       "name": "While doing",
       "pattern": "verb stem + ながら",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "grandpas-first-email",
           "sentenceId": "reading-grandpa-email-12"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-20"
         }
       ]
     },
@@ -3529,17 +3693,22 @@
       "level": "n5",
       "name": "So that",
       "pattern": "plain form + ように",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-10"
+        }
+      ]
     },
     {
       "id": "to-conditional",
       "level": "n5",
       "name": "Automatic condition",
       "pattern": "plain non-past + と",
-      "sentences": 8,
-      "passages": 6,
+      "sentences": 10,
+      "passages": 7,
       "references": [
         {
           "passageId": "a-voice-in-the-classroom",
@@ -3572,6 +3741,14 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-14"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-04"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-11"
         }
       ]
     },
@@ -3625,12 +3802,16 @@
       "level": "n5",
       "name": "Negative i-adjectives",
       "pattern": "～くない / ～くないです",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "sunday-at-the-park",
           "sentenceId": "reading-sunday-park-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-15"
         }
       ]
     },
@@ -3833,8 +4014,8 @@
       "level": "n5",
       "name": "Become with くなる",
       "pattern": "～くなる",
-      "sentences": 3,
-      "passages": 3,
+      "sentences": 5,
+      "passages": 4,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -3847,6 +4028,14 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-15"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-18"
         }
       ]
     },
@@ -3891,8 +4080,8 @@
       "level": "n5",
       "name": "Likes and dislikes",
       "pattern": "noun が好き / 嫌い",
-      "sentences": 5,
-      "passages": 3,
+      "sentences": 6,
+      "passages": 4,
       "references": [
         {
           "passageId": "a-cake-for-mum",
@@ -3913,6 +4102,10 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-11"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-01"
         }
       ]
     },
@@ -4094,8 +4287,8 @@
       "level": "n5",
       "name": "Comparison baseline",
       "pattern": "A より B",
-      "sentences": 7,
-      "passages": 4,
+      "sentences": 8,
+      "passages": 5,
       "references": [
         {
           "passageId": "a-cake-for-mum",
@@ -4124,6 +4317,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-20"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-20"
         }
       ]
     },
@@ -4159,8 +4356,8 @@
       "level": "n5",
       "name": "Superlative",
       "pattern": "～で ... が一番",
-      "sentences": 3,
-      "passages": 1,
+      "sentences": 4,
+      "passages": 2,
       "references": [
         {
           "passageId": "learning-to-love-dark-souls",
@@ -4173,6 +4370,10 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-16"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-16"
         }
       ]
     },
@@ -4238,8 +4439,8 @@
       "level": "n5",
       "name": "Common classifiers",
       "pattern": "人 / 枚 / 本 / 冊 / 台 / 匹 / 回 / 階 / 歳",
-      "sentences": 9,
-      "passages": 7,
+      "sentences": 12,
+      "passages": 8,
       "references": [
         {
           "passageId": "sunday-at-the-park",
@@ -4276,6 +4477,18 @@
         {
           "passageId": "a-day-in-kyoto",
           "sentenceId": "reading-kyoto-trip-15"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-11"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-19"
         }
       ]
     },
@@ -4358,8 +4571,8 @@
       "level": "n5",
       "name": "Still and not yet",
       "pattern": "まだ",
-      "sentences": 2,
-      "passages": 2,
+      "sentences": 3,
+      "passages": 3,
       "references": [
         {
           "passageId": "the-wrong-train",
@@ -4368,6 +4581,10 @@
         {
           "passageId": "a-hungry-student",
           "sentenceId": "reading-hungry-student-04"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-14"
         }
       ]
     },
@@ -4478,12 +4695,16 @@
       "level": "n5",
       "name": "Do for someone",
       "pattern": "～てあげる",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "a-cake-for-mum",
           "sentenceId": "reading-birthday-cake-20"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-10"
         }
       ]
     },
@@ -4522,8 +4743,8 @@
       "level": "n5",
       "name": "Have someone do",
       "pattern": "～てもらう",
-      "sentences": 3,
-      "passages": 2,
+      "sentences": 4,
+      "passages": 3,
       "references": [
         {
           "passageId": "a-cake-for-mum",
@@ -4536,6 +4757,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-16"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-12"
         }
       ]
     },
@@ -4923,8 +5148,8 @@
       "level": "n5",
       "name": "Explanation and context",
       "pattern": "～のです / ～んです",
-      "sentences": 4,
-      "passages": 3,
+      "sentences": 5,
+      "passages": 4,
       "references": [
         {
           "passageId": "a-voice-in-the-classroom",
@@ -4941,6 +5166,10 @@
         {
           "passageId": "learning-to-love-dark-souls",
           "sentenceId": "reading-dark-souls-05"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-05"
         }
       ]
     },
@@ -4949,12 +5178,16 @@
       "level": "n5",
       "name": "Explanatory casual question",
       "pattern": "plain form + の？",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "the-red-box",
           "sentenceId": "reading-red-box-11"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-14"
         }
       ]
     },
@@ -5027,8 +5260,8 @@
       "level": "n5",
       "name": "Spontaneous visibility and audibility",
       "pattern": "見える / 聞こえる",
-      "sentences": 4,
-      "passages": 2,
+      "sentences": 5,
+      "passages": 3,
       "references": [
         {
           "passageId": "a-voice-in-the-classroom",
@@ -5045,6 +5278,10 @@
         {
           "passageId": "grandpas-first-email",
           "sentenceId": "reading-grandpa-email-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-03"
         }
       ]
     },
@@ -5053,12 +5290,16 @@
       "level": "n4",
       "name": "Plain volitional",
       "pattern": "～よう / ～おう",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-09"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-07"
         }
       ]
     },
@@ -5081,8 +5322,8 @@
       "level": "n4",
       "name": "Potential form",
       "pattern": "～える / ～られる / できる",
-      "sentences": 2,
-      "passages": 2,
+      "sentences": 3,
+      "passages": 3,
       "references": [
         {
           "passageId": "the-red-box",
@@ -5091,6 +5332,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-03"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-02"
         }
       ]
     },
@@ -5190,12 +5435,16 @@
       "level": "n4",
       "name": "Movement away or continuation",
       "pattern": "～ていく",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "the-red-box",
           "sentenceId": "reading-red-box-15"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-17"
         }
       ]
     },
@@ -5286,9 +5535,14 @@
       "level": "n4",
       "name": "Conditional with ば",
       "pattern": "～ば / ～れば",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-05"
+        }
+      ]
     },
     {
       "id": "ba-yokatta",
@@ -5372,12 +5626,20 @@
       "level": "n4",
       "name": "Attempt or be about to",
       "pattern": "volitional + とする",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 3,
+      "passages": 2,
       "references": [
         {
           "passageId": "the-red-box",
           "sentenceId": "reading-red-box-07"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-03"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-18"
         }
       ]
     },
@@ -5408,27 +5670,42 @@
       "level": "n4",
       "name": "Begin doing",
       "pattern": "verb stem + 始める",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-12"
+        }
+      ]
     },
     {
       "id": "stem-owaru",
       "level": "n4",
       "name": "Finish doing",
       "pattern": "verb stem + 終わる",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-13"
+        }
+      ]
     },
     {
       "id": "stem-tsuzukeru",
       "level": "n4",
       "name": "Continue doing",
       "pattern": "verb stem + 続ける",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-16"
+        }
+      ]
     },
     {
       "id": "stem-dasu",
@@ -5480,9 +5757,14 @@
       "level": "n4",
       "name": "Thank someone for an action",
       "pattern": "～てくれてありがとう",
-      "sentences": 0,
-      "passages": 0,
-      "references": []
+      "sentences": 1,
+      "passages": 1,
+      "references": [
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-17"
+        }
+      ]
     },
     {
       "id": "te-sumimasen",
@@ -5580,12 +5862,16 @@
       "level": "n4",
       "name": "Have only just done",
       "pattern": "past form + ばかり",
-      "sentences": 1,
-      "passages": 1,
+      "sentences": 2,
+      "passages": 2,
       "references": [
         {
           "passageId": "the-red-box",
           "sentenceId": "reading-red-box-01"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-13"
         }
       ]
     },
@@ -5667,8 +5953,8 @@
       "level": "n4",
       "name": "Unexpected contrast with のに",
       "pattern": "verb / い-adjective plain form + のに; な-adjective / noun + なのに",
-      "sentences": 2,
-      "passages": 2,
+      "sentences": 3,
+      "passages": 3,
       "references": [
         {
           "passageId": "the-red-box",
@@ -5677,6 +5963,10 @@
         {
           "passageId": "curry-for-tonight",
           "sentenceId": "reading-evening-curry-13"
+        },
+        {
+          "passageId": "a-star-in-her-pocket",
+          "sentenceId": "reading-pocket-star-13"
         }
       ]
     },

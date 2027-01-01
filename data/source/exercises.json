@@ -38914,5 +38914,1321 @@
         ]
       }
     ]
+  },
+  {
+    "id": "story-pocket-star-village",
+    "readingSentenceId": "reading-pocket-star-01",
+    "solution": "Once upon a time, in a small village near a mountain, there lived a little girl who loved songs.",
+    "grammarPointIds": [
+      "relative-clause",
+      "suki-kirai",
+      "te-iru-result-state"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-village",
+    "readingSentenceId": "reading-pocket-star-01",
+    "type": "production",
+    "text": "Once upon a time, in a small village near a mountain, there lived a little girl who loved songs.",
+    "grammarPointIds": [
+      "relative-clause",
+      "suki-kirai",
+      "te-iru-result-state"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "Once upon a time",
+        "vocabularyIds": [
+          "vocab-5ce8c72581d4"
+        ]
+      },
+      {
+        "word": "mountain",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "near",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "village",
+        "vocabularyIds": [
+          "vocab-92bebda5ac98"
+        ]
+      },
+      {
+        "word": "songs",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "loved",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
+      },
+      {
+        "word": "little girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "lived",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-dark",
+    "readingSentenceId": "reading-pocket-star-02",
+    "solution": "The girl was afraid of dark places, so she couldn’t go outside alone at night.",
+    "grammarPointIds": [
+      "potential-form",
+      "verb-masen-deshita"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-dark",
+    "readingSentenceId": "reading-pocket-star-02",
+    "type": "production",
+    "text": "The girl was afraid of dark places, so she couldn’t go outside alone at night.",
+    "grammarPointIds": [
+      "potential-form",
+      "verb-masen-deshita"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "places",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "afraid",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "night",
+        "vocabularyIds": [
+          "vocab-ba0c8a160c33"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "go outside",
+        "vocabularyIds": [
+          "vocab-6109638dac53",
+          "vocab-b2a9df4d0301"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-voice",
+    "readingSentenceId": "reading-pocket-star-03",
+    "solution": "One snowy evening, just as the girl was about to go to bed, she heard a tiny voice coming from the garden.",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "mieru-kikoeru"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-voice",
+    "readingSentenceId": "reading-pocket-star-03",
+    "type": "production",
+    "text": "One snowy evening, just as the girl was about to go to bed, she heard a tiny voice coming from the garden.",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "mieru-kikoeru"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "snowy",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "evening",
+        "vocabularyIds": [
+          "vocab-42964aea18cf"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "go to bed",
+        "vocabularyIds": [
+          "vocab-50eb0e80c367"
+        ]
+      },
+      {
+        "word": "just as",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "garden",
+        "vocabularyIds": [
+          "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "tiny",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "voice",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "heard",
+        "vocabularyIds": [
+          "vocab-905b4023e5c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-window",
+    "readingSentenceId": "reading-pocket-star-04",
+    "solution": "When she opened the window to see, a little star that had fallen from the sky was crying in the snow.",
+    "grammarPointIds": [
+      "te-miru",
+      "to-conditional",
+      "te-iru-progressive"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-window",
+    "readingSentenceId": "reading-pocket-star-04",
+    "type": "production",
+    "text": "When she opened the window to see, a little star that had fallen from the sky was crying in the snow.",
+    "grammarPointIds": [
+      "te-miru",
+      "to-conditional",
+      "te-iru-progressive"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "window",
+        "vocabularyIds": [
+          "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "opened",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "fallen",
+        "vocabularyIds": [
+          "vocab-ef6041e086e8"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "in the snow",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-c0f58bfab324"
+        ]
+      },
+      {
+        "word": "crying",
+        "vocabularyIds": [
+          "vocab-fe32ad045449"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-mountain",
+    "readingSentenceId": "reading-pocket-star-05",
+    "solution": "“If I climb that mountain, I can get back to the sky,” said the star.",
+    "grammarPointIds": [
+      "ba-conditional",
+      "koto-ga-dekiru",
+      "no-desu"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-mountain",
+    "readingSentenceId": "reading-pocket-star-05",
+    "type": "production",
+    "text": "“If I climb that mountain, I can get back to the sky,” said the star.",
+    "grammarPointIds": [
+      "ba-conditional",
+      "koto-ga-dekiru",
+      "no-desu"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "that mountain",
+        "vocabularyIds": [
+          "vocab-1cca7d20a36c",
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "climb",
+        "vocabularyIds": [
+          "vocab-ec13a01a495e"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "get back",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-forest",
+    "readingSentenceId": "reading-pocket-star-06",
+    "solution": "“But I’m afraid to go through the dark forest alone.”",
+    "grammarPointIds": [
+      "demo-connector",
+      "o-route",
+      "no-nominalizer"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-forest",
+    "readingSentenceId": "reading-pocket-star-06",
+    "type": "production",
+    "text": "“But I’m afraid to go through the dark forest alone.”",
+    "grammarPointIds": [
+      "demo-connector",
+      "o-route",
+      "no-nominalizer"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "But",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "go through",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "afraid",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-together",
+    "readingSentenceId": "reading-pocket-star-07",
+    "solution": "“I’m scared too, so let’s go together,” said the girl.",
+    "grammarPointIds": [
+      "mo-addition",
+      "kara-reason",
+      "plain-volitional"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-together",
+    "readingSentenceId": "reading-pocket-star-07",
+    "type": "production",
+    "text": "“I’m scared too, so let’s go together,” said the girl.",
+    "grammarPointIds": [
+      "mo-addition",
+      "kara-reason",
+      "plain-volitional"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "I’m",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "together",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-pocket",
+    "readingSentenceId": "reading-pocket-star-08",
+    "solution": "The little star slipped into the pocket of the coat the girl was wearing.",
+    "grammarPointIds": [
+      "relative-clause",
+      "te-iru-result-state",
+      "ni-destination"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-pocket",
+    "readingSentenceId": "reading-pocket-star-08",
+    "type": "production",
+    "text": "The little star slipped into the pocket of the coat the girl was wearing.",
+    "grammarPointIds": [
+      "relative-clause",
+      "te-iru-result-state",
+      "ni-destination"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "wearing",
+        "vocabularyIds": [
+          "vocab-8298c6a732a7"
+        ]
+      },
+      {
+        "word": "coat",
+        "vocabularyIds": [
+          "vocab-138ed7cda1de"
+        ]
+      },
+      {
+        "word": "pocket",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "slipped into",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-signal",
+    "readingSentenceId": "reading-pocket-star-09",
+    "solution": "“If you get scared, flash three times,” the girl told the star.",
+    "grammarPointIds": [
+      "naru-ku-change",
+      "tara-conditional",
+      "common-counters"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-signal",
+    "readingSentenceId": "reading-pocket-star-09",
+    "type": "production",
+    "text": "“If you get scared, flash three times,” the girl told the star.",
+    "grammarPointIds": [
+      "naru-ku-change",
+      "tara-conditional",
+      "common-counters"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "get",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flash",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-promise",
+    "readingSentenceId": "reading-pocket-star-10",
+    "solution": "“I’ll sing for you so you know you’re not alone.”",
+    "grammarPointIds": [
+      "copula-negative-plain",
+      "you-ni-purpose",
+      "te-ageru"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-promise",
+    "readingSentenceId": "reading-pocket-star-10",
+    "type": "production",
+    "text": "“I’ll sing for you so you know you’re not alone.”",
+    "grammarPointIds": [
+      "copula-negative-plain",
+      "you-ni-purpose",
+      "te-ageru"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "know",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "I’ll",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "sing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-first-flashes",
+    "readingSentenceId": "reading-pocket-star-11",
+    "solution": "As soon as they entered the forest, the star flashed three times inside the pocket.",
+    "grammarPointIds": [
+      "to-conditional",
+      "de-action-location",
+      "common-counters"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-first-flashes",
+    "readingSentenceId": "reading-pocket-star-11",
+    "type": "production",
+    "text": "As soon as they entered the forest, the star flashed three times inside the pocket.",
+    "grammarPointIds": [
+      "to-conditional",
+      "de-action-location",
+      "common-counters"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "entered",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "pocket",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "inside",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-song",
+    "readingSentenceId": "reading-pocket-star-12",
+    "solution": "The girl began to sing a song her mother had taught her.",
+    "grammarPointIds": [
+      "te-morau",
+      "relative-clause",
+      "stem-hajimeru"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-song",
+    "readingSentenceId": "reading-pocket-star-12",
+    "type": "production",
+    "text": "The girl began to sing a song her mother had taught her.",
+    "grammarPointIds": [
+      "te-morau",
+      "relative-clause",
+      "stem-hajimeru"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-b27125f41e7c"
+        ]
+      },
+      {
+        "word": "taught",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "song",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "sing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-second-flashes",
+    "readingSentenceId": "reading-pocket-star-13",
+    "solution": "Even though the girl had only just finished singing, the star flashed three times again.",
+    "grammarPointIds": [
+      "stem-owaru",
+      "ta-bakari",
+      "noni-concession"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-second-flashes",
+    "readingSentenceId": "reading-pocket-star-13",
+    "type": "production",
+    "text": "Even though the girl had only just finished singing, the star flashed three times again.",
+    "grammarPointIds": [
+      "stem-owaru",
+      "ta-bakari",
+      "noni-concession"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-question",
+    "readingSentenceId": "reading-pocket-star-14",
+    "solution": "“Are you still scared?” the girl asked.",
+    "grammarPointIds": [
+      "mada",
+      "no-question",
+      "to-quotation"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-question",
+    "readingSentenceId": "reading-pocket-star-14",
+    "type": "production",
+    "text": "“Are you still scared?” the girl asked.",
+    "grammarPointIds": [
+      "mada",
+      "no-question",
+      "to-quotation"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "still",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-encore",
+    "readingSentenceId": "reading-pocket-star-15",
+    "solution": "“I’m not scared anymore, but I want to hear that song one more time,” the star replied.",
+    "grammarPointIds": [
+      "i-adjective-negative",
+      "kedo-contrast",
+      "tai-desire"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-encore",
+    "readingSentenceId": "reading-pocket-star-15",
+    "type": "production",
+    "text": "“I’m not scared anymore, but I want to hear that song one more time,” the star replied.",
+    "grammarPointIds": [
+      "i-adjective-negative",
+      "kedo-contrast",
+      "tai-desire"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "anymore",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "one more time",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1",
+          "vocab-5d8047464c5d",
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "hear",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "that",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "song",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-summit",
+    "readingSentenceId": "reading-pocket-star-16",
+    "solution": "The girl laughed and kept singing until they reached the highest point of the mountain.",
+    "grammarPointIds": [
+      "ichiban-superlative",
+      "made-end",
+      "stem-tsuzukeru"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-summit",
+    "readingSentenceId": "reading-pocket-star-16",
+    "type": "production",
+    "text": "The girl laughed and kept singing until they reached the highest point of the mountain.",
+    "grammarPointIds": [
+      "ichiban-superlative",
+      "made-end",
+      "stem-tsuzukeru"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "laughed",
+        "vocabularyIds": [
+          "vocab-4f4fa5bb1705"
+        ]
+      },
+      {
+        "word": "mountain",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "highest",
+        "vocabularyIds": [
+          "vocab-8a98a8e471f7",
+          "vocab-775979a197ea"
+        ]
+      },
+      {
+        "word": "point",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "reached",
+        "vocabularyIds": [
+          "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-goodbye",
+    "readingSentenceId": "reading-pocket-star-17",
+    "solution": "“Thank you for bringing me all this way,” said the star, and it went back up into the sky.",
+    "grammarPointIds": [
+      "te-kurete-arigatou",
+      "to-quotation",
+      "te-iku"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-goodbye",
+    "readingSentenceId": "reading-pocket-star-17",
+    "type": "production",
+    "text": "“Thank you for bringing me all this way,” said the star, and it went back up into the sky.",
+    "grammarPointIds": [
+      "te-kurete-arigatou",
+      "to-quotation",
+      "te-iku"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "all this way",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
+      },
+      {
+        "word": "bringing",
+        "vocabularyIds": [
+          "vocab-f97da654d8fa"
+        ]
+      },
+      {
+        "word": "Thank you",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "went back up",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-alone",
+    "readingSentenceId": "reading-pocket-star-18",
+    "solution": "Just as the girl was about to enter the forest alone, she got scared again.",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "naru-ku-change"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-alone",
+    "readingSentenceId": "reading-pocket-star-18",
+    "type": "production",
+    "text": "Just as the girl was about to enter the forest alone, she got scared again.",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "naru-ku-change"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "enter",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "Just as",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "got",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-sky",
+    "readingSentenceId": "reading-pocket-star-19",
+    "solution": "At that moment, all the stars in the sky flashed three times together.",
+    "grammarPointIds": [
+      "ga-subject",
+      "common-counters"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-sky",
+    "readingSentenceId": "reading-pocket-star-19",
+    "type": "production",
+    "text": "At that moment, all the stars in the sky flashed three times together.",
+    "grammarPointIds": [
+      "ga-subject",
+      "common-counters"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "that",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "moment",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "stars",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "all",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "together",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-home",
+    "readingSentenceId": "reading-pocket-star-20",
+    "solution": "The girl made her way home alone through the forest, singing a little louder than usual.",
+    "grammarPointIds": [
+      "yori-comparison",
+      "nagara",
+      "o-route"
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-home",
+    "readingSentenceId": "reading-pocket-star-20",
+    "type": "production",
+    "text": "The girl made her way home alone through the forest, singing a little louder than usual.",
+    "grammarPointIds": [
+      "yori-comparison",
+      "nagara",
+      "o-route"
+    ],
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "usual",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
+      },
+      {
+        "word": "a little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "louder",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "through",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "made her way home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ]
   }
 ]

@@ -3941,5 +3941,470 @@
         ]
       }
     ]
+  },
+  {
+    "id": "a-star-in-her-pocket",
+    "level": "n4",
+    "title": {
+      "en": "A star in her pocket",
+      "fr": "Une étoile dans sa poche"
+    },
+    "description": {
+      "en": "One snowy night, a girl hears a tiny voice in the garden. A fairy tale about two friends who are afraid of the dark.",
+      "fr": "Par une nuit de neige, une petite fille entend une toute petite voix dans le jardin. Un conte sur deux amies qui ont peur du noir."
+    },
+    "sentences": [
+      {
+        "id": "reading-pocket-star-01",
+        "paragraph": 1,
+        "text": "昔、山の近くの小さな村に、歌が好きな女の子が住んでいました。",
+        "speechText": "昔、山の近くの小さな村に、うたが好きな女の子が住んでいました。",
+        "grammarPointIds": [
+          "relative-clause",
+          "suki-kirai",
+          "te-iru-result-state"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-02",
+        "paragraph": 1,
+        "text": "女の子は暗い所が怖くて、夜は一人で外に出られませんでした。",
+        "tokenOverrides": {
+          "られ": {
+            "category": "auxiliary"
+          }
+        },
+        "grammarPointIds": [
+          "potential-form",
+          "verb-masen-deshita"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-03",
+        "paragraph": 1,
+        "text": "雪の降る晩、女の子が寝ようとしたとき、庭から小さな声が聞こえました。",
+        "grammarPointIds": [
+          "you-to-suru",
+          "toki",
+          "mieru-kikoeru"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-04",
+        "paragraph": 1,
+        "text": "窓を開けてみると、空から落ちてきた小さな星が雪の上で泣いていました。",
+        "grammarPointIds": [
+          "te-miru",
+          "to-conditional",
+          "te-iru-progressive"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-05",
+        "paragraph": 2,
+        "text": "「あの山に登れば、空に帰ることができるんだ」と星は言いました。",
+        "grammarPointIds": [
+          "ba-conditional",
+          "koto-ga-dekiru",
+          "no-desu"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-06",
+        "paragraph": 2,
+        "text": "「でも、暗い森を一人で通るのが怖いんだ。」",
+        "grammarPointIds": [
+          "demo-connector",
+          "o-route",
+          "no-nominalizer"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-07",
+        "paragraph": 2,
+        "text": "「私も怖いから、一緒に行こうよ」と女の子は言いました。",
+        "grammarPointIds": [
+          "mo-addition",
+          "kara-reason",
+          "plain-volitional"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-08",
+        "paragraph": 2,
+        "text": "小さな星は、女の子が着ていたコートのポケットに入りました。",
+        "grammarPointIds": [
+          "relative-clause",
+          "te-iru-result-state",
+          "ni-destination"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-09",
+        "paragraph": 3,
+        "text": "「怖くなったら、三回光ってね」と女の子は星に言いました。",
+        "grammarPointIds": [
+          "naru-ku-change",
+          "tara-conditional",
+          "common-counters"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-10",
+        "paragraph": 3,
+        "text": "「一人じゃないと分かるように、私が歌ってあげるね。」",
+        "grammarPointIds": [
+          "copula-negative-plain",
+          "you-ni-purpose",
+          "te-ageru"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-11",
+        "paragraph": 3,
+        "text": "森に入ると、ポケットの中で星が三回光りました。",
+        "grammarPointIds": [
+          "to-conditional",
+          "de-action-location",
+          "common-counters"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-12",
+        "paragraph": 3,
+        "text": "女の子は、お母さんに教えてもらった歌を歌い始めました。",
+        "grammarPointIds": [
+          "te-morau",
+          "relative-clause",
+          "stem-hajimeru"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-13",
+        "paragraph": 4,
+        "text": "女の子が歌い終わったばかりなのに、星はまた三回光りました。",
+        "grammarPointIds": [
+          "stem-owaru",
+          "ta-bakari",
+          "noni-concession"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-14",
+        "paragraph": 4,
+        "text": "「まだ怖いの？」と女の子は聞きました。",
+        "grammarPointIds": [
+          "mada",
+          "no-question",
+          "to-quotation"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-15",
+        "paragraph": 4,
+        "text": "「もう怖くないけど、その歌をもう一回聞きたいんだ」と星は答えました。",
+        "speechText": "「もう怖くないけど、その歌をもういっかい聞きたいんだ」と星は答えました。",
+        "tokenOverrides": {
+          "一": {
+            "reading": "いっ"
+          }
+        },
+        "grammarPointIds": [
+          "i-adjective-negative",
+          "kedo-contrast",
+          "tai-desire"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-16",
+        "paragraph": 4,
+        "text": "女の子は笑って、山の一番高い所に着くまで歌い続けました。",
+        "grammarPointIds": [
+          "ichiban-superlative",
+          "made-end",
+          "stem-tsuzukeru"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-17",
+        "paragraph": 5,
+        "text": "「ここまで連れてきてくれてありがとう」と言って、星は空へ帰っていきました。",
+        "grammarPointIds": [
+          "te-kurete-arigatou",
+          "to-quotation",
+          "te-iku"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-18",
+        "paragraph": 5,
+        "text": "女の子は一人で森に入ろうとしたとき、また怖くなりました。",
+        "grammarPointIds": [
+          "you-to-suru",
+          "toki",
+          "naru-ku-change"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-19",
+        "paragraph": 5,
+        "text": "そのとき、空の星がみんな、一緒に三回光りました。",
+        "grammarPointIds": [
+          "ga-subject",
+          "common-counters"
+        ]
+      },
+      {
+        "id": "reading-pocket-star-20",
+        "paragraph": 5,
+        "text": "女の子はいつもより少し大きな声で歌いながら、一人で森を通って帰りました。",
+        "speechText": "女の子はいつもより少し大きな声でうたいながら、一人で森を通って帰りました。",
+        "grammarPointIds": [
+          "yori-comparison",
+          "nagara",
+          "o-route"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "garden-voice",
+        "prompt": {
+          "en": "What was making the sound the girl heard as she was going to bed?",
+          "fr": "D’où venait la voix que la petite fille a entendue au moment de se coucher ?"
+        },
+        "choices": [
+          {
+            "id": "mother",
+            "label": {
+              "en": "Her mother singing in the garden",
+              "fr": "De sa mère qui chantait dans le jardin"
+            }
+          },
+          {
+            "id": "little-star",
+            "label": {
+              "en": "A little star crying in the snow",
+              "fr": "D’une petite étoile qui pleurait sur la neige"
+            }
+          },
+          {
+            "id": "child",
+            "label": {
+              "en": "A child calling from the forest",
+              "fr": "D’un enfant qui appelait depuis la forêt"
+            }
+          },
+          {
+            "id": "stars",
+            "label": {
+              "en": "All the stars singing together in the sky",
+              "fr": "De toutes les étoiles qui chantaient ensemble dans le ciel"
+            }
+          }
+        ],
+        "answerId": "little-star",
+        "explanation": {
+          "en": "The voice comes from the garden (庭から). When the girl opens the window, she sees a little star crying in the snow (雪の上で泣いていました).",
+          "fr": "La voix vient du jardin (庭から). En ouvrant la fenêtre, la petite fille découvre une petite étoile qui pleure sur la neige (雪の上で泣いていました)."
+        },
+        "evidenceSentenceIds": [
+          "reading-pocket-star-03",
+          "reading-pocket-star-04"
+        ]
+      },
+      {
+        "id": "path",
+        "prompt": {
+          "en": "Why does the girl suggest they go together?",
+          "fr": "Pourquoi la petite fille propose-t-elle de faire le chemin ensemble ?"
+        },
+        "choices": [
+          {
+            "id": "cold",
+            "label": {
+              "en": "They are both cold in the snow.",
+              "fr": "Elles ont toutes les deux froid dans la neige."
+            }
+          },
+          {
+            "id": "lost",
+            "label": {
+              "en": "The star doesn’t know which mountain to climb.",
+              "fr": "L’étoile ne sait pas sur quelle montagne monter."
+            }
+          },
+          {
+            "id": "lesson",
+            "label": {
+              "en": "The star wants to teach her a song on the way.",
+              "fr": "L’étoile veut lui apprendre une chanson en chemin."
+            }
+          },
+          {
+            "id": "together",
+            "label": {
+              "en": "The star is scared to cross the forest alone, and the girl is scared too.",
+              "fr": "L’étoile a peur de traverser la forêt seule, et la petite fille a peur elle aussi."
+            }
+          }
+        ],
+        "answerId": "together",
+        "explanation": {
+          "en": "The star knows how to get home but fears crossing the dark forest alone. In 私も怖いから, the girl says she is scared too. That is why she suggests 一緒に行こうよ.",
+          "fr": "L’étoile sait comment rentrer chez elle, mais elle a peur de traverser la forêt sombre toute seule. Dans 私も怖いから, la petite fille dit qu’elle aussi a peur. C’est pour cela qu’elle propose 一緒に行こうよ, « allons-y ensemble »."
+        },
+        "evidenceSentenceIds": [
+          "reading-pocket-star-02",
+          "reading-pocket-star-05",
+          "reading-pocket-star-06",
+          "reading-pocket-star-07"
+        ]
+      },
+      {
+        "id": "signal",
+        "prompt": {
+          "en": "What does the girl promise to do if the star flashes three times?",
+          "fr": "Que promet la petite fille si l’étoile brille trois fois ?"
+        },
+        "choices": [
+          {
+            "id": "sing",
+            "label": {
+              "en": "Sing so the star knows it isn’t alone",
+              "fr": "Chanter pour que l’étoile sache qu’elle n’est pas seule"
+            }
+          },
+          {
+            "id": "pocket",
+            "label": {
+              "en": "Put the star in her pocket",
+              "fr": "Mettre l’étoile dans sa poche"
+            }
+          },
+          {
+            "id": "stop",
+            "label": {
+              "en": "Stop and wait until morning",
+              "fr": "S’arrêter et attendre le matin"
+            }
+          },
+          {
+            "id": "flash",
+            "label": {
+              "en": "Flash three times in return",
+              "fr": "Briller trois fois à son tour"
+            }
+          }
+        ],
+        "answerId": "sing",
+        "explanation": {
+          "en": "三回光ってね is what the girl asks the star to do. Her part is 歌ってあげる, to sing for the star. The song is a reminder that she is there.",
+          "fr": "三回光ってね est ce que la petite fille demande à l’étoile. Avec 歌ってあげる, elle promet de chanter pour elle. La chanson rappellera à l’étoile qu’elle n’est pas seule."
+        },
+        "evidenceSentenceIds": [
+          "reading-pocket-star-09",
+          "reading-pocket-star-10",
+          "reading-pocket-star-11",
+          "reading-pocket-star-12"
+        ]
+      },
+      {
+        "id": "another-song",
+        "prompt": {
+          "en": "Why does the star flash again just after the song ends?",
+          "fr": "Pourquoi l’étoile brille-t-elle de nouveau juste après la chanson ?"
+        },
+        "choices": [
+          {
+            "id": "afraid",
+            "label": {
+              "en": "It is still afraid of the dark.",
+              "fr": "Elle a toujours peur du noir."
+            }
+          },
+          {
+            "id": "summit",
+            "label": {
+              "en": "It has spotted the top of the mountain.",
+              "fr": "Elle a aperçu le sommet de la montagne."
+            }
+          },
+          {
+            "id": "again",
+            "label": {
+              "en": "It wants to hear the song again.",
+              "fr": "Elle veut réentendre la chanson."
+            }
+          },
+          {
+            "id": "mother",
+            "label": {
+              "en": "It wants to ask who taught the girl the song.",
+              "fr": "Elle veut demander qui a appris la chanson à la petite fille."
+            }
+          }
+        ],
+        "answerId": "again",
+        "explanation": {
+          "en": "The girl asks まだ怖いの？, but the star answers もう怖くない, “I’m not scared anymore.” The reason for the second signal is その歌をもう一回聞きたい, the wish to hear the song one more time.",
+          "fr": "La petite fille demande まだ怖いの？, mais l’étoile répond もう怖くない, « je n’ai plus peur ». Elle explique son deuxième signal en disant その歌をもう一回聞きたい, « je voudrais entendre cette chanson encore une fois »."
+        },
+        "evidenceSentenceIds": [
+          "reading-pocket-star-12",
+          "reading-pocket-star-13",
+          "reading-pocket-star-14",
+          "reading-pocket-star-15"
+        ]
+      },
+      {
+        "id": "return",
+        "prompt": {
+          "en": "What happens just before the girl walks back through the forest singing?",
+          "fr": "Que se passe-t-il juste avant que la petite fille retraverse la forêt en chantant ?"
+        },
+        "choices": [
+          {
+            "id": "pocket",
+            "label": {
+              "en": "The little star slips back into her pocket.",
+              "fr": "La petite étoile retourne dans sa poche."
+            }
+          },
+          {
+            "id": "all-stars",
+            "label": {
+              "en": "All the stars in the sky flash three times together.",
+              "fr": "Toutes les étoiles du ciel brillent trois fois ensemble."
+            }
+          },
+          {
+            "id": "single",
+            "label": {
+              "en": "A single star flashes once over the mountain.",
+              "fr": "Une seule étoile brille une fois au-dessus de la montagne."
+            }
+          },
+          {
+            "id": "voice",
+            "label": {
+              "en": "She hears her mother singing from the village.",
+              "fr": "Elle entend sa mère chanter depuis le village."
+            }
+          }
+        ],
+        "answerId": "all-stars",
+        "explanation": {
+          "en": "This time the signal comes from 空の星がみんな, all the stars in the sky. They flash three times together (一緒に三回). The girl walks home alone, singing a little louder than usual.",
+          "fr": "Cette fois, le signal vient de toutes les étoiles du ciel (空の星がみんな). Elles brillent ensemble trois fois (一緒に三回). La petite fille rentre seule en chantant un peu plus fort que d’habitude."
+        },
+        "evidenceSentenceIds": [
+          "reading-pocket-star-17",
+          "reading-pocket-star-18",
+          "reading-pocket-star-19",
+          "reading-pocket-star-20"
+        ]
+      }
+    ]
   }
 ]

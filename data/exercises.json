@@ -230016,5 +230016,6915 @@
         "tokenEnd": 11
       }
     ]
+  },
+  {
+    "id": "story-pocket-star-village",
+    "minimumLevel": "n4",
+    "text": "昔、山の近くの小さな村に、歌が好きな女の子が住んでいました。",
+    "audio": "assets/voices/reading/reading-pocket-star-01.m4a",
+    "vocabularyIds": [
+      "vocab-5ce8c72581d4",
+      "vocab-ddd9dca106e2",
+      "vocab-cacc70775f3e",
+      "vocab-41e4148a48ea",
+      "vocab-92bebda5ac98",
+      "vocab-c563c884f48f",
+      "vocab-32a5e8698306",
+      "vocab-185a632e3742",
+      "vocab-405805427b97"
+    ],
+    "kanjiIds": [
+      "kanji-5c71",
+      "kanji-8fd1",
+      "kanji-5c0f",
+      "kanji-6b4c",
+      "kanji-597d",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-4f4f"
+    ],
+    "tokens": [
+      {
+        "surface": "昔",
+        "category": "noun",
+        "reading": "むかし",
+        "vocabularyId": "vocab-5ce8c72581d4"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "近く",
+        "category": "noun",
+        "reading": "ちかく",
+        "vocabularyId": "vocab-cacc70775f3e"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "村",
+        "category": "noun",
+        "reading": "むら",
+        "vocabularyId": "vocab-92bebda5ac98"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "好き",
+        "category": "adjective",
+        "reading": "すき",
+        "vocabularyId": "vocab-32a5e8698306"
+      },
+      {
+        "surface": "な",
+        "category": "auxiliary",
+        "reading": "な"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "住ん",
+        "category": "verb",
+        "reading": "すん",
+        "vocabularyId": "vocab-405805427b97"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "Once upon a time, in a small village near a mountain, there lived a little girl who loved songs.",
+    "readingSentenceId": "reading-pocket-star-01",
+    "grammarPointIds": [
+      "relative-clause",
+      "suki-kirai",
+      "te-iru-result-state"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "suki-kirai",
+        "tokenStart": 11,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-village",
+    "minimumLevel": "n4",
+    "text": "Once upon a time, in a small village near a mountain, there lived a little girl who loved songs.",
+    "audio": "assets/voices/reading/reading-pocket-star-01.m4a",
+    "vocabularyIds": [
+      "vocab-5ce8c72581d4",
+      "vocab-ddd9dca106e2",
+      "vocab-cacc70775f3e",
+      "vocab-41e4148a48ea",
+      "vocab-92bebda5ac98",
+      "vocab-c563c884f48f",
+      "vocab-32a5e8698306",
+      "vocab-185a632e3742",
+      "vocab-405805427b97"
+    ],
+    "kanjiIds": [
+      "kanji-5c71",
+      "kanji-8fd1",
+      "kanji-5c0f",
+      "kanji-6b4c",
+      "kanji-597d",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-4f4f"
+    ],
+    "tokens": [
+      {
+        "surface": "昔",
+        "category": "noun",
+        "reading": "むかし",
+        "vocabularyId": "vocab-5ce8c72581d4"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "近く",
+        "category": "noun",
+        "reading": "ちかく",
+        "vocabularyId": "vocab-cacc70775f3e"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "村",
+        "category": "noun",
+        "reading": "むら",
+        "vocabularyId": "vocab-92bebda5ac98"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "好き",
+        "category": "adjective",
+        "reading": "すき",
+        "vocabularyId": "vocab-32a5e8698306"
+      },
+      {
+        "surface": "な",
+        "category": "auxiliary",
+        "reading": "な"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "住ん",
+        "category": "verb",
+        "reading": "すん",
+        "vocabularyId": "vocab-405805427b97"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "昔、山の近くの小さな村に、歌が好きな女の子が住んでいました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-01",
+    "promptVocabularyHints": [
+      {
+        "word": "Once upon a time",
+        "vocabularyIds": [
+          "vocab-5ce8c72581d4"
+        ]
+      },
+      {
+        "word": "mountain",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "near",
+        "vocabularyIds": [
+          "vocab-cacc70775f3e"
+        ]
+      },
+      {
+        "word": "small",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "village",
+        "vocabularyIds": [
+          "vocab-92bebda5ac98"
+        ]
+      },
+      {
+        "word": "songs",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "loved",
+        "vocabularyIds": [
+          "vocab-32a5e8698306"
+        ]
+      },
+      {
+        "word": "little girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "lived",
+        "vocabularyIds": [
+          "vocab-405805427b97"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "relative-clause",
+      "suki-kirai",
+      "te-iru-result-state"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "suki-kirai",
+        "tokenStart": 11,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-dark",
+    "minimumLevel": "n4",
+    "text": "女の子は暗い所が怖くて、夜は一人で外に出られませんでした。",
+    "audio": "assets/voices/reading/reading-pocket-star-02.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-a4945bc781fd",
+      "vocab-490f6a46e947",
+      "vocab-c79c9d356804",
+      "vocab-ba0c8a160c33",
+      "vocab-7de8b40e4f57",
+      "vocab-6109638dac53",
+      "vocab-b2a9df4d0301"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-591c",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5916",
+      "kanji-51fa"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "暗い",
+        "category": "adjective",
+        "reading": "くらい",
+        "vocabularyId": "vocab-a4945bc781fd"
+      },
+      {
+        "surface": "所",
+        "category": "noun",
+        "reading": "ところ",
+        "vocabularyId": "vocab-490f6a46e947"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "夜",
+        "category": "noun",
+        "reading": "よる",
+        "vocabularyId": "vocab-ba0c8a160c33"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "外",
+        "category": "noun",
+        "reading": "そと",
+        "vocabularyId": "vocab-6109638dac53"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "出",
+        "category": "verb",
+        "reading": "で",
+        "vocabularyId": "vocab-b2a9df4d0301"
+      },
+      {
+        "surface": "られ",
+        "category": "auxiliary",
+        "reading": "られ"
+      },
+      {
+        "surface": "ませ",
+        "category": "auxiliary",
+        "reading": "ませ"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "でし",
+        "category": "auxiliary",
+        "reading": "でし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "The girl was afraid of dark places, so she couldn’t go outside alone at night.",
+    "readingSentenceId": "reading-pocket-star-02",
+    "grammarPointIds": [
+      "potential-form",
+      "verb-masen-deshita"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "potential-form",
+        "tokenStart": 15,
+        "tokenEnd": 20
+      },
+      {
+        "grammarPointId": "verb-masen-deshita",
+        "tokenStart": 16,
+        "tokenEnd": 20
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-dark",
+    "minimumLevel": "n4",
+    "text": "The girl was afraid of dark places, so she couldn’t go outside alone at night.",
+    "audio": "assets/voices/reading/reading-pocket-star-02.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-a4945bc781fd",
+      "vocab-490f6a46e947",
+      "vocab-c79c9d356804",
+      "vocab-ba0c8a160c33",
+      "vocab-7de8b40e4f57",
+      "vocab-6109638dac53",
+      "vocab-b2a9df4d0301"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-591c",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5916",
+      "kanji-51fa"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "暗い",
+        "category": "adjective",
+        "reading": "くらい",
+        "vocabularyId": "vocab-a4945bc781fd"
+      },
+      {
+        "surface": "所",
+        "category": "noun",
+        "reading": "ところ",
+        "vocabularyId": "vocab-490f6a46e947"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "夜",
+        "category": "noun",
+        "reading": "よる",
+        "vocabularyId": "vocab-ba0c8a160c33"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "外",
+        "category": "noun",
+        "reading": "そと",
+        "vocabularyId": "vocab-6109638dac53"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "出",
+        "category": "verb",
+        "reading": "で",
+        "vocabularyId": "vocab-b2a9df4d0301"
+      },
+      {
+        "surface": "られ",
+        "category": "auxiliary",
+        "reading": "られ"
+      },
+      {
+        "surface": "ませ",
+        "category": "auxiliary",
+        "reading": "ませ"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "でし",
+        "category": "auxiliary",
+        "reading": "でし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子は暗い所が怖くて、夜は一人で外に出られませんでした。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-02",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "places",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "afraid",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "night",
+        "vocabularyIds": [
+          "vocab-ba0c8a160c33"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "go outside",
+        "vocabularyIds": [
+          "vocab-6109638dac53",
+          "vocab-b2a9df4d0301"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "potential-form",
+      "verb-masen-deshita"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "potential-form",
+        "tokenStart": 15,
+        "tokenEnd": 20
+      },
+      {
+        "grammarPointId": "verb-masen-deshita",
+        "tokenStart": 16,
+        "tokenEnd": 20
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-voice",
+    "minimumLevel": "n4",
+    "text": "雪の降る晩、女の子が寝ようとしたとき、庭から小さな声が聞こえました。",
+    "audio": "assets/voices/reading/reading-pocket-star-03.m4a",
+    "vocabularyIds": [
+      "vocab-79db1765ce26",
+      "vocab-777161023023",
+      "vocab-42964aea18cf",
+      "vocab-185a632e3742",
+      "vocab-50eb0e80c367",
+      "vocab-dfb6d8ba613b",
+      "vocab-3ec9b1831a40",
+      "vocab-32b69415feac",
+      "vocab-41e4148a48ea",
+      "vocab-135a822fbf3a",
+      "vocab-905b4023e5c3"
+    ],
+    "kanjiIds": [
+      "kanji-6669",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c0f",
+      "kanji-805e"
+    ],
+    "tokens": [
+      {
+        "surface": "雪",
+        "category": "noun",
+        "reading": "ゆき",
+        "vocabularyId": "vocab-79db1765ce26"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "降る",
+        "category": "verb",
+        "reading": "ふる",
+        "vocabularyId": "vocab-777161023023"
+      },
+      {
+        "surface": "晩",
+        "category": "noun",
+        "reading": "ばん",
+        "vocabularyId": "vocab-42964aea18cf"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "寝よ",
+        "category": "verb",
+        "reading": "ねよ",
+        "vocabularyId": "vocab-50eb0e80c367"
+      },
+      {
+        "surface": "う",
+        "category": "auxiliary",
+        "reading": "う"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "し",
+        "category": "verb",
+        "reading": "し",
+        "vocabularyId": "vocab-dfb6d8ba613b"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "庭",
+        "category": "noun",
+        "reading": "にわ",
+        "vocabularyId": "vocab-32b69415feac"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "声",
+        "category": "noun",
+        "reading": "こえ",
+        "vocabularyId": "vocab-135a822fbf3a"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "聞こえ",
+        "category": "verb",
+        "reading": "きこえ",
+        "vocabularyId": "vocab-905b4023e5c3"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "One snowy evening, just as the girl was about to go to bed, she heard a tiny voice coming from the garden.",
+    "readingSentenceId": "reading-pocket-star-03",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "mieru-kikoeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "you-to-suru",
+        "tokenStart": 7,
+        "tokenEnd": 12
+      },
+      {
+        "grammarPointId": "toki",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "mieru-kikoeru",
+        "tokenStart": 19,
+        "tokenEnd": 22
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-voice",
+    "minimumLevel": "n4",
+    "text": "One snowy evening, just as the girl was about to go to bed, she heard a tiny voice coming from the garden.",
+    "audio": "assets/voices/reading/reading-pocket-star-03.m4a",
+    "vocabularyIds": [
+      "vocab-79db1765ce26",
+      "vocab-777161023023",
+      "vocab-42964aea18cf",
+      "vocab-185a632e3742",
+      "vocab-50eb0e80c367",
+      "vocab-dfb6d8ba613b",
+      "vocab-3ec9b1831a40",
+      "vocab-32b69415feac",
+      "vocab-41e4148a48ea",
+      "vocab-135a822fbf3a",
+      "vocab-905b4023e5c3"
+    ],
+    "kanjiIds": [
+      "kanji-6669",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c0f",
+      "kanji-805e"
+    ],
+    "tokens": [
+      {
+        "surface": "雪",
+        "category": "noun",
+        "reading": "ゆき",
+        "vocabularyId": "vocab-79db1765ce26"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "降る",
+        "category": "verb",
+        "reading": "ふる",
+        "vocabularyId": "vocab-777161023023"
+      },
+      {
+        "surface": "晩",
+        "category": "noun",
+        "reading": "ばん",
+        "vocabularyId": "vocab-42964aea18cf"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "寝よ",
+        "category": "verb",
+        "reading": "ねよ",
+        "vocabularyId": "vocab-50eb0e80c367"
+      },
+      {
+        "surface": "う",
+        "category": "auxiliary",
+        "reading": "う"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "し",
+        "category": "verb",
+        "reading": "し",
+        "vocabularyId": "vocab-dfb6d8ba613b"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "庭",
+        "category": "noun",
+        "reading": "にわ",
+        "vocabularyId": "vocab-32b69415feac"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "声",
+        "category": "noun",
+        "reading": "こえ",
+        "vocabularyId": "vocab-135a822fbf3a"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "聞こえ",
+        "category": "verb",
+        "reading": "きこえ",
+        "vocabularyId": "vocab-905b4023e5c3"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "雪の降る晩、女の子が寝ようとしたとき、庭から小さな声が聞こえました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-03",
+    "promptVocabularyHints": [
+      {
+        "word": "snowy",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-777161023023"
+        ]
+      },
+      {
+        "word": "evening",
+        "vocabularyIds": [
+          "vocab-42964aea18cf"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "go to bed",
+        "vocabularyIds": [
+          "vocab-50eb0e80c367"
+        ]
+      },
+      {
+        "word": "just as",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "garden",
+        "vocabularyIds": [
+          "vocab-32b69415feac"
+        ]
+      },
+      {
+        "word": "tiny",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "voice",
+        "vocabularyIds": [
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "heard",
+        "vocabularyIds": [
+          "vocab-905b4023e5c3"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "mieru-kikoeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "you-to-suru",
+        "tokenStart": 7,
+        "tokenEnd": 12
+      },
+      {
+        "grammarPointId": "toki",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "mieru-kikoeru",
+        "tokenStart": 19,
+        "tokenEnd": 22
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-window",
+    "minimumLevel": "n4",
+    "text": "窓を開けてみると、空から落ちてきた小さな星が雪の上で泣いていました。",
+    "audio": "assets/voices/reading/reading-pocket-star-04.m4a",
+    "vocabularyIds": [
+      "vocab-2c2d6564a0bc",
+      "vocab-658ff53bc114",
+      "vocab-19bd7db9d5d0",
+      "vocab-ef6041e086e8",
+      "vocab-41e4148a48ea",
+      "vocab-b76e8f757083",
+      "vocab-79db1765ce26",
+      "vocab-c0f58bfab324",
+      "vocab-fe32ad045449"
+    ],
+    "kanjiIds": [
+      "kanji-958b",
+      "kanji-7a7a",
+      "kanji-5c0f",
+      "kanji-4e0a"
+    ],
+    "tokens": [
+      {
+        "surface": "窓",
+        "category": "noun",
+        "reading": "まど",
+        "vocabularyId": "vocab-2c2d6564a0bc"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "開け",
+        "category": "verb",
+        "reading": "あけ",
+        "vocabularyId": "vocab-658ff53bc114"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "みる",
+        "category": "auxiliary",
+        "reading": "みる"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "落ち",
+        "category": "verb",
+        "reading": "おち",
+        "vocabularyId": "vocab-ef6041e086e8"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "き",
+        "category": "auxiliary",
+        "reading": "き"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "雪",
+        "category": "noun",
+        "reading": "ゆき",
+        "vocabularyId": "vocab-79db1765ce26"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "上",
+        "category": "noun",
+        "reading": "うえ",
+        "vocabularyId": "vocab-c0f58bfab324"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "泣い",
+        "category": "verb",
+        "reading": "ない",
+        "vocabularyId": "vocab-fe32ad045449"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "When she opened the window to see, a little star that had fallen from the sky was crying in the snow.",
+    "readingSentenceId": "reading-pocket-star-04",
+    "grammarPointIds": [
+      "te-miru",
+      "to-conditional",
+      "te-iru-progressive"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-miru",
+        "tokenStart": 3,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "to-conditional",
+        "tokenStart": 5,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "te-iru-progressive",
+        "tokenStart": 21,
+        "tokenEnd": 25
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-window",
+    "minimumLevel": "n4",
+    "text": "When she opened the window to see, a little star that had fallen from the sky was crying in the snow.",
+    "audio": "assets/voices/reading/reading-pocket-star-04.m4a",
+    "vocabularyIds": [
+      "vocab-2c2d6564a0bc",
+      "vocab-658ff53bc114",
+      "vocab-19bd7db9d5d0",
+      "vocab-ef6041e086e8",
+      "vocab-41e4148a48ea",
+      "vocab-b76e8f757083",
+      "vocab-79db1765ce26",
+      "vocab-c0f58bfab324",
+      "vocab-fe32ad045449"
+    ],
+    "kanjiIds": [
+      "kanji-958b",
+      "kanji-7a7a",
+      "kanji-5c0f",
+      "kanji-4e0a"
+    ],
+    "tokens": [
+      {
+        "surface": "窓",
+        "category": "noun",
+        "reading": "まど",
+        "vocabularyId": "vocab-2c2d6564a0bc"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "開け",
+        "category": "verb",
+        "reading": "あけ",
+        "vocabularyId": "vocab-658ff53bc114"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "みる",
+        "category": "auxiliary",
+        "reading": "みる"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "落ち",
+        "category": "verb",
+        "reading": "おち",
+        "vocabularyId": "vocab-ef6041e086e8"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "き",
+        "category": "auxiliary",
+        "reading": "き"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "雪",
+        "category": "noun",
+        "reading": "ゆき",
+        "vocabularyId": "vocab-79db1765ce26"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "上",
+        "category": "noun",
+        "reading": "うえ",
+        "vocabularyId": "vocab-c0f58bfab324"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "泣い",
+        "category": "verb",
+        "reading": "ない",
+        "vocabularyId": "vocab-fe32ad045449"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "窓を開けてみると、空から落ちてきた小さな星が雪の上で泣いていました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-04",
+    "promptVocabularyHints": [
+      {
+        "word": "window",
+        "vocabularyIds": [
+          "vocab-2c2d6564a0bc"
+        ]
+      },
+      {
+        "word": "opened",
+        "vocabularyIds": [
+          "vocab-658ff53bc114"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "fallen",
+        "vocabularyIds": [
+          "vocab-ef6041e086e8"
+        ]
+      },
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "in the snow",
+        "vocabularyIds": [
+          "vocab-79db1765ce26",
+          "vocab-c0f58bfab324"
+        ]
+      },
+      {
+        "word": "crying",
+        "vocabularyIds": [
+          "vocab-fe32ad045449"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "te-miru",
+      "to-conditional",
+      "te-iru-progressive"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-miru",
+        "tokenStart": 3,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "to-conditional",
+        "tokenStart": 5,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "te-iru-progressive",
+        "tokenStart": 21,
+        "tokenEnd": 25
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-mountain",
+    "minimumLevel": "n4",
+    "text": "「あの山に登れば、空に帰ることができるんだ」と星は言いました。",
+    "audio": "assets/voices/reading/reading-pocket-star-05.m4a",
+    "vocabularyIds": [
+      "vocab-1cca7d20a36c",
+      "vocab-ddd9dca106e2",
+      "vocab-ec13a01a495e",
+      "vocab-19bd7db9d5d0",
+      "vocab-944f21154c78",
+      "vocab-2ab01f1ec07e",
+      "vocab-581d18f92555",
+      "vocab-b76e8f757083",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-5c71",
+      "kanji-7a7a",
+      "kanji-5e30",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "あの",
+        "category": "determiner",
+        "reading": "あの",
+        "vocabularyId": "vocab-1cca7d20a36c"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "登れ",
+        "category": "verb",
+        "reading": "のぼれ",
+        "vocabularyId": "vocab-ec13a01a495e"
+      },
+      {
+        "surface": "ば",
+        "category": "particle",
+        "reading": "ば"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "帰る",
+        "category": "verb",
+        "reading": "かえる",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "こと",
+        "category": "noun",
+        "reading": "こと",
+        "vocabularyId": "vocab-2ab01f1ec07e"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "できる",
+        "category": "verb",
+        "reading": "できる",
+        "vocabularyId": "vocab-581d18f92555"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“If I climb that mountain, I can get back to the sky,” said the star.",
+    "readingSentenceId": "reading-pocket-star-05",
+    "grammarPointIds": [
+      "ba-conditional",
+      "koto-ga-dekiru",
+      "no-desu"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "ba-conditional",
+        "tokenStart": 4,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "koto-ga-dekiru",
+        "tokenStart": 10,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "no-desu",
+        "tokenStart": 13,
+        "tokenEnd": 15
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-mountain",
+    "minimumLevel": "n4",
+    "text": "“If I climb that mountain, I can get back to the sky,” said the star.",
+    "audio": "assets/voices/reading/reading-pocket-star-05.m4a",
+    "vocabularyIds": [
+      "vocab-1cca7d20a36c",
+      "vocab-ddd9dca106e2",
+      "vocab-ec13a01a495e",
+      "vocab-19bd7db9d5d0",
+      "vocab-944f21154c78",
+      "vocab-2ab01f1ec07e",
+      "vocab-581d18f92555",
+      "vocab-b76e8f757083",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-5c71",
+      "kanji-7a7a",
+      "kanji-5e30",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "あの",
+        "category": "determiner",
+        "reading": "あの",
+        "vocabularyId": "vocab-1cca7d20a36c"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "登れ",
+        "category": "verb",
+        "reading": "のぼれ",
+        "vocabularyId": "vocab-ec13a01a495e"
+      },
+      {
+        "surface": "ば",
+        "category": "particle",
+        "reading": "ば"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "帰る",
+        "category": "verb",
+        "reading": "かえる",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "こと",
+        "category": "noun",
+        "reading": "こと",
+        "vocabularyId": "vocab-2ab01f1ec07e"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "できる",
+        "category": "verb",
+        "reading": "できる",
+        "vocabularyId": "vocab-581d18f92555"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「あの山に登れば、空に帰ることができるんだ」と星は言いました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-05",
+    "promptVocabularyHints": [
+      {
+        "word": "that mountain",
+        "vocabularyIds": [
+          "vocab-1cca7d20a36c",
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "climb",
+        "vocabularyIds": [
+          "vocab-ec13a01a495e"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "get back",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "ba-conditional",
+      "koto-ga-dekiru",
+      "no-desu"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "ba-conditional",
+        "tokenStart": 4,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "koto-ga-dekiru",
+        "tokenStart": 10,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "no-desu",
+        "tokenStart": 13,
+        "tokenEnd": 15
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-forest",
+    "minimumLevel": "n4",
+    "text": "「でも、暗い森を一人で通るのが怖いんだ。」",
+    "audio": "assets/voices/reading/reading-pocket-star-06.m4a",
+    "vocabularyIds": [
+      "vocab-7aeac2a5dd4c",
+      "vocab-a4945bc781fd",
+      "vocab-df1a5854e12f",
+      "vocab-7de8b40e4f57",
+      "vocab-0e61b7350e45",
+      "vocab-c79c9d356804"
+    ],
+    "kanjiIds": [
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-901a"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "でも",
+        "category": "conjunction",
+        "reading": "でも",
+        "vocabularyId": "vocab-7aeac2a5dd4c"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "暗い",
+        "category": "adjective",
+        "reading": "くらい",
+        "vocabularyId": "vocab-a4945bc781fd"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "通る",
+        "category": "verb",
+        "reading": "とおる",
+        "vocabularyId": "vocab-0e61b7350e45"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      }
+    ],
+    "solution": "“But I’m afraid to go through the dark forest alone.”",
+    "readingSentenceId": "reading-pocket-star-06",
+    "grammarPointIds": [
+      "demo-connector",
+      "o-route",
+      "no-nominalizer"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "demo-connector",
+        "tokenStart": 1,
+        "tokenEnd": 2
+      },
+      {
+        "grammarPointId": "o-route",
+        "tokenStart": 5,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "no-nominalizer",
+        "tokenStart": 9,
+        "tokenEnd": 10
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-forest",
+    "minimumLevel": "n4",
+    "text": "“But I’m afraid to go through the dark forest alone.”",
+    "audio": "assets/voices/reading/reading-pocket-star-06.m4a",
+    "vocabularyIds": [
+      "vocab-7aeac2a5dd4c",
+      "vocab-a4945bc781fd",
+      "vocab-df1a5854e12f",
+      "vocab-7de8b40e4f57",
+      "vocab-0e61b7350e45",
+      "vocab-c79c9d356804"
+    ],
+    "kanjiIds": [
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-901a"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "でも",
+        "category": "conjunction",
+        "reading": "でも",
+        "vocabularyId": "vocab-7aeac2a5dd4c"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "暗い",
+        "category": "adjective",
+        "reading": "くらい",
+        "vocabularyId": "vocab-a4945bc781fd"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "通る",
+        "category": "verb",
+        "reading": "とおる",
+        "vocabularyId": "vocab-0e61b7350e45"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      }
+    ],
+    "solution": "「でも、暗い森を一人で通るのが怖いんだ。」",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-06",
+    "promptVocabularyHints": [
+      {
+        "word": "But",
+        "vocabularyIds": [
+          "vocab-7aeac2a5dd4c"
+        ]
+      },
+      {
+        "word": "dark",
+        "vocabularyIds": [
+          "vocab-a4945bc781fd"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "go through",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "afraid",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "demo-connector",
+      "o-route",
+      "no-nominalizer"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "demo-connector",
+        "tokenStart": 1,
+        "tokenEnd": 2
+      },
+      {
+        "grammarPointId": "o-route",
+        "tokenStart": 5,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "no-nominalizer",
+        "tokenStart": 9,
+        "tokenEnd": 10
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-together",
+    "minimumLevel": "n4",
+    "text": "「私も怖いから、一緒に行こうよ」と女の子は言いました。",
+    "audio": "assets/voices/reading/reading-pocket-star-07.m4a",
+    "vocabularyIds": [
+      "vocab-b6944a5fe271",
+      "vocab-c79c9d356804",
+      "vocab-842637e88e8c",
+      "vocab-ec22142c23d3",
+      "vocab-185a632e3742",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-79c1",
+      "kanji-4e00",
+      "kanji-884c",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "私",
+        "category": "noun",
+        "reading": "わたし",
+        "vocabularyId": "vocab-b6944a5fe271"
+      },
+      {
+        "surface": "も",
+        "category": "particle",
+        "reading": "も"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一緒",
+        "category": "noun",
+        "reading": "いっしょ",
+        "vocabularyId": "vocab-842637e88e8c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "行こ",
+        "category": "verb",
+        "reading": "いこ",
+        "vocabularyId": "vocab-ec22142c23d3"
+      },
+      {
+        "surface": "う",
+        "category": "auxiliary",
+        "reading": "う"
+      },
+      {
+        "surface": "よ",
+        "category": "particle",
+        "reading": "よ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“I’m scared too, so let’s go together,” said the girl.",
+    "readingSentenceId": "reading-pocket-star-07",
+    "grammarPointIds": [
+      "mo-addition",
+      "kara-reason",
+      "plain-volitional"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "mo-addition",
+        "tokenStart": 2,
+        "tokenEnd": 3
+      },
+      {
+        "grammarPointId": "kara-reason",
+        "tokenStart": 4,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "plain-volitional",
+        "tokenStart": 8,
+        "tokenEnd": 10
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-together",
+    "minimumLevel": "n4",
+    "text": "“I’m scared too, so let’s go together,” said the girl.",
+    "audio": "assets/voices/reading/reading-pocket-star-07.m4a",
+    "vocabularyIds": [
+      "vocab-b6944a5fe271",
+      "vocab-c79c9d356804",
+      "vocab-842637e88e8c",
+      "vocab-ec22142c23d3",
+      "vocab-185a632e3742",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-79c1",
+      "kanji-4e00",
+      "kanji-884c",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "私",
+        "category": "noun",
+        "reading": "わたし",
+        "vocabularyId": "vocab-b6944a5fe271"
+      },
+      {
+        "surface": "も",
+        "category": "particle",
+        "reading": "も"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "から",
+        "category": "particle",
+        "reading": "から"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一緒",
+        "category": "noun",
+        "reading": "いっしょ",
+        "vocabularyId": "vocab-842637e88e8c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "行こ",
+        "category": "verb",
+        "reading": "いこ",
+        "vocabularyId": "vocab-ec22142c23d3"
+      },
+      {
+        "surface": "う",
+        "category": "auxiliary",
+        "reading": "う"
+      },
+      {
+        "surface": "よ",
+        "category": "particle",
+        "reading": "よ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「私も怖いから、一緒に行こうよ」と女の子は言いました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-07",
+    "promptVocabularyHints": [
+      {
+        "word": "I’m",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "together",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "go",
+        "vocabularyIds": [
+          "vocab-ec22142c23d3"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "mo-addition",
+      "kara-reason",
+      "plain-volitional"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "mo-addition",
+        "tokenStart": 2,
+        "tokenEnd": 3
+      },
+      {
+        "grammarPointId": "kara-reason",
+        "tokenStart": 4,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "plain-volitional",
+        "tokenStart": 8,
+        "tokenEnd": 10
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-pocket",
+    "minimumLevel": "n4",
+    "text": "小さな星は、女の子が着ていたコートのポケットに入りました。",
+    "audio": "assets/voices/reading/reading-pocket-star-08.m4a",
+    "vocabularyIds": [
+      "vocab-41e4148a48ea",
+      "vocab-b76e8f757083",
+      "vocab-185a632e3742",
+      "vocab-8298c6a732a7",
+      "vocab-138ed7cda1de",
+      "vocab-a2486e569541",
+      "vocab-82a114897d9c"
+    ],
+    "kanjiIds": [
+      "kanji-5c0f",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-7740",
+      "kanji-5165"
+    ],
+    "tokens": [
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "着",
+        "category": "verb",
+        "reading": "き",
+        "vocabularyId": "vocab-8298c6a732a7"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "コート",
+        "category": "noun",
+        "reading": "こーと",
+        "vocabularyId": "vocab-138ed7cda1de"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "ポケット",
+        "category": "noun",
+        "reading": "ぽけっと",
+        "vocabularyId": "vocab-a2486e569541"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入り",
+        "category": "verb",
+        "reading": "はいり",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "The little star slipped into the pocket of the coat the girl was wearing.",
+    "readingSentenceId": "reading-pocket-star-08",
+    "grammarPointIds": [
+      "relative-clause",
+      "te-iru-result-state",
+      "ni-destination"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-iru-result-state",
+        "tokenStart": 7,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "ni-destination",
+        "tokenStart": 13,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-pocket",
+    "minimumLevel": "n4",
+    "text": "The little star slipped into the pocket of the coat the girl was wearing.",
+    "audio": "assets/voices/reading/reading-pocket-star-08.m4a",
+    "vocabularyIds": [
+      "vocab-41e4148a48ea",
+      "vocab-b76e8f757083",
+      "vocab-185a632e3742",
+      "vocab-8298c6a732a7",
+      "vocab-138ed7cda1de",
+      "vocab-a2486e569541",
+      "vocab-82a114897d9c"
+    ],
+    "kanjiIds": [
+      "kanji-5c0f",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-7740",
+      "kanji-5165"
+    ],
+    "tokens": [
+      {
+        "surface": "小さな",
+        "category": "determiner",
+        "reading": "ちいさな",
+        "vocabularyId": "vocab-41e4148a48ea"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "着",
+        "category": "verb",
+        "reading": "き",
+        "vocabularyId": "vocab-8298c6a732a7"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "い",
+        "category": "auxiliary",
+        "reading": "い"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "コート",
+        "category": "noun",
+        "reading": "こーと",
+        "vocabularyId": "vocab-138ed7cda1de"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "ポケット",
+        "category": "noun",
+        "reading": "ぽけっと",
+        "vocabularyId": "vocab-a2486e569541"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入り",
+        "category": "verb",
+        "reading": "はいり",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "小さな星は、女の子が着ていたコートのポケットに入りました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-08",
+    "promptVocabularyHints": [
+      {
+        "word": "little",
+        "vocabularyIds": [
+          "vocab-41e4148a48ea"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "wearing",
+        "vocabularyIds": [
+          "vocab-8298c6a732a7"
+        ]
+      },
+      {
+        "word": "coat",
+        "vocabularyIds": [
+          "vocab-138ed7cda1de"
+        ]
+      },
+      {
+        "word": "pocket",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "slipped into",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "relative-clause",
+      "te-iru-result-state",
+      "ni-destination"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-iru-result-state",
+        "tokenStart": 7,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "ni-destination",
+        "tokenStart": 13,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-signal",
+    "minimumLevel": "n4",
+    "text": "「怖くなったら、三回光ってね」と女の子は星に言いました。",
+    "audio": "assets/voices/reading/reading-pocket-star-09.m4a",
+    "vocabularyIds": [
+      "vocab-c79c9d356804",
+      "vocab-3653e718a1a5",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff",
+      "vocab-185a632e3742",
+      "vocab-b76e8f757083",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-4e09",
+      "kanji-56de",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "なっ",
+        "category": "verb",
+        "reading": "なっ",
+        "vocabularyId": "vocab-3653e718a1a5"
+      },
+      {
+        "surface": "たら",
+        "category": "auxiliary",
+        "reading": "たら"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光っ",
+        "category": "verb",
+        "reading": "ひかっ",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "ね",
+        "category": "particle",
+        "reading": "ね"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“If you get scared, flash three times,” the girl told the star.",
+    "readingSentenceId": "reading-pocket-star-09",
+    "grammarPointIds": [
+      "naru-ku-change",
+      "tara-conditional",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "naru-ku-change",
+        "tokenStart": 1,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "tara-conditional",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-signal",
+    "minimumLevel": "n4",
+    "text": "“If you get scared, flash three times,” the girl told the star.",
+    "audio": "assets/voices/reading/reading-pocket-star-09.m4a",
+    "vocabularyIds": [
+      "vocab-c79c9d356804",
+      "vocab-3653e718a1a5",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff",
+      "vocab-185a632e3742",
+      "vocab-b76e8f757083",
+      "vocab-4fa253e10946"
+    ],
+    "kanjiIds": [
+      "kanji-4e09",
+      "kanji-56de",
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-8a00"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "なっ",
+        "category": "verb",
+        "reading": "なっ",
+        "vocabularyId": "vocab-3653e718a1a5"
+      },
+      {
+        "surface": "たら",
+        "category": "auxiliary",
+        "reading": "たら"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光っ",
+        "category": "verb",
+        "reading": "ひかっ",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "ね",
+        "category": "particle",
+        "reading": "ね"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "言い",
+        "category": "verb",
+        "reading": "いい",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「怖くなったら、三回光ってね」と女の子は星に言いました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-09",
+    "promptVocabularyHints": [
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "get",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flash",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "told",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "naru-ku-change",
+      "tara-conditional",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "naru-ku-change",
+        "tokenStart": 1,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "tara-conditional",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-promise",
+    "minimumLevel": "n4",
+    "text": "「一人じゃないと分かるように、私が歌ってあげるね。」",
+    "audio": "assets/voices/reading/reading-pocket-star-10.m4a",
+    "vocabularyIds": [
+      "vocab-7de8b40e4f57",
+      "vocab-eeb8ecca964f",
+      "vocab-b6944a5fe271",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5206",
+      "kanji-79c1",
+      "kanji-6b4c"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "じゃ",
+        "category": "particle",
+        "reading": "じゃ"
+      },
+      {
+        "surface": "ない",
+        "category": "auxiliary",
+        "reading": "ない"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "分かる",
+        "category": "verb",
+        "reading": "わかる",
+        "vocabularyId": "vocab-eeb8ecca964f"
+      },
+      {
+        "surface": "よう",
+        "category": "auxiliary",
+        "reading": "よう"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "私",
+        "category": "noun",
+        "reading": "わたし",
+        "vocabularyId": "vocab-b6944a5fe271"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "歌っ",
+        "category": "verb",
+        "reading": "うたっ",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "あげる",
+        "category": "auxiliary",
+        "reading": "あげる"
+      },
+      {
+        "surface": "ね",
+        "category": "particle",
+        "reading": "ね"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      }
+    ],
+    "solution": "“I’ll sing for you so you know you’re not alone.”",
+    "readingSentenceId": "reading-pocket-star-10",
+    "grammarPointIds": [
+      "copula-negative-plain",
+      "you-ni-purpose",
+      "te-ageru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "copula-negative-plain",
+        "tokenStart": 2,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "you-ni-purpose",
+        "tokenStart": 6,
+        "tokenEnd": 8
+      },
+      {
+        "grammarPointId": "te-ageru",
+        "tokenStart": 12,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-promise",
+    "minimumLevel": "n4",
+    "text": "“I’ll sing for you so you know you’re not alone.”",
+    "audio": "assets/voices/reading/reading-pocket-star-10.m4a",
+    "vocabularyIds": [
+      "vocab-7de8b40e4f57",
+      "vocab-eeb8ecca964f",
+      "vocab-b6944a5fe271",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5206",
+      "kanji-79c1",
+      "kanji-6b4c"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "じゃ",
+        "category": "particle",
+        "reading": "じゃ"
+      },
+      {
+        "surface": "ない",
+        "category": "auxiliary",
+        "reading": "ない"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "分かる",
+        "category": "verb",
+        "reading": "わかる",
+        "vocabularyId": "vocab-eeb8ecca964f"
+      },
+      {
+        "surface": "よう",
+        "category": "auxiliary",
+        "reading": "よう"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "私",
+        "category": "noun",
+        "reading": "わたし",
+        "vocabularyId": "vocab-b6944a5fe271"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "歌っ",
+        "category": "verb",
+        "reading": "うたっ",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "あげる",
+        "category": "auxiliary",
+        "reading": "あげる"
+      },
+      {
+        "surface": "ね",
+        "category": "particle",
+        "reading": "ね"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      }
+    ],
+    "solution": "「一人じゃないと分かるように、私が歌ってあげるね。」",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-10",
+    "promptVocabularyHints": [
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "know",
+        "vocabularyIds": [
+          "vocab-eeb8ecca964f"
+        ]
+      },
+      {
+        "word": "I’ll",
+        "vocabularyIds": [
+          "vocab-b6944a5fe271"
+        ]
+      },
+      {
+        "word": "sing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "copula-negative-plain",
+      "you-ni-purpose",
+      "te-ageru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "copula-negative-plain",
+        "tokenStart": 2,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "you-ni-purpose",
+        "tokenStart": 6,
+        "tokenEnd": 8
+      },
+      {
+        "grammarPointId": "te-ageru",
+        "tokenStart": 12,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-first-flashes",
+    "minimumLevel": "n4",
+    "text": "森に入ると、ポケットの中で星が三回光りました。",
+    "audio": "assets/voices/reading/reading-pocket-star-11.m4a",
+    "vocabularyIds": [
+      "vocab-df1a5854e12f",
+      "vocab-82a114897d9c",
+      "vocab-a2486e569541",
+      "vocab-5849925b131d",
+      "vocab-b76e8f757083",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-5165",
+      "kanji-4e2d",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入る",
+        "category": "verb",
+        "reading": "はいる",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "ポケット",
+        "category": "noun",
+        "reading": "ぽけっと",
+        "vocabularyId": "vocab-a2486e569541"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "中",
+        "category": "noun",
+        "reading": "なか",
+        "vocabularyId": "vocab-5849925b131d"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "As soon as they entered the forest, the star flashed three times inside the pocket.",
+    "readingSentenceId": "reading-pocket-star-11",
+    "grammarPointIds": [
+      "to-conditional",
+      "de-action-location",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "to-conditional",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "de-action-location",
+        "tokenStart": 8,
+        "tokenEnd": 9
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-first-flashes",
+    "minimumLevel": "n4",
+    "text": "As soon as they entered the forest, the star flashed three times inside the pocket.",
+    "audio": "assets/voices/reading/reading-pocket-star-11.m4a",
+    "vocabularyIds": [
+      "vocab-df1a5854e12f",
+      "vocab-82a114897d9c",
+      "vocab-a2486e569541",
+      "vocab-5849925b131d",
+      "vocab-b76e8f757083",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-5165",
+      "kanji-4e2d",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入る",
+        "category": "verb",
+        "reading": "はいる",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "ポケット",
+        "category": "noun",
+        "reading": "ぽけっと",
+        "vocabularyId": "vocab-a2486e569541"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "中",
+        "category": "noun",
+        "reading": "なか",
+        "vocabularyId": "vocab-5849925b131d"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "森に入ると、ポケットの中で星が三回光りました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-11",
+    "promptVocabularyHints": [
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "entered",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "pocket",
+        "vocabularyIds": [
+          "vocab-a2486e569541"
+        ]
+      },
+      {
+        "word": "inside",
+        "vocabularyIds": [
+          "vocab-5849925b131d"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "to-conditional",
+      "de-action-location",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "to-conditional",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "de-action-location",
+        "tokenStart": 8,
+        "tokenEnd": 9
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-song",
+    "minimumLevel": "n4",
+    "text": "女の子は、お母さんに教えてもらった歌を歌い始めました。",
+    "audio": "assets/voices/reading/reading-pocket-star-12.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-b27125f41e7c",
+      "vocab-de83de37aff5",
+      "vocab-c563c884f48f",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-6bcd",
+      "kanji-6559",
+      "kanji-6b4c",
+      "kanji-59cb"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "お母さん",
+        "category": "noun",
+        "reading": "おかあさん",
+        "vocabularyId": "vocab-b27125f41e7c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "教え",
+        "category": "verb",
+        "reading": "おしえ",
+        "vocabularyId": "vocab-de83de37aff5"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "もらっ",
+        "category": "auxiliary",
+        "reading": "もらっ"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "始め",
+        "category": "auxiliary",
+        "reading": "はじめ"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "The girl began to sing a song her mother had taught her.",
+    "readingSentenceId": "reading-pocket-star-12",
+    "grammarPointIds": [
+      "te-morau",
+      "relative-clause",
+      "stem-hajimeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-morau",
+        "tokenStart": 6,
+        "tokenEnd": 9
+      },
+      {
+        "grammarPointId": "stem-hajimeru",
+        "tokenStart": 12,
+        "tokenEnd": 15
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-song",
+    "minimumLevel": "n4",
+    "text": "The girl began to sing a song her mother had taught her.",
+    "audio": "assets/voices/reading/reading-pocket-star-12.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-b27125f41e7c",
+      "vocab-de83de37aff5",
+      "vocab-c563c884f48f",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-6bcd",
+      "kanji-6559",
+      "kanji-6b4c",
+      "kanji-59cb"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "お母さん",
+        "category": "noun",
+        "reading": "おかあさん",
+        "vocabularyId": "vocab-b27125f41e7c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "教え",
+        "category": "verb",
+        "reading": "おしえ",
+        "vocabularyId": "vocab-de83de37aff5"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "もらっ",
+        "category": "auxiliary",
+        "reading": "もらっ"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "始め",
+        "category": "auxiliary",
+        "reading": "はじめ"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子は、お母さんに教えてもらった歌を歌い始めました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-12",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "mother",
+        "vocabularyIds": [
+          "vocab-b27125f41e7c"
+        ]
+      },
+      {
+        "word": "taught",
+        "vocabularyIds": [
+          "vocab-de83de37aff5"
+        ]
+      },
+      {
+        "word": "song",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "sing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "te-morau",
+      "relative-clause",
+      "stem-hajimeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-morau",
+        "tokenStart": 6,
+        "tokenEnd": 9
+      },
+      {
+        "grammarPointId": "stem-hajimeru",
+        "tokenStart": 12,
+        "tokenEnd": 15
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-second-flashes",
+    "minimumLevel": "n4",
+    "text": "女の子が歌い終わったばかりなのに、星はまた三回光りました。",
+    "audio": "assets/voices/reading/reading-pocket-star-13.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-d8974b42548f",
+      "vocab-b76e8f757083",
+      "vocab-a72e26bc8cb2",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-6b4c",
+      "kanji-7d42",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "終わっ",
+        "category": "auxiliary",
+        "reading": "おわっ"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "ばかり",
+        "category": "particle",
+        "reading": "ばかり"
+      },
+      {
+        "surface": "な",
+        "category": "auxiliary",
+        "reading": "な"
+      },
+      {
+        "surface": "のに",
+        "category": "particle",
+        "reading": "のに"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "また",
+        "category": "conjunction",
+        "reading": "また",
+        "vocabularyId": "vocab-a72e26bc8cb2"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "Even though the girl had only just finished singing, the star flashed three times again.",
+    "readingSentenceId": "reading-pocket-star-13",
+    "grammarPointIds": [
+      "stem-owaru",
+      "ta-bakari",
+      "noni-concession"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "stem-owaru",
+        "tokenStart": 3,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "ta-bakari",
+        "tokenStart": 4,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "noni-concession",
+        "tokenStart": 6,
+        "tokenEnd": 8
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-second-flashes",
+    "minimumLevel": "n4",
+    "text": "Even though the girl had only just finished singing, the star flashed three times again.",
+    "audio": "assets/voices/reading/reading-pocket-star-13.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-d8974b42548f",
+      "vocab-b76e8f757083",
+      "vocab-a72e26bc8cb2",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-6b4c",
+      "kanji-7d42",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "終わっ",
+        "category": "auxiliary",
+        "reading": "おわっ"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "ばかり",
+        "category": "particle",
+        "reading": "ばかり"
+      },
+      {
+        "surface": "な",
+        "category": "auxiliary",
+        "reading": "な"
+      },
+      {
+        "surface": "のに",
+        "category": "particle",
+        "reading": "のに"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "また",
+        "category": "conjunction",
+        "reading": "また",
+        "vocabularyId": "vocab-a72e26bc8cb2"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子が歌い終わったばかりなのに、星はまた三回光りました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-13",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "stem-owaru",
+      "ta-bakari",
+      "noni-concession"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "stem-owaru",
+        "tokenStart": 3,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "ta-bakari",
+        "tokenStart": 4,
+        "tokenEnd": 6
+      },
+      {
+        "grammarPointId": "noni-concession",
+        "tokenStart": 6,
+        "tokenEnd": 8
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-question",
+    "minimumLevel": "n4",
+    "text": "「まだ怖いの？」と女の子は聞きました。",
+    "audio": "assets/voices/reading/reading-pocket-star-14.m4a",
+    "vocabularyIds": [
+      "vocab-f385448e1132",
+      "vocab-c79c9d356804",
+      "vocab-185a632e3742",
+      "vocab-d8a0261581dc"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-805e"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "まだ",
+        "category": "adverb",
+        "reading": "まだ",
+        "vocabularyId": "vocab-f385448e1132"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "？",
+        "reading": "？"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "聞き",
+        "category": "verb",
+        "reading": "きき",
+        "vocabularyId": "vocab-d8a0261581dc"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“Are you still scared?” the girl asked.",
+    "readingSentenceId": "reading-pocket-star-14",
+    "grammarPointIds": [
+      "mada",
+      "no-question",
+      "to-quotation"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "mada",
+        "tokenStart": 1,
+        "tokenEnd": 2
+      },
+      {
+        "grammarPointId": "no-question",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "to-quotation",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-question",
+    "minimumLevel": "n4",
+    "text": "“Are you still scared?” the girl asked.",
+    "audio": "assets/voices/reading/reading-pocket-star-14.m4a",
+    "vocabularyIds": [
+      "vocab-f385448e1132",
+      "vocab-c79c9d356804",
+      "vocab-185a632e3742",
+      "vocab-d8a0261581dc"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-805e"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "まだ",
+        "category": "adverb",
+        "reading": "まだ",
+        "vocabularyId": "vocab-f385448e1132"
+      },
+      {
+        "surface": "怖い",
+        "category": "adjective",
+        "reading": "こわい",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "？",
+        "reading": "？"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "聞き",
+        "category": "verb",
+        "reading": "きき",
+        "vocabularyId": "vocab-d8a0261581dc"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「まだ怖いの？」と女の子は聞きました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-14",
+    "promptVocabularyHints": [
+      {
+        "word": "still",
+        "vocabularyIds": [
+          "vocab-f385448e1132"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "asked",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "mada",
+      "no-question",
+      "to-quotation"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "mada",
+        "tokenStart": 1,
+        "tokenEnd": 2
+      },
+      {
+        "grammarPointId": "no-question",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "to-quotation",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-encore",
+    "minimumLevel": "n4",
+    "text": "「もう怖くないけど、その歌をもう一回聞きたいんだ」と星は答えました。",
+    "audio": "assets/voices/reading/reading-pocket-star-15.m4a",
+    "vocabularyIds": [
+      "vocab-0960d185c7f1",
+      "vocab-c79c9d356804",
+      "vocab-ac42ce789185",
+      "vocab-c563c884f48f",
+      "vocab-5d8047464c5d",
+      "vocab-c5f621b979db",
+      "vocab-d8a0261581dc",
+      "vocab-b76e8f757083",
+      "vocab-b4624c258f50"
+    ],
+    "kanjiIds": [
+      "kanji-6b4c",
+      "kanji-4e00",
+      "kanji-56de",
+      "kanji-805e",
+      "kanji-7b54"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "もう",
+        "category": "adverb",
+        "reading": "もう",
+        "vocabularyId": "vocab-0960d185c7f1"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "ない",
+        "category": "auxiliary",
+        "reading": "ない"
+      },
+      {
+        "surface": "けど",
+        "category": "particle",
+        "reading": "けど"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "その",
+        "category": "determiner",
+        "reading": "その",
+        "vocabularyId": "vocab-ac42ce789185"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "もう",
+        "category": "adverb",
+        "reading": "もう",
+        "vocabularyId": "vocab-0960d185c7f1"
+      },
+      {
+        "surface": "一",
+        "category": "noun",
+        "reading": "いっ",
+        "vocabularyId": "vocab-5d8047464c5d"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "聞き",
+        "category": "verb",
+        "reading": "きき",
+        "vocabularyId": "vocab-d8a0261581dc"
+      },
+      {
+        "surface": "たい",
+        "category": "auxiliary",
+        "reading": "たい"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "答え",
+        "category": "verb",
+        "reading": "こたえ",
+        "vocabularyId": "vocab-b4624c258f50"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“I’m not scared anymore, but I want to hear that song one more time,” the star replied.",
+    "readingSentenceId": "reading-pocket-star-15",
+    "grammarPointIds": [
+      "i-adjective-negative",
+      "kedo-contrast",
+      "tai-desire"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "i-adjective-negative",
+        "tokenStart": 2,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "kedo-contrast",
+        "tokenStart": 4,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "tai-desire",
+        "tokenStart": 13,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-encore",
+    "minimumLevel": "n4",
+    "text": "“I’m not scared anymore, but I want to hear that song one more time,” the star replied.",
+    "audio": "assets/voices/reading/reading-pocket-star-15.m4a",
+    "vocabularyIds": [
+      "vocab-0960d185c7f1",
+      "vocab-c79c9d356804",
+      "vocab-ac42ce789185",
+      "vocab-c563c884f48f",
+      "vocab-5d8047464c5d",
+      "vocab-c5f621b979db",
+      "vocab-d8a0261581dc",
+      "vocab-b76e8f757083",
+      "vocab-b4624c258f50"
+    ],
+    "kanjiIds": [
+      "kanji-6b4c",
+      "kanji-4e00",
+      "kanji-56de",
+      "kanji-805e",
+      "kanji-7b54"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "もう",
+        "category": "adverb",
+        "reading": "もう",
+        "vocabularyId": "vocab-0960d185c7f1"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "ない",
+        "category": "auxiliary",
+        "reading": "ない"
+      },
+      {
+        "surface": "けど",
+        "category": "particle",
+        "reading": "けど"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "その",
+        "category": "determiner",
+        "reading": "その",
+        "vocabularyId": "vocab-ac42ce789185"
+      },
+      {
+        "surface": "歌",
+        "category": "noun",
+        "reading": "うた",
+        "vocabularyId": "vocab-c563c884f48f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "もう",
+        "category": "adverb",
+        "reading": "もう",
+        "vocabularyId": "vocab-0960d185c7f1"
+      },
+      {
+        "surface": "一",
+        "category": "noun",
+        "reading": "いっ",
+        "vocabularyId": "vocab-5d8047464c5d"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "聞き",
+        "category": "verb",
+        "reading": "きき",
+        "vocabularyId": "vocab-d8a0261581dc"
+      },
+      {
+        "surface": "たい",
+        "category": "auxiliary",
+        "reading": "たい"
+      },
+      {
+        "surface": "ん",
+        "category": "auxiliary",
+        "reading": "ん"
+      },
+      {
+        "surface": "だ",
+        "category": "auxiliary",
+        "reading": "だ"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "答え",
+        "category": "verb",
+        "reading": "こたえ",
+        "vocabularyId": "vocab-b4624c258f50"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「もう怖くないけど、その歌をもう一回聞きたいんだ」と星は答えました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-15",
+    "promptVocabularyHints": [
+      {
+        "word": "anymore",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      },
+      {
+        "word": "one more time",
+        "vocabularyIds": [
+          "vocab-0960d185c7f1",
+          "vocab-5d8047464c5d",
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "hear",
+        "vocabularyIds": [
+          "vocab-d8a0261581dc"
+        ]
+      },
+      {
+        "word": "that",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "song",
+        "vocabularyIds": [
+          "vocab-c563c884f48f"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "replied",
+        "vocabularyIds": [
+          "vocab-b4624c258f50"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "i-adjective-negative",
+      "kedo-contrast",
+      "tai-desire"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "i-adjective-negative",
+        "tokenStart": 2,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "kedo-contrast",
+        "tokenStart": 4,
+        "tokenEnd": 5
+      },
+      {
+        "grammarPointId": "tai-desire",
+        "tokenStart": 13,
+        "tokenEnd": 14
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-summit",
+    "minimumLevel": "n4",
+    "text": "女の子は笑って、山の一番高い所に着くまで歌い続けました。",
+    "audio": "assets/voices/reading/reading-pocket-star-16.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-4f4fa5bb1705",
+      "vocab-ddd9dca106e2",
+      "vocab-8a98a8e471f7",
+      "vocab-775979a197ea",
+      "vocab-490f6a46e947",
+      "vocab-f024ec5e9eea",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c71",
+      "kanji-4e00",
+      "kanji-9ad8",
+      "kanji-7740",
+      "kanji-6b4c"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "笑っ",
+        "category": "verb",
+        "reading": "わらっ",
+        "vocabularyId": "vocab-4f4fa5bb1705"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "一番",
+        "category": "noun",
+        "reading": "いちばん",
+        "vocabularyId": "vocab-8a98a8e471f7"
+      },
+      {
+        "surface": "高い",
+        "category": "adjective",
+        "reading": "たかい",
+        "vocabularyId": "vocab-775979a197ea"
+      },
+      {
+        "surface": "所",
+        "category": "noun",
+        "reading": "ところ",
+        "vocabularyId": "vocab-490f6a46e947"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "着く",
+        "category": "verb",
+        "reading": "つく",
+        "vocabularyId": "vocab-f024ec5e9eea"
+      },
+      {
+        "surface": "まで",
+        "category": "particle",
+        "reading": "まで"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "続け",
+        "category": "auxiliary",
+        "reading": "つづけ"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "The girl laughed and kept singing until they reached the highest point of the mountain.",
+    "readingSentenceId": "reading-pocket-star-16",
+    "grammarPointIds": [
+      "ichiban-superlative",
+      "made-end",
+      "stem-tsuzukeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "made-end",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "stem-tsuzukeru",
+        "tokenStart": 14,
+        "tokenEnd": 17
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-summit",
+    "minimumLevel": "n4",
+    "text": "The girl laughed and kept singing until they reached the highest point of the mountain.",
+    "audio": "assets/voices/reading/reading-pocket-star-16.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-4f4fa5bb1705",
+      "vocab-ddd9dca106e2",
+      "vocab-8a98a8e471f7",
+      "vocab-775979a197ea",
+      "vocab-490f6a46e947",
+      "vocab-f024ec5e9eea",
+      "vocab-d8974b42548f"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c71",
+      "kanji-4e00",
+      "kanji-9ad8",
+      "kanji-7740",
+      "kanji-6b4c"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "笑っ",
+        "category": "verb",
+        "reading": "わらっ",
+        "vocabularyId": "vocab-4f4fa5bb1705"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "山",
+        "category": "noun",
+        "reading": "やま",
+        "vocabularyId": "vocab-ddd9dca106e2"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "一番",
+        "category": "noun",
+        "reading": "いちばん",
+        "vocabularyId": "vocab-8a98a8e471f7"
+      },
+      {
+        "surface": "高い",
+        "category": "adjective",
+        "reading": "たかい",
+        "vocabularyId": "vocab-775979a197ea"
+      },
+      {
+        "surface": "所",
+        "category": "noun",
+        "reading": "ところ",
+        "vocabularyId": "vocab-490f6a46e947"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "着く",
+        "category": "verb",
+        "reading": "つく",
+        "vocabularyId": "vocab-f024ec5e9eea"
+      },
+      {
+        "surface": "まで",
+        "category": "particle",
+        "reading": "まで"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "続け",
+        "category": "auxiliary",
+        "reading": "つづけ"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子は笑って、山の一番高い所に着くまで歌い続けました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-16",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "laughed",
+        "vocabularyIds": [
+          "vocab-4f4fa5bb1705"
+        ]
+      },
+      {
+        "word": "mountain",
+        "vocabularyIds": [
+          "vocab-ddd9dca106e2"
+        ]
+      },
+      {
+        "word": "highest",
+        "vocabularyIds": [
+          "vocab-8a98a8e471f7",
+          "vocab-775979a197ea"
+        ]
+      },
+      {
+        "word": "point",
+        "vocabularyIds": [
+          "vocab-490f6a46e947"
+        ]
+      },
+      {
+        "word": "reached",
+        "vocabularyIds": [
+          "vocab-f024ec5e9eea"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "ichiban-superlative",
+      "made-end",
+      "stem-tsuzukeru"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "made-end",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      },
+      {
+        "grammarPointId": "stem-tsuzukeru",
+        "tokenStart": 14,
+        "tokenEnd": 17
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-goodbye",
+    "minimumLevel": "n4",
+    "text": "「ここまで連れてきてくれてありがとう」と言って、星は空へ帰っていきました。",
+    "audio": "assets/voices/reading/reading-pocket-star-17.m4a",
+    "vocabularyIds": [
+      "vocab-f4ee05460d54",
+      "vocab-f97da654d8fa",
+      "vocab-aa8a24f49c4d",
+      "vocab-4fa253e10946",
+      "vocab-b76e8f757083",
+      "vocab-19bd7db9d5d0",
+      "vocab-944f21154c78"
+    ],
+    "kanjiIds": [
+      "kanji-8a00",
+      "kanji-7a7a",
+      "kanji-5e30"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "ここ",
+        "category": "noun",
+        "reading": "ここ",
+        "vocabularyId": "vocab-f4ee05460d54"
+      },
+      {
+        "surface": "まで",
+        "category": "particle",
+        "reading": "まで"
+      },
+      {
+        "surface": "連れ",
+        "category": "verb",
+        "reading": "つれ",
+        "vocabularyId": "vocab-f97da654d8fa"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "き",
+        "category": "auxiliary",
+        "reading": "き"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "くれ",
+        "category": "auxiliary",
+        "reading": "くれ"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "ありがとう",
+        "category": "interjection",
+        "reading": "ありがとう",
+        "vocabularyId": "vocab-aa8a24f49c4d"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "言っ",
+        "category": "verb",
+        "reading": "いっ",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "へ",
+        "category": "particle",
+        "reading": "へ"
+      },
+      {
+        "surface": "帰っ",
+        "category": "verb",
+        "reading": "かえっ",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "いき",
+        "category": "auxiliary",
+        "reading": "いき"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "“Thank you for bringing me all this way,” said the star, and it went back up into the sky.",
+    "readingSentenceId": "reading-pocket-star-17",
+    "grammarPointIds": [
+      "te-kurete-arigatou",
+      "to-quotation",
+      "te-iku"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-kurete-arigatou",
+        "tokenStart": 6,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "to-quotation",
+        "tokenStart": 11,
+        "tokenEnd": 12
+      },
+      {
+        "grammarPointId": "te-iku",
+        "tokenStart": 20,
+        "tokenEnd": 24
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-goodbye",
+    "minimumLevel": "n4",
+    "text": "“Thank you for bringing me all this way,” said the star, and it went back up into the sky.",
+    "audio": "assets/voices/reading/reading-pocket-star-17.m4a",
+    "vocabularyIds": [
+      "vocab-f4ee05460d54",
+      "vocab-f97da654d8fa",
+      "vocab-aa8a24f49c4d",
+      "vocab-4fa253e10946",
+      "vocab-b76e8f757083",
+      "vocab-19bd7db9d5d0",
+      "vocab-944f21154c78"
+    ],
+    "kanjiIds": [
+      "kanji-8a00",
+      "kanji-7a7a",
+      "kanji-5e30"
+    ],
+    "tokens": [
+      {
+        "surface": "「",
+        "reading": "「"
+      },
+      {
+        "surface": "ここ",
+        "category": "noun",
+        "reading": "ここ",
+        "vocabularyId": "vocab-f4ee05460d54"
+      },
+      {
+        "surface": "まで",
+        "category": "particle",
+        "reading": "まで"
+      },
+      {
+        "surface": "連れ",
+        "category": "verb",
+        "reading": "つれ",
+        "vocabularyId": "vocab-f97da654d8fa"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "き",
+        "category": "auxiliary",
+        "reading": "き"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "くれ",
+        "category": "auxiliary",
+        "reading": "くれ"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "ありがとう",
+        "category": "interjection",
+        "reading": "ありがとう",
+        "vocabularyId": "vocab-aa8a24f49c4d"
+      },
+      {
+        "surface": "」",
+        "reading": "」"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "言っ",
+        "category": "verb",
+        "reading": "いっ",
+        "vocabularyId": "vocab-4fa253e10946"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "へ",
+        "category": "particle",
+        "reading": "へ"
+      },
+      {
+        "surface": "帰っ",
+        "category": "verb",
+        "reading": "かえっ",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "いき",
+        "category": "auxiliary",
+        "reading": "いき"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "「ここまで連れてきてくれてありがとう」と言って、星は空へ帰っていきました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-17",
+    "promptVocabularyHints": [
+      {
+        "word": "all this way",
+        "vocabularyIds": [
+          "vocab-f4ee05460d54"
+        ]
+      },
+      {
+        "word": "bringing",
+        "vocabularyIds": [
+          "vocab-f97da654d8fa"
+        ]
+      },
+      {
+        "word": "Thank you",
+        "vocabularyIds": [
+          "vocab-aa8a24f49c4d"
+        ]
+      },
+      {
+        "word": "said",
+        "vocabularyIds": [
+          "vocab-4fa253e10946"
+        ]
+      },
+      {
+        "word": "star",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "went back up",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "te-kurete-arigatou",
+      "to-quotation",
+      "te-iku"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "te-kurete-arigatou",
+        "tokenStart": 6,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "to-quotation",
+        "tokenStart": 11,
+        "tokenEnd": 12
+      },
+      {
+        "grammarPointId": "te-iku",
+        "tokenStart": 20,
+        "tokenEnd": 24
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-alone",
+    "minimumLevel": "n4",
+    "text": "女の子は一人で森に入ろうとしたとき、また怖くなりました。",
+    "audio": "assets/voices/reading/reading-pocket-star-18.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-7de8b40e4f57",
+      "vocab-df1a5854e12f",
+      "vocab-82a114897d9c",
+      "vocab-dfb6d8ba613b",
+      "vocab-3ec9b1831a40",
+      "vocab-a72e26bc8cb2",
+      "vocab-c79c9d356804",
+      "vocab-3653e718a1a5"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5165"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入ろう",
+        "category": "verb",
+        "reading": "はいろう",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "し",
+        "category": "verb",
+        "reading": "し",
+        "vocabularyId": "vocab-dfb6d8ba613b"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "また",
+        "category": "conjunction",
+        "reading": "また",
+        "vocabularyId": "vocab-a72e26bc8cb2"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "なり",
+        "category": "verb",
+        "reading": "なり",
+        "vocabularyId": "vocab-3653e718a1a5"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "Just as the girl was about to enter the forest alone, she got scared again.",
+    "readingSentenceId": "reading-pocket-star-18",
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "naru-ku-change"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "you-to-suru",
+        "tokenStart": 6,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "toki",
+        "tokenStart": 10,
+        "tokenEnd": 11
+      },
+      {
+        "grammarPointId": "naru-ku-change",
+        "tokenStart": 13,
+        "tokenEnd": 17
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-alone",
+    "minimumLevel": "n4",
+    "text": "Just as the girl was about to enter the forest alone, she got scared again.",
+    "audio": "assets/voices/reading/reading-pocket-star-18.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-7de8b40e4f57",
+      "vocab-df1a5854e12f",
+      "vocab-82a114897d9c",
+      "vocab-dfb6d8ba613b",
+      "vocab-3ec9b1831a40",
+      "vocab-a72e26bc8cb2",
+      "vocab-c79c9d356804",
+      "vocab-3653e718a1a5"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-5165"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "入ろう",
+        "category": "verb",
+        "reading": "はいろう",
+        "vocabularyId": "vocab-82a114897d9c"
+      },
+      {
+        "surface": "と",
+        "category": "particle",
+        "reading": "と"
+      },
+      {
+        "surface": "し",
+        "category": "verb",
+        "reading": "し",
+        "vocabularyId": "vocab-dfb6d8ba613b"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "また",
+        "category": "conjunction",
+        "reading": "また",
+        "vocabularyId": "vocab-a72e26bc8cb2"
+      },
+      {
+        "surface": "怖く",
+        "category": "adjective",
+        "reading": "こわく",
+        "vocabularyId": "vocab-c79c9d356804"
+      },
+      {
+        "surface": "なり",
+        "category": "verb",
+        "reading": "なり",
+        "vocabularyId": "vocab-3653e718a1a5"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子は一人で森に入ろうとしたとき、また怖くなりました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-18",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "enter",
+        "vocabularyIds": [
+          "vocab-82a114897d9c"
+        ]
+      },
+      {
+        "word": "Just as",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "again",
+        "vocabularyIds": [
+          "vocab-a72e26bc8cb2"
+        ]
+      },
+      {
+        "word": "got",
+        "vocabularyIds": [
+          "vocab-3653e718a1a5"
+        ]
+      },
+      {
+        "word": "scared",
+        "vocabularyIds": [
+          "vocab-c79c9d356804"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "you-to-suru",
+      "toki",
+      "naru-ku-change"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "you-to-suru",
+        "tokenStart": 6,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "toki",
+        "tokenStart": 10,
+        "tokenEnd": 11
+      },
+      {
+        "grammarPointId": "naru-ku-change",
+        "tokenStart": 13,
+        "tokenEnd": 17
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-sky",
+    "minimumLevel": "n4",
+    "text": "そのとき、空の星がみんな、一緒に三回光りました。",
+    "audio": "assets/voices/reading/reading-pocket-star-19.m4a",
+    "vocabularyIds": [
+      "vocab-ac42ce789185",
+      "vocab-3ec9b1831a40",
+      "vocab-19bd7db9d5d0",
+      "vocab-b76e8f757083",
+      "vocab-f8bcafb726fe",
+      "vocab-842637e88e8c",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-7a7a",
+      "kanji-4e00",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "その",
+        "category": "determiner",
+        "reading": "その",
+        "vocabularyId": "vocab-ac42ce789185"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "みんな",
+        "category": "noun",
+        "reading": "みんな",
+        "vocabularyId": "vocab-f8bcafb726fe"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一緒",
+        "category": "noun",
+        "reading": "いっしょ",
+        "vocabularyId": "vocab-842637e88e8c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "At that moment, all the stars in the sky flashed three times together.",
+    "readingSentenceId": "reading-pocket-star-19",
+    "grammarPointIds": [
+      "ga-subject",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "ga-subject",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-sky",
+    "minimumLevel": "n4",
+    "text": "At that moment, all the stars in the sky flashed three times together.",
+    "audio": "assets/voices/reading/reading-pocket-star-19.m4a",
+    "vocabularyIds": [
+      "vocab-ac42ce789185",
+      "vocab-3ec9b1831a40",
+      "vocab-19bd7db9d5d0",
+      "vocab-b76e8f757083",
+      "vocab-f8bcafb726fe",
+      "vocab-842637e88e8c",
+      "vocab-1bedf722c04a",
+      "vocab-c5f621b979db",
+      "vocab-f5694f7c75ff"
+    ],
+    "kanjiIds": [
+      "kanji-7a7a",
+      "kanji-4e00",
+      "kanji-4e09",
+      "kanji-56de"
+    ],
+    "tokens": [
+      {
+        "surface": "その",
+        "category": "determiner",
+        "reading": "その",
+        "vocabularyId": "vocab-ac42ce789185"
+      },
+      {
+        "surface": "とき",
+        "category": "noun",
+        "reading": "とき",
+        "vocabularyId": "vocab-3ec9b1831a40"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "空",
+        "category": "noun",
+        "reading": "そら",
+        "vocabularyId": "vocab-19bd7db9d5d0"
+      },
+      {
+        "surface": "の",
+        "category": "particle",
+        "reading": "の"
+      },
+      {
+        "surface": "星",
+        "category": "noun",
+        "reading": "ほし",
+        "vocabularyId": "vocab-b76e8f757083"
+      },
+      {
+        "surface": "が",
+        "category": "particle",
+        "reading": "が"
+      },
+      {
+        "surface": "みんな",
+        "category": "noun",
+        "reading": "みんな",
+        "vocabularyId": "vocab-f8bcafb726fe"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一緒",
+        "category": "noun",
+        "reading": "いっしょ",
+        "vocabularyId": "vocab-842637e88e8c"
+      },
+      {
+        "surface": "に",
+        "category": "particle",
+        "reading": "に"
+      },
+      {
+        "surface": "三",
+        "category": "noun",
+        "reading": "さん",
+        "vocabularyId": "vocab-1bedf722c04a"
+      },
+      {
+        "surface": "回",
+        "category": "noun",
+        "reading": "かい",
+        "vocabularyId": "vocab-c5f621b979db"
+      },
+      {
+        "surface": "光り",
+        "category": "verb",
+        "reading": "ひかり",
+        "vocabularyId": "vocab-f5694f7c75ff"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "そのとき、空の星がみんな、一緒に三回光りました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-19",
+    "promptVocabularyHints": [
+      {
+        "word": "that",
+        "vocabularyIds": [
+          "vocab-ac42ce789185"
+        ]
+      },
+      {
+        "word": "moment",
+        "vocabularyIds": [
+          "vocab-3ec9b1831a40"
+        ]
+      },
+      {
+        "word": "sky",
+        "vocabularyIds": [
+          "vocab-19bd7db9d5d0"
+        ]
+      },
+      {
+        "word": "stars",
+        "vocabularyIds": [
+          "vocab-b76e8f757083"
+        ]
+      },
+      {
+        "word": "all",
+        "vocabularyIds": [
+          "vocab-f8bcafb726fe"
+        ]
+      },
+      {
+        "word": "together",
+        "vocabularyIds": [
+          "vocab-842637e88e8c"
+        ]
+      },
+      {
+        "word": "three",
+        "vocabularyIds": [
+          "vocab-1bedf722c04a"
+        ]
+      },
+      {
+        "word": "times",
+        "vocabularyIds": [
+          "vocab-c5f621b979db"
+        ]
+      },
+      {
+        "word": "flashed",
+        "vocabularyIds": [
+          "vocab-f5694f7c75ff"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "ga-subject",
+      "common-counters"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "ga-subject",
+        "tokenStart": 6,
+        "tokenEnd": 7
+      },
+      {
+        "grammarPointId": "common-counters",
+        "tokenStart": 12,
+        "tokenEnd": 13
+      }
+    ]
+  },
+  {
+    "id": "story-pocket-star-home",
+    "minimumLevel": "n4",
+    "text": "女の子はいつもより少し大きな声で歌いながら、一人で森を通って帰りました。",
+    "audio": "assets/voices/reading/reading-pocket-star-20.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-c983c7b109a6",
+      "vocab-8814378ebfc2",
+      "vocab-ef06b1815ddd",
+      "vocab-135a822fbf3a",
+      "vocab-d8974b42548f",
+      "vocab-7de8b40e4f57",
+      "vocab-df1a5854e12f",
+      "vocab-0e61b7350e45",
+      "vocab-944f21154c78"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c11",
+      "kanji-5927",
+      "kanji-6b4c",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-901a",
+      "kanji-5e30"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "いつも",
+        "category": "adverb",
+        "reading": "いつも",
+        "vocabularyId": "vocab-c983c7b109a6"
+      },
+      {
+        "surface": "より",
+        "category": "particle",
+        "reading": "より"
+      },
+      {
+        "surface": "少し",
+        "category": "adverb",
+        "reading": "すこし",
+        "vocabularyId": "vocab-8814378ebfc2"
+      },
+      {
+        "surface": "大きな",
+        "category": "determiner",
+        "reading": "おおきな",
+        "vocabularyId": "vocab-ef06b1815ddd"
+      },
+      {
+        "surface": "声",
+        "category": "noun",
+        "reading": "こえ",
+        "vocabularyId": "vocab-135a822fbf3a"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "ながら",
+        "category": "particle",
+        "reading": "ながら"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "通っ",
+        "category": "verb",
+        "reading": "とおっ",
+        "vocabularyId": "vocab-0e61b7350e45"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "帰り",
+        "category": "verb",
+        "reading": "かえり",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "The girl made her way home alone through the forest, singing a little louder than usual.",
+    "readingSentenceId": "reading-pocket-star-20",
+    "grammarPointIds": [
+      "yori-comparison",
+      "nagara",
+      "o-route"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "yori-comparison",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "nagara",
+        "tokenStart": 9,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "o-route",
+        "tokenStart": 14,
+        "tokenEnd": 15
+      }
+    ]
+  },
+  {
+    "id": "production-story-pocket-star-home",
+    "minimumLevel": "n4",
+    "text": "The girl made her way home alone through the forest, singing a little louder than usual.",
+    "audio": "assets/voices/reading/reading-pocket-star-20.m4a",
+    "vocabularyIds": [
+      "vocab-185a632e3742",
+      "vocab-c983c7b109a6",
+      "vocab-8814378ebfc2",
+      "vocab-ef06b1815ddd",
+      "vocab-135a822fbf3a",
+      "vocab-d8974b42548f",
+      "vocab-7de8b40e4f57",
+      "vocab-df1a5854e12f",
+      "vocab-0e61b7350e45",
+      "vocab-944f21154c78"
+    ],
+    "kanjiIds": [
+      "kanji-5973",
+      "kanji-5b50",
+      "kanji-5c11",
+      "kanji-5927",
+      "kanji-6b4c",
+      "kanji-4e00",
+      "kanji-4eba",
+      "kanji-901a",
+      "kanji-5e30"
+    ],
+    "tokens": [
+      {
+        "surface": "女の子",
+        "category": "noun",
+        "reading": "おんなのこ",
+        "vocabularyId": "vocab-185a632e3742"
+      },
+      {
+        "surface": "は",
+        "category": "particle",
+        "reading": "は"
+      },
+      {
+        "surface": "いつも",
+        "category": "adverb",
+        "reading": "いつも",
+        "vocabularyId": "vocab-c983c7b109a6"
+      },
+      {
+        "surface": "より",
+        "category": "particle",
+        "reading": "より"
+      },
+      {
+        "surface": "少し",
+        "category": "adverb",
+        "reading": "すこし",
+        "vocabularyId": "vocab-8814378ebfc2"
+      },
+      {
+        "surface": "大きな",
+        "category": "determiner",
+        "reading": "おおきな",
+        "vocabularyId": "vocab-ef06b1815ddd"
+      },
+      {
+        "surface": "声",
+        "category": "noun",
+        "reading": "こえ",
+        "vocabularyId": "vocab-135a822fbf3a"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "歌い",
+        "category": "verb",
+        "reading": "うたい",
+        "vocabularyId": "vocab-d8974b42548f"
+      },
+      {
+        "surface": "ながら",
+        "category": "particle",
+        "reading": "ながら"
+      },
+      {
+        "surface": "、",
+        "reading": "、"
+      },
+      {
+        "surface": "一人",
+        "category": "noun",
+        "reading": "ひとり",
+        "vocabularyId": "vocab-7de8b40e4f57"
+      },
+      {
+        "surface": "で",
+        "category": "particle",
+        "reading": "で"
+      },
+      {
+        "surface": "森",
+        "category": "noun",
+        "reading": "もり",
+        "vocabularyId": "vocab-df1a5854e12f"
+      },
+      {
+        "surface": "を",
+        "category": "particle",
+        "reading": "を"
+      },
+      {
+        "surface": "通っ",
+        "category": "verb",
+        "reading": "とおっ",
+        "vocabularyId": "vocab-0e61b7350e45"
+      },
+      {
+        "surface": "て",
+        "category": "particle",
+        "reading": "て"
+      },
+      {
+        "surface": "帰り",
+        "category": "verb",
+        "reading": "かえり",
+        "vocabularyId": "vocab-944f21154c78"
+      },
+      {
+        "surface": "まし",
+        "category": "auxiliary",
+        "reading": "まし"
+      },
+      {
+        "surface": "た",
+        "category": "auxiliary",
+        "reading": "た"
+      },
+      {
+        "surface": "。",
+        "reading": "。"
+      }
+    ],
+    "solution": "女の子はいつもより少し大きな声で歌いながら、一人で森を通って帰りました。",
+    "type": "production",
+    "readingSentenceId": "reading-pocket-star-20",
+    "promptVocabularyHints": [
+      {
+        "word": "girl",
+        "vocabularyIds": [
+          "vocab-185a632e3742"
+        ]
+      },
+      {
+        "word": "usual",
+        "vocabularyIds": [
+          "vocab-c983c7b109a6"
+        ]
+      },
+      {
+        "word": "a little",
+        "vocabularyIds": [
+          "vocab-8814378ebfc2"
+        ]
+      },
+      {
+        "word": "louder",
+        "vocabularyIds": [
+          "vocab-ef06b1815ddd",
+          "vocab-135a822fbf3a"
+        ]
+      },
+      {
+        "word": "singing",
+        "vocabularyIds": [
+          "vocab-d8974b42548f"
+        ]
+      },
+      {
+        "word": "alone",
+        "vocabularyIds": [
+          "vocab-7de8b40e4f57"
+        ]
+      },
+      {
+        "word": "forest",
+        "vocabularyIds": [
+          "vocab-df1a5854e12f"
+        ]
+      },
+      {
+        "word": "through",
+        "vocabularyIds": [
+          "vocab-0e61b7350e45"
+        ]
+      },
+      {
+        "word": "made her way home",
+        "vocabularyIds": [
+          "vocab-944f21154c78"
+        ]
+      }
+    ],
+    "grammarPointIds": [
+      "yori-comparison",
+      "nagara",
+      "o-route"
+    ],
+    "grammarHighlights": [
+      {
+        "grammarPointId": "yori-comparison",
+        "tokenStart": 3,
+        "tokenEnd": 4
+      },
+      {
+        "grammarPointId": "nagara",
+        "tokenStart": 9,
+        "tokenEnd": 10
+      },
+      {
+        "grammarPointId": "o-route",
+        "tokenStart": 14,
+        "tokenEnd": 15
+      }
+    ]
   }
 ]
